@@ -1,0 +1,3949 @@
+﻿year,month,crossing,vehicle_type,volume
+2011,1,All Crossings,Automobiles,7943315.0
+2011,2,All Crossings,Automobiles,7786178.0
+2011,3,All Crossings,Automobiles,9115286.0
+2011,4,All Crossings,Automobiles,9154369.0
+2011,5,All Crossings,Automobiles,9613655.0
+2011,6,All Crossings,Automobiles,9571519.0
+2011,7,All Crossings,Automobiles,9917576.0
+2011,8,All Crossings,Automobiles,9347570.0
+2011,9,All Crossings,Automobiles,8985654.0
+2011,10,All Crossings,Automobiles,9023450.0
+2011,11,All Crossings,Automobiles,8844310.0
+2011,12,All Crossings,Automobiles,9125590.0
+2011,1,All Crossings,Buses,235698.0
+2011,2,All Crossings,Buses,225739.0
+2011,3,All Crossings,Buses,268014.0
+2011,4,All Crossings,Buses,264736.0
+2011,5,All Crossings,Buses,274926.0
+2011,6,All Crossings,Buses,275851.0
+2011,7,All Crossings,Buses,277006.0
+2011,8,All Crossings,Buses,275933.0
+2011,9,All Crossings,Buses,259279.0
+2011,10,All Crossings,Buses,257228.0
+2011,11,All Crossings,Buses,247247.0
+2011,12,All Crossings,Buses,248627.0
+2011,1,All Crossings,Trucks,570143.0
+2011,2,All Crossings,Trucks,553174.0
+2011,3,All Crossings,Trucks,664922.0
+2011,4,All Crossings,Trucks,627228.0
+2011,5,All Crossings,Trucks,656203.0
+2011,6,All Crossings,Trucks,683304.0
+2011,7,All Crossings,Trucks,624443.0
+2011,8,All Crossings,Trucks,685244.0
+2011,9,All Crossings,Trucks,657059.0
+2011,10,All Crossings,Trucks,640288.0
+2011,11,All Crossings,Trucks,630154.0
+2011,12,All Crossings,Trucks,618867.0
+2011,1,All Crossings,Total Vehicles,8749156.0
+2011,2,All Crossings,Total Vehicles,8565091.0
+2011,3,All Crossings,Total Vehicles,10048222.0
+2011,4,All Crossings,Total Vehicles,10046333.0
+2011,5,All Crossings,Total Vehicles,10544784.0
+2011,6,All Crossings,Total Vehicles,10530674.0
+2011,7,All Crossings,Total Vehicles,10819025.0
+2011,8,All Crossings,Total Vehicles,10308747.0
+2011,9,All Crossings,Total Vehicles,9901992.0
+2011,10,All Crossings,Total Vehicles,9920966.0
+2011,11,All Crossings,Total Vehicles,9721711.0
+2011,12,All Crossings,Total Vehicles,9993084.0
+2011,1,All Crossings,E-ZPass Usage (%),76.7
+2011,2,All Crossings,E-ZPass Usage (%),76.6
+2011,3,All Crossings,E-ZPass Usage (%),76.9
+2011,4,All Crossings,E-ZPass Usage (%),76.2
+2011,5,All Crossings,E-ZPass Usage (%),76.1
+2011,6,All Crossings,E-ZPass Usage (%),75.9
+2011,7,All Crossings,E-ZPass Usage (%),74.3
+2011,8,All Crossings,E-ZPass Usage (%),75.6
+2011,9,All Crossings,E-ZPass Usage (%),77.3
+2011,10,All Crossings,E-ZPass Usage (%),79.6
+2011,11,All Crossings,E-ZPass Usage (%),79.7
+2011,12,All Crossings,E-ZPass Usage (%),79.2
+2011,1,George Washington Bridge,Automobiles,3370936.0
+2011,2,George Washington Bridge,Automobiles,3272225.0
+2011,3,George Washington Bridge,Automobiles,3843661.0
+2011,4,George Washington Bridge,Automobiles,3895462.0
+2011,5,George Washington Bridge,Automobiles,4109595.0
+2011,6,George Washington Bridge,Automobiles,4087871.0
+2011,7,George Washington Bridge,Automobiles,4286338.0
+2011,8,George Washington Bridge,Automobiles,4029977.0
+2011,9,George Washington Bridge,Automobiles,3831941.0
+2011,10,George Washington Bridge,Automobiles,3794633.0
+2011,11,George Washington Bridge,Automobiles,3755512.0
+2011,12,George Washington Bridge,Automobiles,3838062.0
+2011,1,George Washington Bridge,Buses,36807.0
+2011,2,George Washington Bridge,Buses,36337.0
+2011,3,George Washington Bridge,Buses,42201.0
+2011,4,George Washington Bridge,Buses,41868.0
+2011,5,George Washington Bridge,Buses,44575.0
+2011,6,George Washington Bridge,Buses,45933.0
+2011,7,George Washington Bridge,Buses,48498.0
+2011,8,George Washington Bridge,Buses,44918.0
+2011,9,George Washington Bridge,Buses,39980.0
+2011,10,George Washington Bridge,Buses,37018.0
+2011,11,George Washington Bridge,Buses,35205.0
+2011,12,George Washington Bridge,Buses,33718.0
+2011,1,George Washington Bridge,Trucks,287941.0
+2011,2,George Washington Bridge,Trucks,278812.0
+2011,3,George Washington Bridge,Trucks,335585.0
+2011,4,George Washington Bridge,Trucks,318295.0
+2011,5,George Washington Bridge,Trucks,329276.0
+2011,6,George Washington Bridge,Trucks,340914.0
+2011,7,George Washington Bridge,Trucks,311261.0
+2011,8,George Washington Bridge,Trucks,340903.0
+2011,9,George Washington Bridge,Trucks,323887.0
+2011,10,George Washington Bridge,Trucks,313408.0
+2011,11,George Washington Bridge,Trucks,310457.0
+2011,12,George Washington Bridge,Trucks,303397.0
+2011,1,George Washington Bridge,Total Vehicles,3695684.0
+2011,2,George Washington Bridge,Total Vehicles,3587374.0
+2011,3,George Washington Bridge,Total Vehicles,4221447.0
+2011,4,George Washington Bridge,Total Vehicles,4255625.0
+2011,5,George Washington Bridge,Total Vehicles,4483446.0
+2011,6,George Washington Bridge,Total Vehicles,4474718.0
+2011,7,George Washington Bridge,Total Vehicles,4646097.0
+2011,8,George Washington Bridge,Total Vehicles,4415798.0
+2011,9,George Washington Bridge,Total Vehicles,4195808.0
+2011,10,George Washington Bridge,Total Vehicles,4145059.0
+2011,11,George Washington Bridge,Total Vehicles,4101174.0
+2011,12,George Washington Bridge,Total Vehicles,4175177.0
+2011,1,George Washington Bridge,E-ZPass Usage (%),74.8
+2011,2,George Washington Bridge,E-ZPass Usage (%),74.6
+2011,3,George Washington Bridge,E-ZPass Usage (%),74.9
+2011,4,George Washington Bridge,E-ZPass Usage (%),74.3
+2011,5,George Washington Bridge,E-ZPass Usage (%),74.3
+2011,6,George Washington Bridge,E-ZPass Usage (%),74.0
+2011,7,George Washington Bridge,E-ZPass Usage (%),72.3
+2011,8,George Washington Bridge,E-ZPass Usage (%),73.9
+2011,9,George Washington Bridge,E-ZPass Usage (%),75.9
+2011,10,George Washington Bridge,E-ZPass Usage (%),78.3
+2011,11,George Washington Bridge,E-ZPass Usage (%),78.5
+2011,12,George Washington Bridge,E-ZPass Usage (%),78.0
+2011,1,Lincoln Tunnel,Automobiles,1244648.0
+2011,2,Lincoln Tunnel,Automobiles,1222260.0
+2011,3,Lincoln Tunnel,Automobiles,1435307.0
+2011,4,Lincoln Tunnel,Automobiles,1436851.0
+2011,5,Lincoln Tunnel,Automobiles,1469370.0
+2011,6,Lincoln Tunnel,Automobiles,1450951.0
+2011,7,Lincoln Tunnel,Automobiles,1446782.0
+2011,8,Lincoln Tunnel,Automobiles,1386454.0
+2011,9,Lincoln Tunnel,Automobiles,1368670.0
+2011,10,Lincoln Tunnel,Automobiles,1414449.0
+2011,11,Lincoln Tunnel,Automobiles,1360566.0
+2011,12,Lincoln Tunnel,Automobiles,1407683.0
+2011,1,Lincoln Tunnel,Buses,165583.0
+2011,2,Lincoln Tunnel,Buses,156704.0
+2011,3,Lincoln Tunnel,Buses,185900.0
+2011,4,Lincoln Tunnel,Buses,183567.0
+2011,5,Lincoln Tunnel,Buses,187682.0
+2011,6,Lincoln Tunnel,Buses,186651.0
+2011,7,Lincoln Tunnel,Buses,184111.0
+2011,8,Lincoln Tunnel,Buses,186798.0
+2011,9,Lincoln Tunnel,Buses,179702.0
+2011,10,Lincoln Tunnel,Buses,181822.0
+2011,11,Lincoln Tunnel,Buses,176902.0
+2011,12,Lincoln Tunnel,Buses,180754.0
+2011,1,Lincoln Tunnel,Trucks,77582.0
+2011,2,Lincoln Tunnel,Trucks,74853.0
+2011,3,Lincoln Tunnel,Trucks,89891.0
+2011,4,Lincoln Tunnel,Trucks,84346.0
+2011,5,Lincoln Tunnel,Trucks,87624.0
+2011,6,Lincoln Tunnel,Trucks,91655.0
+2011,7,Lincoln Tunnel,Trucks,82753.0
+2011,8,Lincoln Tunnel,Trucks,90396.0
+2011,9,Lincoln Tunnel,Trucks,89835.0
+2011,10,Lincoln Tunnel,Trucks,89908.0
+2011,11,Lincoln Tunnel,Trucks,86782.0
+2011,12,Lincoln Tunnel,Trucks,83642.0
+2011,1,Lincoln Tunnel,Total Vehicles,1487813.0
+2011,2,Lincoln Tunnel,Total Vehicles,1453817.0
+2011,3,Lincoln Tunnel,Total Vehicles,1711098.0
+2011,4,Lincoln Tunnel,Total Vehicles,1704764.0
+2011,5,Lincoln Tunnel,Total Vehicles,1744676.0
+2011,6,Lincoln Tunnel,Total Vehicles,1729257.0
+2011,7,Lincoln Tunnel,Total Vehicles,1713646.0
+2011,8,Lincoln Tunnel,Total Vehicles,1663648.0
+2011,9,Lincoln Tunnel,Total Vehicles,1638207.0
+2011,10,Lincoln Tunnel,Total Vehicles,1686179.0
+2011,11,Lincoln Tunnel,Total Vehicles,1624250.0
+2011,12,Lincoln Tunnel,Total Vehicles,1672079.0
+2011,1,Lincoln Tunnel,E-ZPass Usage (%),79.0
+2011,2,Lincoln Tunnel,E-ZPass Usage (%),79.1
+2011,3,Lincoln Tunnel,E-ZPass Usage (%),79.1
+2011,4,Lincoln Tunnel,E-ZPass Usage (%),78.4
+2011,5,Lincoln Tunnel,E-ZPass Usage (%),78.3
+2011,6,Lincoln Tunnel,E-ZPass Usage (%),78.0
+2011,7,Lincoln Tunnel,E-ZPass Usage (%),76.3
+2011,8,Lincoln Tunnel,E-ZPass Usage (%),77.6
+2011,9,Lincoln Tunnel,E-ZPass Usage (%),79.2
+2011,10,Lincoln Tunnel,E-ZPass Usage (%),81.4
+2011,11,Lincoln Tunnel,E-ZPass Usage (%),81.6
+2011,12,Lincoln Tunnel,E-ZPass Usage (%),80.8
+2011,1,Holland Tunnel,Automobiles,1192262.0
+2011,2,Holland Tunnel,Automobiles,1183356.0
+2011,3,Holland Tunnel,Automobiles,1383611.0
+2011,4,Holland Tunnel,Automobiles,1354127.0
+2011,5,Holland Tunnel,Automobiles,1404464.0
+2011,6,Holland Tunnel,Automobiles,1392537.0
+2011,7,Holland Tunnel,Automobiles,1415311.0
+2011,8,Holland Tunnel,Automobiles,1333653.0
+2011,9,Holland Tunnel,Automobiles,1292859.0
+2011,10,Holland Tunnel,Automobiles,1337877.0
+2011,11,Holland Tunnel,Automobiles,1308279.0
+2011,12,Holland Tunnel,Automobiles,1369636.0
+2011,1,Holland Tunnel,Buses,18936.0
+2011,2,Holland Tunnel,Buses,18580.0
+2011,3,Holland Tunnel,Buses,22661.0
+2011,4,Holland Tunnel,Buses,22175.0
+2011,5,Holland Tunnel,Buses,24059.0
+2011,6,Holland Tunnel,Buses,23971.0
+2011,7,Holland Tunnel,Buses,25336.0
+2011,8,Holland Tunnel,Buses,25690.0
+2011,9,Holland Tunnel,Buses,23379.0
+2011,10,Holland Tunnel,Buses,22350.0
+2011,11,Holland Tunnel,Buses,20367.0
+2011,12,Holland Tunnel,Buses,20700.0
+2011,1,Holland Tunnel,Trucks,25252.0
+2011,2,Holland Tunnel,Trucks,24834.0
+2011,3,Holland Tunnel,Trucks,29435.0
+2011,4,Holland Tunnel,Trucks,27252.0
+2011,5,Holland Tunnel,Trucks,28621.0
+2011,6,Holland Tunnel,Trucks,30737.0
+2011,7,Holland Tunnel,Trucks,29310.0
+2011,8,Holland Tunnel,Trucks,31924.0
+2011,9,Holland Tunnel,Trucks,30953.0
+2011,10,Holland Tunnel,Trucks,30947.0
+2011,11,Holland Tunnel,Trucks,31634.0
+2011,12,Holland Tunnel,Trucks,32625.0
+2011,1,Holland Tunnel,Total Vehicles,1236450.0
+2011,2,Holland Tunnel,Total Vehicles,1226770.0
+2011,3,Holland Tunnel,Total Vehicles,1435707.0
+2011,4,Holland Tunnel,Total Vehicles,1403554.0
+2011,5,Holland Tunnel,Total Vehicles,1457144.0
+2011,6,Holland Tunnel,Total Vehicles,1447245.0
+2011,7,Holland Tunnel,Total Vehicles,1469957.0
+2011,8,Holland Tunnel,Total Vehicles,1391267.0
+2011,9,Holland Tunnel,Total Vehicles,1347191.0
+2011,10,Holland Tunnel,Total Vehicles,1391174.0
+2011,11,Holland Tunnel,Total Vehicles,1360280.0
+2011,12,Holland Tunnel,Total Vehicles,1422961.0
+2011,1,Holland Tunnel,E-ZPass Usage (%),73.8
+2011,2,Holland Tunnel,E-ZPass Usage (%),73.8
+2011,3,Holland Tunnel,E-ZPass Usage (%),74.1
+2011,4,Holland Tunnel,E-ZPass Usage (%),73.3
+2011,5,Holland Tunnel,E-ZPass Usage (%),73.1
+2011,6,Holland Tunnel,E-ZPass Usage (%),73.0
+2011,7,Holland Tunnel,E-ZPass Usage (%),71.0
+2011,8,Holland Tunnel,E-ZPass Usage (%),72.4
+2011,9,Holland Tunnel,E-ZPass Usage (%),74.3
+2011,10,Holland Tunnel,E-ZPass Usage (%),77.0
+2011,11,Holland Tunnel,E-ZPass Usage (%),77.0
+2011,12,Holland Tunnel,E-ZPass Usage (%),76.4
+2011,1,Goethals Bridge,Automobiles,908233.0
+2011,2,Goethals Bridge,Automobiles,896210.0
+2011,3,Goethals Bridge,Automobiles,1044992.0
+2011,4,Goethals Bridge,Automobiles,1053866.0
+2011,5,Goethals Bridge,Automobiles,1128772.0
+2011,6,Goethals Bridge,Automobiles,1121666.0
+2011,7,Goethals Bridge,Automobiles,1206196.0
+2011,8,Goethals Bridge,Automobiles,1125589.0
+2011,9,Goethals Bridge,Automobiles,1076713.0
+2011,10,Goethals Bridge,Automobiles,1067176.0
+2011,11,Goethals Bridge,Automobiles,1053908.0
+2011,12,Goethals Bridge,Automobiles,1083376.0
+2011,1,Goethals Bridge,Buses,8722.0
+2011,2,Goethals Bridge,Buses,8511.0
+2011,3,Goethals Bridge,Buses,10411.0
+2011,4,Goethals Bridge,Buses,10157.0
+2011,5,Goethals Bridge,Buses,10978.0
+2011,6,Goethals Bridge,Buses,11390.0
+2011,7,Goethals Bridge,Buses,11227.0
+2011,8,Goethals Bridge,Buses,11495.0
+2011,9,Goethals Bridge,Buses,9740.0
+2011,10,Goethals Bridge,Buses,9692.0
+2011,11,Goethals Bridge,Buses,8948.0
+2011,12,Goethals Bridge,Buses,8265.0
+2011,1,Goethals Bridge,Trucks,96606.0
+2011,2,Goethals Bridge,Trucks,95421.0
+2011,3,Goethals Bridge,Trucks,113007.0
+2011,4,Goethals Bridge,Trucks,102658.0
+2011,5,Goethals Bridge,Trucks,109416.0
+2011,6,Goethals Bridge,Trucks,116508.0
+2011,7,Goethals Bridge,Trucks,107846.0
+2011,8,Goethals Bridge,Trucks,118359.0
+2011,9,Goethals Bridge,Trucks,111711.0
+2011,10,Goethals Bridge,Trucks,109635.0
+2011,11,Goethals Bridge,Trucks,106702.0
+2011,12,Goethals Bridge,Trucks,104347.0
+2011,1,Goethals Bridge,Total Vehicles,1013561.0
+2011,2,Goethals Bridge,Total Vehicles,1000142.0
+2011,3,Goethals Bridge,Total Vehicles,1168410.0
+2011,4,Goethals Bridge,Total Vehicles,1166681.0
+2011,5,Goethals Bridge,Total Vehicles,1249166.0
+2011,6,Goethals Bridge,Total Vehicles,1249564.0
+2011,7,Goethals Bridge,Total Vehicles,1325269.0
+2011,8,Goethals Bridge,Total Vehicles,1255443.0
+2011,9,Goethals Bridge,Total Vehicles,1198164.0
+2011,10,Goethals Bridge,Total Vehicles,1186503.0
+2011,11,Goethals Bridge,Total Vehicles,1169558.0
+2011,12,Goethals Bridge,Total Vehicles,1195988.0
+2011,1,Goethals Bridge,E-ZPass Usage (%),76.8
+2011,2,Goethals Bridge,E-ZPass Usage (%),76.9
+2011,3,Goethals Bridge,E-ZPass Usage (%),77.3
+2011,4,Goethals Bridge,E-ZPass Usage (%),76.3
+2011,5,Goethals Bridge,E-ZPass Usage (%),76.3
+2011,6,Goethals Bridge,E-ZPass Usage (%),75.6
+2011,7,Goethals Bridge,E-ZPass Usage (%),74.2
+2011,8,Goethals Bridge,E-ZPass Usage (%),75.5
+2011,9,Goethals Bridge,E-ZPass Usage (%),76.9
+2011,10,Goethals Bridge,E-ZPass Usage (%),78.7
+2011,11,Goethals Bridge,E-ZPass Usage (%),78.7
+2011,12,Goethals Bridge,E-ZPass Usage (%),78.2
+2011,1,Outerbridge Crossing,Automobiles,989714.0
+2011,2,Outerbridge Crossing,Automobiles,979631.0
+2011,3,Outerbridge Crossing,Automobiles,1134072.0
+2011,4,Outerbridge Crossing,Automobiles,1141720.0
+2011,5,Outerbridge Crossing,Automobiles,1216294.0
+2011,6,Outerbridge Crossing,Automobiles,1233632.0
+2011,7,Outerbridge Crossing,Automobiles,1284348.0
+2011,8,Outerbridge Crossing,Automobiles,1201291.0
+2011,9,Outerbridge Crossing,Automobiles,1147633.0
+2011,10,Outerbridge Crossing,Automobiles,1142344.0
+2011,11,Outerbridge Crossing,Automobiles,1101917.0
+2011,12,Outerbridge Crossing,Automobiles,1155746.0
+2011,1,Outerbridge Crossing,Buses,3907.0
+2011,2,Outerbridge Crossing,Buses,3866.0
+2011,3,Outerbridge Crossing,Buses,4745.0
+2011,4,Outerbridge Crossing,Buses,4782.0
+2011,5,Outerbridge Crossing,Buses,5212.0
+2011,6,Outerbridge Crossing,Buses,5405.0
+2011,7,Outerbridge Crossing,Buses,5522.0
+2011,8,Outerbridge Crossing,Buses,4820.0
+2011,9,Outerbridge Crossing,Buses,4206.0
+2011,10,Outerbridge Crossing,Buses,4152.0
+2011,11,Outerbridge Crossing,Buses,3705.0
+2011,12,Outerbridge Crossing,Buses,3357.0
+2011,1,Outerbridge Crossing,Trucks,59744.0
+2011,2,Outerbridge Crossing,Trucks,56072.0
+2011,3,Outerbridge Crossing,Trucks,70064.0
+2011,4,Outerbridge Crossing,Trucks,69137.0
+2011,5,Outerbridge Crossing,Trucks,75722.0
+2011,6,Outerbridge Crossing,Trucks,76623.0
+2011,7,Outerbridge Crossing,Trucks,67979.0
+2011,8,Outerbridge Crossing,Trucks,75235.0
+2011,9,Outerbridge Crossing,Trucks,73245.0
+2011,10,Outerbridge Crossing,Trucks,71501.0
+2011,11,Outerbridge Crossing,Trucks,70274.0
+2011,12,Outerbridge Crossing,Trucks,70752.0
+2011,1,Outerbridge Crossing,Total Vehicles,1053365.0
+2011,2,Outerbridge Crossing,Total Vehicles,1039569.0
+2011,3,Outerbridge Crossing,Total Vehicles,1208881.0
+2011,4,Outerbridge Crossing,Total Vehicles,1215639.0
+2011,5,Outerbridge Crossing,Total Vehicles,1297228.0
+2011,6,Outerbridge Crossing,Total Vehicles,1315660.0
+2011,7,Outerbridge Crossing,Total Vehicles,1357849.0
+2011,8,Outerbridge Crossing,Total Vehicles,1281346.0
+2011,9,Outerbridge Crossing,Total Vehicles,1225084.0
+2011,10,Outerbridge Crossing,Total Vehicles,1217997.0
+2011,11,Outerbridge Crossing,Total Vehicles,1175896.0
+2011,12,Outerbridge Crossing,Total Vehicles,1229855.0
+2011,1,Outerbridge Crossing,E-ZPass Usage (%),81.8
+2011,2,Outerbridge Crossing,E-ZPass Usage (%),81.9
+2011,3,Outerbridge Crossing,E-ZPass Usage (%),82.1
+2011,4,Outerbridge Crossing,E-ZPass Usage (%),81.7
+2011,5,Outerbridge Crossing,E-ZPass Usage (%),81.8
+2011,6,Outerbridge Crossing,E-ZPass Usage (%),81.7
+2011,7,Outerbridge Crossing,E-ZPass Usage (%),80.8
+2011,8,Outerbridge Crossing,E-ZPass Usage (%),81.7
+2011,9,Outerbridge Crossing,E-ZPass Usage (%),82.5
+2011,10,Outerbridge Crossing,E-ZPass Usage (%),83.9
+2011,11,Outerbridge Crossing,E-ZPass Usage (%),84.0
+2011,12,Outerbridge Crossing,E-ZPass Usage (%),83.9
+2011,1,Bayonne Bridge,Automobiles,237522.0
+2011,2,Bayonne Bridge,Automobiles,232496.0
+2011,3,Bayonne Bridge,Automobiles,273643.0
+2011,4,Bayonne Bridge,Automobiles,272343.0
+2011,5,Bayonne Bridge,Automobiles,285160.0
+2011,6,Bayonne Bridge,Automobiles,284862.0
+2011,7,Bayonne Bridge,Automobiles,278601.0
+2011,8,Bayonne Bridge,Automobiles,270606.0
+2011,9,Bayonne Bridge,Automobiles,267838.0
+2011,10,Bayonne Bridge,Automobiles,266971.0
+2011,11,Bayonne Bridge,Automobiles,264128.0
+2011,12,Bayonne Bridge,Automobiles,271087.0
+2011,1,Bayonne Bridge,Buses,1743.0
+2011,2,Bayonne Bridge,Buses,1741.0
+2011,3,Bayonne Bridge,Buses,2096.0
+2011,4,Bayonne Bridge,Buses,2187.0
+2011,5,Bayonne Bridge,Buses,2420.0
+2011,6,Bayonne Bridge,Buses,2501.0
+2011,7,Bayonne Bridge,Buses,2312.0
+2011,8,Bayonne Bridge,Buses,2212.0
+2011,9,Bayonne Bridge,Buses,2272.0
+2011,10,Bayonne Bridge,Buses,2194.0
+2011,11,Bayonne Bridge,Buses,2120.0
+2011,12,Bayonne Bridge,Buses,1833.0
+2011,1,Bayonne Bridge,Trucks,23018.0
+2011,2,Bayonne Bridge,Trucks,23182.0
+2011,3,Bayonne Bridge,Trucks,26940.0
+2011,4,Bayonne Bridge,Trucks,25540.0
+2011,5,Bayonne Bridge,Trucks,25544.0
+2011,6,Bayonne Bridge,Trucks,26867.0
+2011,7,Bayonne Bridge,Trucks,25294.0
+2011,8,Bayonne Bridge,Trucks,28427.0
+2011,9,Bayonne Bridge,Trucks,27428.0
+2011,10,Bayonne Bridge,Trucks,24889.0
+2011,11,Bayonne Bridge,Trucks,24305.0
+2011,12,Bayonne Bridge,Trucks,24104.0
+2011,1,Bayonne Bridge,Total Vehicles,262283.0
+2011,2,Bayonne Bridge,Total Vehicles,257419.0
+2011,3,Bayonne Bridge,Total Vehicles,302679.0
+2011,4,Bayonne Bridge,Total Vehicles,300070.0
+2011,5,Bayonne Bridge,Total Vehicles,313124.0
+2011,6,Bayonne Bridge,Total Vehicles,314230.0
+2011,7,Bayonne Bridge,Total Vehicles,306207.0
+2011,8,Bayonne Bridge,Total Vehicles,301245.0
+2011,9,Bayonne Bridge,Total Vehicles,297538.0
+2011,10,Bayonne Bridge,Total Vehicles,294054.0
+2011,11,Bayonne Bridge,Total Vehicles,290553.0
+2011,12,Bayonne Bridge,Total Vehicles,297024.0
+2011,1,Bayonne Bridge,E-ZPass Usage (%),81.6
+2011,2,Bayonne Bridge,E-ZPass Usage (%),81.4
+2011,3,Bayonne Bridge,E-ZPass Usage (%),81.8
+2011,4,Bayonne Bridge,E-ZPass Usage (%),80.9
+2011,5,Bayonne Bridge,E-ZPass Usage (%),80.8
+2011,6,Bayonne Bridge,E-ZPass Usage (%),80.8
+2011,7,Bayonne Bridge,E-ZPass Usage (%),79.6
+2011,8,Bayonne Bridge,E-ZPass Usage (%),80.7
+2011,9,Bayonne Bridge,E-ZPass Usage (%),82.2
+2011,10,Bayonne Bridge,E-ZPass Usage (%),84.3
+2011,11,Bayonne Bridge,E-ZPass Usage (%),84.5
+2011,12,Bayonne Bridge,E-ZPass Usage (%),84.2
+2012,1,All Crossings,Automobiles,8213612.0
+2012,2,All Crossings,Automobiles,8035177.0
+2012,3,All Crossings,Automobiles,8922026.0
+2012,4,All Crossings,Automobiles,8926153.0
+2012,5,All Crossings,Automobiles,9309400.0
+2012,6,All Crossings,Automobiles,9279150.0
+2012,7,All Crossings,Automobiles,9320529.0
+2012,8,All Crossings,Automobiles,9545488.0
+2012,9,All Crossings,Automobiles,8803800.0
+2012,10,All Crossings,Automobiles,8448028.0
+2012,11,All Crossings,Automobiles,8148620.0
+2012,12,All Crossings,Automobiles,8943461.0
+2012,1,All Crossings,Buses,230837.0
+2012,2,All Crossings,Buses,225141.0
+2012,3,All Crossings,Buses,252206.0
+2012,4,All Crossings,Buses,248262.0
+2012,5,All Crossings,Buses,261968.0
+2012,6,All Crossings,Buses,252521.0
+2012,7,All Crossings,Buses,257661.0
+2012,8,All Crossings,Buses,263985.0
+2012,9,All Crossings,Buses,234841.0
+2012,10,All Crossings,Buses,237126.0
+2012,11,All Crossings,Buses,248481.0
+2012,12,All Crossings,Buses,243866.0
+2012,1,All Crossings,Trucks,582044.0
+2012,2,All Crossings,Trucks,578229.0
+2012,3,All Crossings,Trucks,639269.0
+2012,4,All Crossings,Trucks,616260.0
+2012,5,All Crossings,Trucks,658221.0
+2012,6,All Crossings,Trucks,641584.0
+2012,7,All Crossings,Trucks,616630.0
+2012,8,All Crossings,Trucks,649974.0
+2012,9,All Crossings,Trucks,581684.0
+2012,10,All Crossings,Trucks,596445.0
+2012,11,All Crossings,Trucks,644360.0
+2012,12,All Crossings,Trucks,595235.0
+2012,1,All Crossings,Total Vehicles,9026493.0
+2012,2,All Crossings,Total Vehicles,8838547.0
+2012,3,All Crossings,Total Vehicles,9813501.0
+2012,4,All Crossings,Total Vehicles,9790675.0
+2012,5,All Crossings,Total Vehicles,10229589.0
+2012,6,All Crossings,Total Vehicles,10173255.0
+2012,7,All Crossings,Total Vehicles,10194820.0
+2012,8,All Crossings,Total Vehicles,10459447.0
+2012,9,All Crossings,Total Vehicles,9620325.0
+2012,10,All Crossings,Total Vehicles,9281599.0
+2012,11,All Crossings,Total Vehicles,9041461.0
+2012,12,All Crossings,Total Vehicles,9782562.0
+2012,1,Lincoln Tunnel,E-ZPass Usage (%),79.5
+2012,2,Lincoln Tunnel,E-ZPass Usage (%),79.1
+2012,3,Lincoln Tunnel,E-ZPass Usage (%),79.0
+2012,4,Lincoln Tunnel,E-ZPass Usage (%),78.4
+2012,5,Lincoln Tunnel,E-ZPass Usage (%),78.7
+2012,6,Lincoln Tunnel,E-ZPass Usage (%),77.8
+2012,7,Lincoln Tunnel,E-ZPass Usage (%),76.8
+2012,8,Lincoln Tunnel,E-ZPass Usage (%),77.6
+2012,9,Lincoln Tunnel,E-ZPass Usage (%),78.7
+2012,10,Lincoln Tunnel,E-ZPass Usage (%),80.0
+2012,11,Lincoln Tunnel,E-ZPass Usage (%),79.7
+2012,12,Lincoln Tunnel,E-ZPass Usage (%),79.3
+2012,1,Holland Tunnel,Automobiles,1264594.0
+2012,2,Holland Tunnel,Automobiles,1225113.0
+2012,3,Holland Tunnel,Automobiles,1368212.0
+2012,4,Holland Tunnel,Automobiles,1371508.0
+2012,5,Holland Tunnel,Automobiles,1379275.0
+2012,6,Holland Tunnel,Automobiles,1363012.0
+2012,7,Holland Tunnel,Automobiles,1349939.0
+2012,8,Holland Tunnel,Automobiles,1367403.0
+2012,9,Holland Tunnel,Automobiles,1314035.0
+2012,10,Holland Tunnel,Automobiles,1303701.0
+2012,11,Holland Tunnel,Automobiles,1255820.0
+2012,12,Holland Tunnel,Automobiles,1346790.0
+2012,1,Holland Tunnel,Buses,167814.0
+2012,2,Holland Tunnel,Buses,162144.0
+2012,3,Holland Tunnel,Buses,180432.0
+2012,4,Holland Tunnel,Buses,177057.0
+2012,5,Holland Tunnel,Buses,183978.0
+2012,6,Holland Tunnel,Buses,176106.0
+2012,7,Holland Tunnel,Buses,177959.0
+2012,8,Holland Tunnel,Buses,184836.0
+2012,9,Holland Tunnel,Buses,167684.0
+2012,10,Holland Tunnel,Buses,168647.0
+2012,11,Holland Tunnel,Buses,180166.0
+2012,12,Holland Tunnel,Buses,178807.0
+2012,1,Holland Tunnel,Trucks,78301.0
+2012,2,Holland Tunnel,Trucks,77543.0
+2012,3,Holland Tunnel,Trucks,85806.0
+2012,4,Holland Tunnel,Trucks,85199.0
+2012,5,Holland Tunnel,Trucks,89684.0
+2012,6,Holland Tunnel,Trucks,85064.0
+2012,7,Holland Tunnel,Trucks,81358.0
+2012,8,Holland Tunnel,Trucks,89242.0
+2012,9,Holland Tunnel,Trucks,80259.0
+2012,10,Holland Tunnel,Trucks,84083.0
+2012,11,Holland Tunnel,Trucks,84196.0
+2012,12,Holland Tunnel,Trucks,79268.0
+2012,1,Holland Tunnel,Total Vehicles,1510709.0
+2012,2,Holland Tunnel,Total Vehicles,1464800.0
+2012,3,Holland Tunnel,Total Vehicles,1634450.0
+2012,4,Holland Tunnel,Total Vehicles,1633764.0
+2012,5,Holland Tunnel,Total Vehicles,1652937.0
+2012,6,Holland Tunnel,Total Vehicles,1624182.0
+2012,7,Holland Tunnel,Total Vehicles,1609256.0
+2012,8,Holland Tunnel,Total Vehicles,1641481.0
+2012,9,Holland Tunnel,Total Vehicles,1561978.0
+2012,10,Holland Tunnel,Total Vehicles,1556431.0
+2012,11,Holland Tunnel,Total Vehicles,1520182.0
+2012,12,Holland Tunnel,Total Vehicles,1604865.0
+2012,1,Outerbridge Crossing,E-ZPass Usage (%),78.1
+2012,2,Outerbridge Crossing,E-ZPass Usage (%),78.0
+2012,3,Outerbridge Crossing,E-ZPass Usage (%),77.8
+2012,4,Outerbridge Crossing,E-ZPass Usage (%),77.1
+2012,5,Outerbridge Crossing,E-ZPass Usage (%),77.4
+2012,6,Outerbridge Crossing,E-ZPass Usage (%),76.5
+2012,7,Outerbridge Crossing,E-ZPass Usage (%),75.4
+2012,8,Outerbridge Crossing,E-ZPass Usage (%),75.9
+2012,9,Outerbridge Crossing,E-ZPass Usage (%),77.0
+2012,10,Outerbridge Crossing,E-ZPass Usage (%),78.3
+2012,11,Outerbridge Crossing,E-ZPass Usage (%),78.1
+2012,12,Outerbridge Crossing,E-ZPass Usage (%),77.4
+2012,1,Bayonne Bridge,Automobiles,953229.0
+2012,2,Bayonne Bridge,Automobiles,933634.0
+2012,3,Bayonne Bridge,Automobiles,1030675.0
+2012,4,Bayonne Bridge,Automobiles,1051085.0
+2012,5,Bayonne Bridge,Automobiles,1096654.0
+2012,6,Bayonne Bridge,Automobiles,1108960.0
+2012,7,Bayonne Bridge,Automobiles,1160643.0
+2012,8,Bayonne Bridge,Automobiles,1179889.0
+2012,9,Bayonne Bridge,Automobiles,1053576.0
+2012,10,Bayonne Bridge,Automobiles,991045.0
+2012,11,Bayonne Bridge,Automobiles,1034847.0
+2012,12,Bayonne Bridge,Automobiles,1063539.0
+2012,1,Bayonne Bridge,Buses,8407.0
+2012,2,Bayonne Bridge,Buses,8401.0
+2012,3,Bayonne Bridge,Buses,9867.0
+2012,4,Bayonne Bridge,Buses,9762.0
+2012,5,Bayonne Bridge,Buses,10566.0
+2012,6,Bayonne Bridge,Buses,10675.0
+2012,7,Bayonne Bridge,Buses,10861.0
+2012,8,Bayonne Bridge,Buses,11234.0
+2012,9,Bayonne Bridge,Buses,8753.0
+2012,10,Bayonne Bridge,Buses,9078.0
+2012,11,Bayonne Bridge,Buses,10640.0
+2012,12,Bayonne Bridge,Buses,8586.0
+2012,1,Bayonne Bridge,Trucks,100270.0
+2012,2,Bayonne Bridge,Trucks,97751.0
+2012,3,Bayonne Bridge,Trucks,108283.0
+2012,4,Bayonne Bridge,Trucks,105266.0
+2012,5,Bayonne Bridge,Trucks,109652.0
+2012,6,Bayonne Bridge,Trucks,111144.0
+2012,7,Bayonne Bridge,Trucks,106459.0
+2012,8,Bayonne Bridge,Trucks,104994.0
+2012,9,Bayonne Bridge,Trucks,90962.0
+2012,10,Bayonne Bridge,Trucks,91510.0
+2012,11,Bayonne Bridge,Trucks,108428.0
+2012,12,Bayonne Bridge,Trucks,94295.0
+2012,1,Bayonne Bridge,Total Vehicles,1061906.0
+2012,2,Bayonne Bridge,Total Vehicles,1039786.0
+2012,3,Bayonne Bridge,Total Vehicles,1148825.0
+2012,4,Bayonne Bridge,Total Vehicles,1166113.0
+2012,5,Bayonne Bridge,Total Vehicles,1216872.0
+2012,6,Bayonne Bridge,Total Vehicles,1230779.0
+2012,7,Bayonne Bridge,Total Vehicles,1277963.0
+2012,8,Bayonne Bridge,Total Vehicles,1296117.0
+2012,9,Bayonne Bridge,Total Vehicles,1153291.0
+2012,10,Bayonne Bridge,Total Vehicles,1091633.0
+2012,11,Bayonne Bridge,Total Vehicles,1153915.0
+2012,12,Bayonne Bridge,Total Vehicles,1166420.0
+2013,1,All Crossings,Automobiles,8216417.0
+2013,2,All Crossings,Automobiles,7353012.0
+2013,3,All Crossings,Automobiles,8794256.0
+2013,4,All Crossings,Automobiles,8760101.0
+2013,5,All Crossings,Automobiles,9227283.0
+2013,6,All Crossings,Automobiles,9178849.0
+2013,7,All Crossings,Automobiles,9348192.0
+2013,8,All Crossings,Automobiles,9545880.0
+2013,9,All Crossings,Automobiles,8752102.0
+2013,10,All Crossings,Automobiles,9049069.0
+2013,11,All Crossings,Automobiles,8610969.0
+2013,12,All Crossings,Automobiles,8615632.0
+2013,1,All Crossings,Buses,234474.0
+2013,2,All Crossings,Buses,210454.0
+2013,3,All Crossings,Buses,243226.0
+2013,4,All Crossings,Buses,251224.0
+2013,5,All Crossings,Buses,260353.0
+2013,6,All Crossings,Buses,247917.0
+2013,7,All Crossings,Buses,263429.0
+2013,8,All Crossings,Buses,262242.0
+2013,9,All Crossings,Buses,237511.0
+2013,10,All Crossings,Buses,261268.0
+2013,11,All Crossings,Buses,235548.0
+2013,12,All Crossings,Buses,240576.0
+2013,1,All Crossings,Trucks,611738.0
+2013,2,All Crossings,Trucks,544007.0
+2013,3,All Crossings,Trucks,595870.0
+2013,4,All Crossings,Trucks,626963.0
+2013,5,All Crossings,Trucks,650444.0
+2013,6,All Crossings,Trucks,607211.0
+2013,7,All Crossings,Trucks,633631.0
+2013,8,All Crossings,Trucks,631733.0
+2013,9,All Crossings,Trucks,584812.0
+2013,10,All Crossings,Trucks,651046.0
+2013,11,All Crossings,Trucks,573618.0
+2013,12,All Crossings,Trucks,576706.0
+2013,1,All Crossings,Total Vehicles,9062629.0
+2013,2,All Crossings,Total Vehicles,8107473.0
+2013,3,All Crossings,Total Vehicles,9633352.0
+2013,4,All Crossings,Total Vehicles,9638288.0
+2013,5,All Crossings,Total Vehicles,10138080.0
+2013,6,All Crossings,Total Vehicles,10033977.0
+2013,7,All Crossings,Total Vehicles,10245252.0
+2013,8,All Crossings,Total Vehicles,10439855.0
+2013,9,All Crossings,Total Vehicles,9574425.0
+2013,10,All Crossings,Total Vehicles,9961383.0
+2013,11,All Crossings,Total Vehicles,9420135.0
+2013,12,All Crossings,Total Vehicles,9432914.0
+2013,1,Lincoln Tunnel,E-ZPass Usage (%),81.0
+2013,2,Lincoln Tunnel,E-ZPass Usage (%),80.7
+2013,3,Lincoln Tunnel,E-ZPass Usage (%),79.8
+2013,4,Lincoln Tunnel,E-ZPass Usage (%),80.4
+2013,5,Lincoln Tunnel,E-ZPass Usage (%),80.0
+2013,6,Lincoln Tunnel,E-ZPass Usage (%),79.2
+2013,7,Lincoln Tunnel,E-ZPass Usage (%),78.6
+2013,8,Lincoln Tunnel,E-ZPass Usage (%),78.6
+2013,9,Lincoln Tunnel,E-ZPass Usage (%),80.3
+2013,10,Lincoln Tunnel,E-ZPass Usage (%),81.4
+2013,11,Lincoln Tunnel,E-ZPass Usage (%),80.6
+2013,12,Lincoln Tunnel,E-ZPass Usage (%),80.4
+2013,1,Holland Tunnel,Automobiles,1219523.0
+2013,2,Holland Tunnel,Automobiles,1097250.0
+2013,3,Holland Tunnel,Automobiles,1326952.0
+2013,4,Holland Tunnel,Automobiles,1296866.0
+2013,5,Holland Tunnel,Automobiles,1356218.0
+2013,6,Holland Tunnel,Automobiles,1335536.0
+2013,7,Holland Tunnel,Automobiles,1306647.0
+2013,8,Holland Tunnel,Automobiles,1378856.0
+2013,9,Holland Tunnel,Automobiles,1303675.0
+2013,10,Holland Tunnel,Automobiles,1351104.0
+2013,11,Holland Tunnel,Automobiles,1301802.0
+2013,12,Holland Tunnel,Automobiles,1305674.0
+2013,1,Holland Tunnel,Buses,172246.0
+2013,2,Holland Tunnel,Buses,153534.0
+2013,3,Holland Tunnel,Buses,176558.0
+2013,4,Holland Tunnel,Buses,181173.0
+2013,5,Holland Tunnel,Buses,186529.0
+2013,6,Holland Tunnel,Buses,175656.0
+2013,7,Holland Tunnel,Buses,185458.0
+2013,8,Holland Tunnel,Buses,186154.0
+2013,9,Holland Tunnel,Buses,171687.0
+2013,10,Holland Tunnel,Buses,188012.0
+2013,11,Holland Tunnel,Buses,171875.0
+2013,12,Holland Tunnel,Buses,178956.0
+2013,1,Holland Tunnel,Trucks,82619.0
+2013,2,Holland Tunnel,Trucks,74588.0
+2013,3,Holland Tunnel,Trucks,84178.0
+2013,4,Holland Tunnel,Trucks,87944.0
+2013,5,Holland Tunnel,Trucks,91920.0
+2013,6,Holland Tunnel,Trucks,86168.0
+2013,7,Holland Tunnel,Trucks,87223.0
+2013,8,Holland Tunnel,Trucks,90951.0
+2013,9,Holland Tunnel,Trucks,86784.0
+2013,10,Holland Tunnel,Trucks,95470.0
+2013,11,Holland Tunnel,Trucks,86100.0
+2013,12,Holland Tunnel,Trucks,84064.0
+2013,1,Holland Tunnel,Total Vehicles,1474388.0
+2013,2,Holland Tunnel,Total Vehicles,1325372.0
+2013,3,Holland Tunnel,Total Vehicles,1587688.0
+2013,4,Holland Tunnel,Total Vehicles,1565983.0
+2013,5,Holland Tunnel,Total Vehicles,1634667.0
+2013,6,Holland Tunnel,Total Vehicles,1597360.0
+2013,7,Holland Tunnel,Total Vehicles,1579328.0
+2013,8,Holland Tunnel,Total Vehicles,1655961.0
+2013,9,Holland Tunnel,Total Vehicles,1562146.0
+2013,10,Holland Tunnel,Total Vehicles,1634586.0
+2013,11,Holland Tunnel,Total Vehicles,1559777.0
+2013,12,Holland Tunnel,Total Vehicles,1568694.0
+2013,1,Outerbridge Crossing,E-ZPass Usage (%),79.2
+2013,2,Outerbridge Crossing,E-ZPass Usage (%),79.3
+2013,3,Outerbridge Crossing,E-ZPass Usage (%),78.2
+2013,4,Outerbridge Crossing,E-ZPass Usage (%),78.9
+2013,5,Outerbridge Crossing,E-ZPass Usage (%),78.3
+2013,6,Outerbridge Crossing,E-ZPass Usage (%),77.6
+2013,7,Outerbridge Crossing,E-ZPass Usage (%),77.0
+2013,8,Outerbridge Crossing,E-ZPass Usage (%),77.0
+2013,9,Outerbridge Crossing,E-ZPass Usage (%),78.6
+2013,10,Outerbridge Crossing,E-ZPass Usage (%),79.6
+2013,11,Outerbridge Crossing,E-ZPass Usage (%),78.9
+2013,12,Outerbridge Crossing,E-ZPass Usage (%),78.4
+2013,1,Bayonne Bridge,Automobiles,962190.0
+2013,2,Bayonne Bridge,Automobiles,854167.0
+2013,3,Bayonne Bridge,Automobiles,1034280.0
+2013,4,Bayonne Bridge,Automobiles,1017343.0
+2013,5,Bayonne Bridge,Automobiles,1076043.0
+2013,6,Bayonne Bridge,Automobiles,1083832.0
+2013,7,Bayonne Bridge,Automobiles,1189012.0
+2013,8,Bayonne Bridge,Automobiles,1241481.0
+2013,9,Bayonne Bridge,Automobiles,1124392.0
+2013,10,Bayonne Bridge,Automobiles,1117146.0
+2013,11,Bayonne Bridge,Automobiles,1021910.0
+2013,12,Bayonne Bridge,Automobiles,1038184.0
+2013,1,Bayonne Bridge,Buses,8689.0
+2013,2,Bayonne Bridge,Buses,7817.0
+2013,3,Bayonne Bridge,Buses,9349.0
+2013,4,Bayonne Bridge,Buses,9786.0
+2013,5,Bayonne Bridge,Buses,9606.0
+2013,6,Bayonne Bridge,Buses,9622.0
+2013,7,Bayonne Bridge,Buses,10379.0
+2013,8,Bayonne Bridge,Buses,10470.0
+2013,9,Bayonne Bridge,Buses,8874.0
+2013,10,Bayonne Bridge,Buses,9848.0
+2013,11,Bayonne Bridge,Buses,8010.0
+2013,12,Bayonne Bridge,Buses,8181.0
+2013,1,Bayonne Bridge,Trucks,98080.0
+2013,2,Bayonne Bridge,Trucks,85752.0
+2013,3,Bayonne Bridge,Trucks,90900.0
+2013,4,Bayonne Bridge,Trucks,96045.0
+2013,5,Bayonne Bridge,Trucks,97157.0
+2013,6,Bayonne Bridge,Trucks,92866.0
+2013,7,Bayonne Bridge,Trucks,110489.0
+2013,8,Bayonne Bridge,Trucks,116861.0
+2013,9,Bayonne Bridge,Trucks,107682.0
+2013,10,Bayonne Bridge,Trucks,113319.0
+2013,11,Bayonne Bridge,Trucks,92644.0
+2013,12,Bayonne Bridge,Trucks,93854.0
+2013,1,Bayonne Bridge,Total Vehicles,1068959.0
+2013,2,Bayonne Bridge,Total Vehicles,947736.0
+2013,3,Bayonne Bridge,Total Vehicles,1134529.0
+2013,4,Bayonne Bridge,Total Vehicles,1123174.0
+2013,5,Bayonne Bridge,Total Vehicles,1182806.0
+2013,6,Bayonne Bridge,Total Vehicles,1186320.0
+2013,7,Bayonne Bridge,Total Vehicles,1309880.0
+2013,8,Bayonne Bridge,Total Vehicles,1368812.0
+2013,9,Bayonne Bridge,Total Vehicles,1240948.0
+2013,10,Bayonne Bridge,Total Vehicles,1240313.0
+2013,11,Bayonne Bridge,Total Vehicles,1122564.0
+2013,12,Bayonne Bridge,Total Vehicles,1140219.0
+2014,1,All Crossings,Automobiles,7581418.0
+2014,2,All Crossings,Automobiles,6785435.0
+2014,3,All Crossings,Automobiles,8524299.0
+2014,4,All Crossings,Automobiles,8680283.0
+2014,5,All Crossings,Automobiles,9269061.0
+2014,6,All Crossings,Automobiles,9099134.0
+2014,7,All Crossings,Automobiles,9264996.0
+2014,8,All Crossings,Automobiles,9554892.0
+2014,9,All Crossings,Automobiles,8766974.0
+2014,10,All Crossings,Automobiles,8970784.0
+2014,11,All Crossings,Automobiles,8578702.0
+2014,12,All Crossings,Automobiles,8888799.0
+2014,1,All Crossings,Buses,225163.0
+2014,2,All Crossings,Buses,205029.0
+2014,3,All Crossings,Buses,240845.0
+2014,4,All Crossings,Buses,249720.0
+2014,5,All Crossings,Buses,259101.0
+2014,6,All Crossings,Buses,254437.0
+2014,7,All Crossings,Buses,266166.0
+2014,8,All Crossings,Buses,262970.0
+2014,9,All Crossings,Buses,247833.0
+2014,10,All Crossings,Buses,265523.0
+2014,11,All Crossings,Buses,234049.0
+2014,12,All Crossings,Buses,247547.0
+2014,1,All Crossings,Trucks,564243.0
+2014,2,All Crossings,Trucks,505101.0
+2014,3,All Crossings,Trucks,597809.0
+2014,4,All Crossings,Trucks,615686.0
+2014,5,All Crossings,Trucks,630217.0
+2014,6,All Crossings,Trucks,599563.0
+2014,7,All Crossings,Trucks,606175.0
+2014,8,All Crossings,Trucks,584882.0
+2014,9,All Crossings,Trucks,599664.0
+2014,10,All Crossings,Trucks,635092.0
+2014,11,All Crossings,Trucks,555789.0
+2014,12,All Crossings,Trucks,600272.0
+2014,1,All Crossings,Total Vehicles,8370824.0
+2014,2,All Crossings,Total Vehicles,7495565.0
+2014,3,All Crossings,Total Vehicles,9362953.0
+2014,4,All Crossings,Total Vehicles,9545689.0
+2014,5,All Crossings,Total Vehicles,10158379.0
+2014,6,All Crossings,Total Vehicles,9953134.0
+2014,7,All Crossings,Total Vehicles,10137337.0
+2014,8,All Crossings,Total Vehicles,10402744.0
+2014,9,All Crossings,Total Vehicles,9614471.0
+2014,10,All Crossings,Total Vehicles,9871399.0
+2014,11,All Crossings,Total Vehicles,9368540.0
+2014,12,All Crossings,Total Vehicles,9736618.0
+2014,1,Lincoln Tunnel,E-ZPass Usage (%),81.8
+2014,2,Lincoln Tunnel,E-ZPass Usage (%),81.4
+2014,3,Lincoln Tunnel,E-ZPass Usage (%),80.8
+2014,4,Lincoln Tunnel,E-ZPass Usage (%),80.6
+2014,5,Lincoln Tunnel,E-ZPass Usage (%),80.1
+2014,6,Lincoln Tunnel,E-ZPass Usage (%),79.5
+2014,7,Lincoln Tunnel,E-ZPass Usage (%),79.0
+2014,8,Lincoln Tunnel,E-ZPass Usage (%),78.6
+2014,9,Lincoln Tunnel,E-ZPass Usage (%),80.9
+2014,10,Lincoln Tunnel,E-ZPass Usage (%),81.4
+2014,11,Lincoln Tunnel,E-ZPass Usage (%),80.8
+2014,12,Lincoln Tunnel,E-ZPass Usage (%),80.9
+2014,1,Holland Tunnel,Automobiles,1159422.0
+2014,2,Holland Tunnel,Automobiles,1050042.0
+2014,3,Holland Tunnel,Automobiles,1312849.0
+2014,4,Holland Tunnel,Automobiles,1322246.0
+2014,5,Holland Tunnel,Automobiles,1389716.0
+2014,6,Holland Tunnel,Automobiles,1363822.0
+2014,7,Holland Tunnel,Automobiles,1326877.0
+2014,8,Holland Tunnel,Automobiles,1369748.0
+2014,9,Holland Tunnel,Automobiles,1306417.0
+2014,10,Holland Tunnel,Automobiles,1368904.0
+2014,11,Holland Tunnel,Automobiles,1294683.0
+2014,12,Holland Tunnel,Automobiles,1332199.0
+2014,1,Holland Tunnel,Buses,168063.0
+2014,2,Holland Tunnel,Buses,152260.0
+2014,3,Holland Tunnel,Buses,176087.0
+2014,4,Holland Tunnel,Buses,182730.0
+2014,5,Holland Tunnel,Buses,185988.0
+2014,6,Holland Tunnel,Buses,181313.0
+2014,7,Holland Tunnel,Buses,187178.0
+2014,8,Holland Tunnel,Buses,186013.0
+2014,9,Holland Tunnel,Buses,180691.0
+2014,10,Holland Tunnel,Buses,193430.0
+2014,11,Holland Tunnel,Buses,171803.0
+2014,12,Holland Tunnel,Buses,185247.0
+2014,1,Holland Tunnel,Trucks,82023.0
+2014,2,Holland Tunnel,Trucks,75157.0
+2014,3,Holland Tunnel,Trucks,85649.0
+2014,4,Holland Tunnel,Trucks,89825.0
+2014,5,Holland Tunnel,Trucks,90594.0
+2014,6,Holland Tunnel,Trucks,90193.0
+2014,7,Holland Tunnel,Trucks,88994.0
+2014,8,Holland Tunnel,Trucks,87456.0
+2014,9,Holland Tunnel,Trucks,89193.0
+2014,10,Holland Tunnel,Trucks,96094.0
+2014,11,Holland Tunnel,Trucks,82058.0
+2014,12,Holland Tunnel,Trucks,86001.0
+2014,1,Holland Tunnel,Total Vehicles,1409508.0
+2014,2,Holland Tunnel,Total Vehicles,1277459.0
+2014,3,Holland Tunnel,Total Vehicles,1574585.0
+2014,4,Holland Tunnel,Total Vehicles,1594801.0
+2014,5,Holland Tunnel,Total Vehicles,1666298.0
+2014,6,Holland Tunnel,Total Vehicles,1635328.0
+2014,7,Holland Tunnel,Total Vehicles,1603049.0
+2014,8,Holland Tunnel,Total Vehicles,1643217.0
+2014,9,Holland Tunnel,Total Vehicles,1576301.0
+2014,10,Holland Tunnel,Total Vehicles,1658428.0
+2014,11,Holland Tunnel,Total Vehicles,1548544.0
+2014,12,Holland Tunnel,Total Vehicles,1603447.0
+2014,1,Outerbridge Crossing,E-ZPass Usage (%),79.8
+2014,2,Outerbridge Crossing,E-ZPass Usage (%),80.0
+2014,3,Outerbridge Crossing,E-ZPass Usage (%),79.3
+2014,4,Outerbridge Crossing,E-ZPass Usage (%),79.3
+2014,5,Outerbridge Crossing,E-ZPass Usage (%),78.7
+2014,6,Outerbridge Crossing,E-ZPass Usage (%),78.4
+2014,7,Outerbridge Crossing,E-ZPass Usage (%),77.8
+2014,8,Outerbridge Crossing,E-ZPass Usage (%),77.0
+2014,9,Outerbridge Crossing,E-ZPass Usage (%),79.4
+2014,10,Outerbridge Crossing,E-ZPass Usage (%),80.1
+2014,11,Outerbridge Crossing,E-ZPass Usage (%),79.5
+2014,12,Outerbridge Crossing,E-ZPass Usage (%),79.4
+2014,1,Bayonne Bridge,Automobiles,878738.0
+2014,2,Bayonne Bridge,Automobiles,789584.0
+2014,3,Bayonne Bridge,Automobiles,995437.0
+2014,4,Bayonne Bridge,Automobiles,1051963.0
+2014,5,Bayonne Bridge,Automobiles,1138786.0
+2014,6,Bayonne Bridge,Automobiles,1114883.0
+2014,7,Bayonne Bridge,Automobiles,1154540.0
+2014,8,Bayonne Bridge,Automobiles,1208704.0
+2014,9,Bayonne Bridge,Automobiles,1074889.0
+2014,10,Bayonne Bridge,Automobiles,1080707.0
+2014,11,Bayonne Bridge,Automobiles,1045803.0
+2014,12,Bayonne Bridge,Automobiles,1083542.0
+2014,1,Bayonne Bridge,Buses,7699.0
+2014,2,Bayonne Bridge,Buses,7186.0
+2014,3,Bayonne Bridge,Buses,8699.0
+2014,4,Bayonne Bridge,Buses,9074.0
+2014,5,Bayonne Bridge,Buses,10037.0
+2014,6,Bayonne Bridge,Buses,10102.0
+2014,7,Bayonne Bridge,Buses,10418.0
+2014,8,Bayonne Bridge,Buses,10473.0
+2014,9,Bayonne Bridge,Buses,9521.0
+2014,10,Bayonne Bridge,Buses,10408.0
+2014,11,Bayonne Bridge,Buses,8641.0
+2014,12,Bayonne Bridge,Buses,8914.0
+2014,1,Bayonne Bridge,Trucks,89229.0
+2014,2,Bayonne Bridge,Trucks,79953.0
+2014,3,Bayonne Bridge,Trucks,95669.0
+2014,4,Bayonne Bridge,Trucks,95572.0
+2014,5,Bayonne Bridge,Trucks,100432.0
+2014,6,Bayonne Bridge,Trucks,101973.0
+2014,7,Bayonne Bridge,Trucks,105861.0
+2014,8,Bayonne Bridge,Trucks,98970.0
+2014,9,Bayonne Bridge,Trucks,100095.0
+2014,10,Bayonne Bridge,Trucks,102307.0
+2014,11,Bayonne Bridge,Trucks,85352.0
+2014,12,Bayonne Bridge,Trucks,92313.0
+2014,1,Bayonne Bridge,Total Vehicles,975666.0
+2014,2,Bayonne Bridge,Total Vehicles,876723.0
+2014,3,Bayonne Bridge,Total Vehicles,1099805.0
+2014,4,Bayonne Bridge,Total Vehicles,1156609.0
+2014,5,Bayonne Bridge,Total Vehicles,1249255.0
+2014,6,Bayonne Bridge,Total Vehicles,1226958.0
+2014,7,Bayonne Bridge,Total Vehicles,1270819.0
+2014,8,Bayonne Bridge,Total Vehicles,1318147.0
+2014,9,Bayonne Bridge,Total Vehicles,1184505.0
+2014,10,Bayonne Bridge,Total Vehicles,1193422.0
+2014,11,Bayonne Bridge,Total Vehicles,1139796.0
+2014,12,Bayonne Bridge,Total Vehicles,1184769.0
+2015,1,All Crossings,Automobiles,7644253.0
+2015,2,All Crossings,Automobiles,7182428.0
+2015,3,All Crossings,Automobiles,8398380.0
+2015,4,All Crossings,Automobiles,8791886.0
+2015,5,All Crossings,Automobiles,9381274.0
+2015,6,All Crossings,Automobiles,9136614.0
+2015,7,All Crossings,Automobiles,9503847.0
+2015,8,All Crossings,Automobiles,9740436.0
+2015,9,All Crossings,Automobiles,8829925.0
+2015,10,All Crossings,Automobiles,9147969.0
+2015,11,All Crossings,Automobiles,8834152.0
+2015,12,All Crossings,Automobiles,9121287.0
+2015,1,All Crossings,Buses,220716.0
+2015,2,All Crossings,Buses,212400.0
+2015,3,All Crossings,Buses,247405.0
+2015,4,All Crossings,Buses,252958.0
+2015,5,All Crossings,Buses,254964.0
+2015,6,All Crossings,Buses,258920.0
+2015,7,All Crossings,Buses,269205.0
+2015,8,All Crossings,Buses,259248.0
+2015,9,All Crossings,Buses,246142.0
+2015,10,All Crossings,Buses,259664.0
+2015,11,All Crossings,Buses,238194.0
+2015,12,All Crossings,Buses,249656.0
+2015,1,All Crossings,Trucks,538771.0
+2015,2,All Crossings,Trucks,518123.0
+2015,3,All Crossings,Trucks,600832.0
+2015,4,All Crossings,Trucks,612201.0
+2015,5,All Crossings,Trucks,614575.0
+2015,6,All Crossings,Trucks,641848.0
+2015,7,All Crossings,Trucks,644134.0
+2015,8,All Crossings,Trucks,622238.0
+2015,9,All Crossings,Trucks,622218.0
+2015,10,All Crossings,Trucks,645390.0
+2015,11,All Crossings,Trucks,588116.0
+2015,12,All Crossings,Trucks,616398.0
+2015,1,All Crossings,Total Vehicles,8403740.0
+2015,2,All Crossings,Total Vehicles,7912951.0
+2015,3,All Crossings,Total Vehicles,9246617.0
+2015,4,All Crossings,Total Vehicles,9657045.0
+2015,5,All Crossings,Total Vehicles,10250813.0
+2015,6,All Crossings,Total Vehicles,10037382.0
+2015,7,All Crossings,Total Vehicles,10417186.0
+2015,8,All Crossings,Total Vehicles,10621922.0
+2015,9,All Crossings,Total Vehicles,9698285.0
+2015,10,All Crossings,Total Vehicles,10053023.0
+2015,11,All Crossings,Total Vehicles,9660462.0
+2015,12,All Crossings,Total Vehicles,9987341.0
+2015,1,Lincoln Tunnel,E-ZPass Usage (%),81.6
+2015,2,Lincoln Tunnel,E-ZPass Usage (%),81.8
+2015,3,Lincoln Tunnel,E-ZPass Usage (%),81.4
+2015,4,Lincoln Tunnel,E-ZPass Usage (%),81.2
+2015,5,Lincoln Tunnel,E-ZPass Usage (%),80.3
+2015,6,Lincoln Tunnel,E-ZPass Usage (%),80.8
+2015,7,Lincoln Tunnel,E-ZPass Usage (%),79.6
+2015,8,Lincoln Tunnel,E-ZPass Usage (%),79.7
+2015,9,Lincoln Tunnel,E-ZPass Usage (%),81.2
+2015,10,Lincoln Tunnel,E-ZPass Usage (%),82.0
+2015,11,Lincoln Tunnel,E-ZPass Usage (%),81.7
+2015,12,Lincoln Tunnel,E-ZPass Usage (%),81.7
+2015,1,Holland Tunnel,Automobiles,1160866.0
+2015,2,Holland Tunnel,Automobiles,1112701.0
+2015,3,Holland Tunnel,Automobiles,1311351.0
+2015,4,Holland Tunnel,Automobiles,1320491.0
+2015,5,Holland Tunnel,Automobiles,1395215.0
+2015,6,Holland Tunnel,Automobiles,1329203.0
+2015,7,Holland Tunnel,Automobiles,1330841.0
+2015,8,Holland Tunnel,Automobiles,1384856.0
+2015,9,Holland Tunnel,Automobiles,1285083.0
+2015,10,Holland Tunnel,Automobiles,1390624.0
+2015,11,Holland Tunnel,Automobiles,1327395.0
+2015,12,Holland Tunnel,Automobiles,1357457.0
+2015,1,Holland Tunnel,Buses,165278.0
+2015,2,Holland Tunnel,Buses,157239.0
+2015,3,Holland Tunnel,Buses,182622.0
+2015,4,Holland Tunnel,Buses,185596.0
+2015,5,Holland Tunnel,Buses,182975.0
+2015,6,Holland Tunnel,Buses,186037.0
+2015,7,Holland Tunnel,Buses,190153.0
+2015,8,Holland Tunnel,Buses,184868.0
+2015,9,Holland Tunnel,Buses,180078.0
+2015,10,Holland Tunnel,Buses,188112.0
+2015,11,Holland Tunnel,Buses,175044.0
+2015,12,Holland Tunnel,Buses,186868.0
+2015,1,Holland Tunnel,Trucks,75344.0
+2015,2,Holland Tunnel,Trucks,74594.0
+2015,3,Holland Tunnel,Trucks,88303.0
+2015,4,Holland Tunnel,Trucks,90411.0
+2015,5,Holland Tunnel,Trucks,90996.0
+2015,6,Holland Tunnel,Trucks,95582.0
+2015,7,Holland Tunnel,Trucks,93453.0
+2015,8,Holland Tunnel,Trucks,90275.0
+2015,9,Holland Tunnel,Trucks,90671.0
+2015,10,Holland Tunnel,Trucks,95649.0
+2015,11,Holland Tunnel,Trucks,87751.0
+2015,12,Holland Tunnel,Trucks,87606.0
+2015,1,Holland Tunnel,Total Vehicles,1401488.0
+2015,2,Holland Tunnel,Total Vehicles,1344534.0
+2015,3,Holland Tunnel,Total Vehicles,1582276.0
+2015,4,Holland Tunnel,Total Vehicles,1596498.0
+2015,5,Holland Tunnel,Total Vehicles,1669186.0
+2015,6,Holland Tunnel,Total Vehicles,1610822.0
+2015,7,Holland Tunnel,Total Vehicles,1614447.0
+2015,8,Holland Tunnel,Total Vehicles,1659999.0
+2015,9,Holland Tunnel,Total Vehicles,1555832.0
+2015,10,Holland Tunnel,Total Vehicles,1674385.0
+2015,11,Holland Tunnel,Total Vehicles,1590190.0
+2015,12,Holland Tunnel,Total Vehicles,1631931.0
+2015,1,Outerbridge Crossing,E-ZPass Usage (%),80.2
+2015,2,Outerbridge Crossing,E-ZPass Usage (%),80.8
+2015,3,Outerbridge Crossing,E-ZPass Usage (%),80.6
+2015,4,Outerbridge Crossing,E-ZPass Usage (%),80.3
+2015,5,Outerbridge Crossing,E-ZPass Usage (%),79.1
+2015,6,Outerbridge Crossing,E-ZPass Usage (%),79.6
+2015,7,Outerbridge Crossing,E-ZPass Usage (%),78.2
+2015,8,Outerbridge Crossing,E-ZPass Usage (%),78.2
+2015,9,Outerbridge Crossing,E-ZPass Usage (%),79.8
+2015,10,Outerbridge Crossing,E-ZPass Usage (%),80.9
+2015,11,Outerbridge Crossing,E-ZPass Usage (%),80.7
+2015,12,Outerbridge Crossing,E-ZPass Usage (%),80.6
+2015,1,Bayonne Bridge,Automobiles,934463.0
+2015,2,Bayonne Bridge,Automobiles,890153.0
+2015,3,Bayonne Bridge,Automobiles,1036220.0
+2015,4,Bayonne Bridge,Automobiles,1111197.0
+2015,5,Bayonne Bridge,Automobiles,1147791.0
+2015,6,Bayonne Bridge,Automobiles,1129225.0
+2015,7,Bayonne Bridge,Automobiles,1216797.0
+2015,8,Bayonne Bridge,Automobiles,1233125.0
+2015,9,Bayonne Bridge,Automobiles,1140655.0
+2015,10,Bayonne Bridge,Automobiles,1183866.0
+2015,11,Bayonne Bridge,Automobiles,1159648.0
+2015,12,Bayonne Bridge,Automobiles,1196600.0
+2015,1,Bayonne Bridge,Buses,8133.0
+2015,2,Bayonne Bridge,Buses,8303.0
+2015,3,Bayonne Bridge,Buses,9755.0
+2015,4,Bayonne Bridge,Buses,10131.0
+2015,5,Bayonne Bridge,Buses,10323.0
+2015,6,Bayonne Bridge,Buses,10899.0
+2015,7,Bayonne Bridge,Buses,10751.0
+2015,8,Bayonne Bridge,Buses,10049.0
+2015,9,Bayonne Bridge,Buses,9986.0
+2015,10,Bayonne Bridge,Buses,10481.0
+2015,11,Bayonne Bridge,Buses,8982.0
+2015,12,Bayonne Bridge,Buses,9580.0
+2015,1,Bayonne Bridge,Trucks,82768.0
+2015,2,Bayonne Bridge,Trucks,80624.0
+2015,3,Bayonne Bridge,Trucks,94005.0
+2015,4,Bayonne Bridge,Trucks,97272.0
+2015,5,Bayonne Bridge,Trucks,97818.0
+2015,6,Bayonne Bridge,Trucks,103958.0
+2015,7,Bayonne Bridge,Trucks,106933.0
+2015,8,Bayonne Bridge,Trucks,100223.0
+2015,9,Bayonne Bridge,Trucks,101405.0
+2015,10,Bayonne Bridge,Trucks,105058.0
+2015,11,Bayonne Bridge,Trucks,95133.0
+2015,12,Bayonne Bridge,Trucks,100858.0
+2015,1,Bayonne Bridge,Total Vehicles,1025364.0
+2015,2,Bayonne Bridge,Total Vehicles,979080.0
+2015,3,Bayonne Bridge,Total Vehicles,1139980.0
+2015,4,Bayonne Bridge,Total Vehicles,1218600.0
+2015,5,Bayonne Bridge,Total Vehicles,1255932.0
+2015,6,Bayonne Bridge,Total Vehicles,1244082.0
+2015,7,Bayonne Bridge,Total Vehicles,1334481.0
+2015,8,Bayonne Bridge,Total Vehicles,1343397.0
+2015,9,Bayonne Bridge,Total Vehicles,1252046.0
+2015,10,Bayonne Bridge,Total Vehicles,1299405.0
+2015,11,Bayonne Bridge,Total Vehicles,1263763.0
+2015,12,Bayonne Bridge,Total Vehicles,1307038.0
+2016,1,All Crossings,Automobiles,7851632.0
+2016,2,All Crossings,Automobiles,7901475.0
+2016,3,All Crossings,Automobiles,8994065.0
+2016,4,All Crossings,Automobiles,8916731.0
+2016,5,All Crossings,Automobiles,9455656.0
+2016,6,All Crossings,Automobiles,9358815.0
+2016,7,All Crossings,Automobiles,9726681.0
+2016,8,All Crossings,Automobiles,9823207.0
+2016,9,All Crossings,Automobiles,9105276.0
+2016,10,All Crossings,Automobiles,9276273.0
+2016,11,All Crossings,Automobiles,8935522.0
+2016,12,All Crossings,Automobiles,9175292.0
+2016,1,All Crossings,Buses,218573.0
+2016,2,All Crossings,Buses,223572.0
+2016,3,All Crossings,Buses,255471.0
+2016,4,All Crossings,Buses,247304.0
+2016,5,All Crossings,Buses,256015.0
+2016,6,All Crossings,Buses,258901.0
+2016,7,All Crossings,Buses,259400.0
+2016,8,All Crossings,Buses,268320.0
+2016,9,All Crossings,Buses,247412.0
+2016,10,All Crossings,Buses,252984.0
+2016,11,All Crossings,Buses,240410.0
+2016,12,All Crossings,Buses,243445.0
+2016,1,All Crossings,Trucks,542634.0
+2016,2,All Crossings,Trucks,556800.0
+2016,3,All Crossings,Trucks,631436.0
+2016,4,All Crossings,Trucks,606070.0
+2016,5,All Crossings,Trucks,614830.0
+2016,6,All Crossings,Trucks,644843.0
+2016,7,All Crossings,Trucks,592681.0
+2016,8,All Crossings,Trucks,643455.0
+2016,9,All Crossings,Trucks,614073.0
+2016,10,All Crossings,Trucks,614283.0
+2016,11,All Crossings,Trucks,609826.0
+2016,12,All Crossings,Trucks,608008.0
+2016,1,All Crossings,Total Vehicles,8612839.0
+2016,2,All Crossings,Total Vehicles,8681847.0
+2016,3,All Crossings,Total Vehicles,9880972.0
+2016,4,All Crossings,Total Vehicles,9770105.0
+2016,5,All Crossings,Total Vehicles,10326501.0
+2016,6,All Crossings,Total Vehicles,10262559.0
+2016,7,All Crossings,Total Vehicles,10578762.0
+2016,8,All Crossings,Total Vehicles,10734982.0
+2016,9,All Crossings,Total Vehicles,9966761.0
+2016,10,All Crossings,Total Vehicles,10143540.0
+2016,11,All Crossings,Total Vehicles,9785758.0
+2016,12,All Crossings,Total Vehicles,10026745.0
+2016,1,Lincoln Tunnel,E-ZPass Usage (%),82.6
+2016,2,Lincoln Tunnel,E-ZPass Usage (%),82.4
+2016,3,Lincoln Tunnel,E-ZPass Usage (%),82.2
+2016,4,Lincoln Tunnel,E-ZPass Usage (%),81.8
+2016,5,Lincoln Tunnel,E-ZPass Usage (%),81.5
+2016,6,Lincoln Tunnel,E-ZPass Usage (%),81.3
+2016,7,Lincoln Tunnel,E-ZPass Usage (%),79.6
+2016,8,Lincoln Tunnel,E-ZPass Usage (%),80.6
+2016,9,Lincoln Tunnel,E-ZPass Usage (%),81.7
+2016,10,Lincoln Tunnel,E-ZPass Usage (%),82.1
+2016,11,Lincoln Tunnel,E-ZPass Usage (%),82.2
+2016,12,Lincoln Tunnel,E-ZPass Usage (%),81.8
+2016,1,Holland Tunnel,Automobiles,1179345.0
+2016,2,Holland Tunnel,Automobiles,1204833.0
+2016,3,Holland Tunnel,Automobiles,1347730.0
+2016,4,Holland Tunnel,Automobiles,1334841.0
+2016,5,Holland Tunnel,Automobiles,1413596.0
+2016,6,Holland Tunnel,Automobiles,1368607.0
+2016,7,Holland Tunnel,Automobiles,1377526.0
+2016,8,Holland Tunnel,Automobiles,1373425.0
+2016,9,Holland Tunnel,Automobiles,1324441.0
+2016,10,Holland Tunnel,Automobiles,1383619.0
+2016,11,Holland Tunnel,Automobiles,1322573.0
+2016,12,Holland Tunnel,Automobiles,1362347.0
+2016,1,Holland Tunnel,Buses,163016.0
+2016,2,Holland Tunnel,Buses,165370.0
+2016,3,Holland Tunnel,Buses,189426.0
+2016,4,Holland Tunnel,Buses,180459.0
+2016,5,Holland Tunnel,Buses,184456.0
+2016,6,Holland Tunnel,Buses,185381.0
+2016,7,Holland Tunnel,Buses,181539.0
+2016,8,Holland Tunnel,Buses,191812.0
+2016,9,Holland Tunnel,Buses,180409.0
+2016,10,Holland Tunnel,Buses,183710.0
+2016,11,Holland Tunnel,Buses,176492.0
+2016,12,Holland Tunnel,Buses,181466.0
+2016,1,Holland Tunnel,Trucks,77651.0
+2016,2,Holland Tunnel,Trucks,81087.0
+2016,3,Holland Tunnel,Trucks,93251.0
+2016,4,Holland Tunnel,Trucks,88789.0
+2016,5,Holland Tunnel,Trucks,89902.0
+2016,6,Holland Tunnel,Trucks,92952.0
+2016,7,Holland Tunnel,Trucks,84805.0
+2016,8,Holland Tunnel,Trucks,93461.0
+2016,9,Holland Tunnel,Trucks,89673.0
+2016,10,Holland Tunnel,Trucks,89855.0
+2016,11,Holland Tunnel,Trucks,87396.0
+2016,12,Holland Tunnel,Trucks,85678.0
+2016,1,Holland Tunnel,Total Vehicles,1420012.0
+2016,2,Holland Tunnel,Total Vehicles,1451290.0
+2016,3,Holland Tunnel,Total Vehicles,1630407.0
+2016,4,Holland Tunnel,Total Vehicles,1604089.0
+2016,5,Holland Tunnel,Total Vehicles,1687954.0
+2016,6,Holland Tunnel,Total Vehicles,1646940.0
+2016,7,Holland Tunnel,Total Vehicles,1643870.0
+2016,8,Holland Tunnel,Total Vehicles,1658698.0
+2016,9,Holland Tunnel,Total Vehicles,1594523.0
+2016,10,Holland Tunnel,Total Vehicles,1657184.0
+2016,11,Holland Tunnel,Total Vehicles,1586461.0
+2016,12,Holland Tunnel,Total Vehicles,1629491.0
+2016,1,Outerbridge Crossing,E-ZPass Usage (%),81.6
+2016,2,Outerbridge Crossing,E-ZPass Usage (%),81.7
+2016,3,Outerbridge Crossing,E-ZPass Usage (%),81.3
+2016,4,Outerbridge Crossing,E-ZPass Usage (%),81.2
+2016,5,Outerbridge Crossing,E-ZPass Usage (%),80.8
+2016,6,Outerbridge Crossing,E-ZPass Usage (%),80.5
+2016,7,Outerbridge Crossing,E-ZPass Usage (%),78.9
+2016,8,Outerbridge Crossing,E-ZPass Usage (%),79.7
+2016,9,Outerbridge Crossing,E-ZPass Usage (%),80.7
+2016,10,Outerbridge Crossing,E-ZPass Usage (%),81.5
+2016,11,Outerbridge Crossing,E-ZPass Usage (%),81.7
+2016,12,Outerbridge Crossing,E-ZPass Usage (%),81.4
+2016,1,Bayonne Bridge,Automobiles,1023846.0
+2016,2,Bayonne Bridge,Automobiles,1028548.0
+2016,3,Bayonne Bridge,Automobiles,1175259.0
+2016,4,Bayonne Bridge,Automobiles,1185117.0
+2016,5,Bayonne Bridge,Automobiles,1267726.0
+2016,6,Bayonne Bridge,Automobiles,1258240.0
+2016,7,Bayonne Bridge,Automobiles,1322578.0
+2016,8,Bayonne Bridge,Automobiles,1321535.0
+2016,9,Bayonne Bridge,Automobiles,1205452.0
+2016,10,Bayonne Bridge,Automobiles,1198114.0
+2016,11,Bayonne Bridge,Automobiles,1170694.0
+2016,12,Bayonne Bridge,Automobiles,1210299.0
+2016,1,Bayonne Bridge,Buses,8344.0
+2016,2,Bayonne Bridge,Buses,8482.0
+2016,3,Bayonne Bridge,Buses,9917.0
+2016,4,Bayonne Bridge,Buses,9951.0
+2016,5,Bayonne Bridge,Buses,10563.0
+2016,6,Bayonne Bridge,Buses,10986.0
+2016,7,Bayonne Bridge,Buses,10757.0
+2016,8,Bayonne Bridge,Buses,11255.0
+2016,9,Bayonne Bridge,Buses,9816.0
+2016,10,Bayonne Bridge,Buses,9931.0
+2016,11,Bayonne Bridge,Buses,9537.0
+2016,12,Bayonne Bridge,Buses,9309.0
+2016,1,Bayonne Bridge,Trucks,88214.0
+2016,2,Bayonne Bridge,Trucks,89523.0
+2016,3,Bayonne Bridge,Trucks,102090.0
+2016,4,Bayonne Bridge,Trucks,97767.0
+2016,5,Bayonne Bridge,Trucks,98124.0
+2016,6,Bayonne Bridge,Trucks,104874.0
+2016,7,Bayonne Bridge,Trucks,95622.0
+2016,8,Bayonne Bridge,Trucks,101702.0
+2016,9,Bayonne Bridge,Trucks,98409.0
+2016,10,Bayonne Bridge,Trucks,95554.0
+2016,11,Bayonne Bridge,Trucks,96709.0
+2016,12,Bayonne Bridge,Trucks,96963.0
+2016,1,Bayonne Bridge,Total Vehicles,1120404.0
+2016,2,Bayonne Bridge,Total Vehicles,1126553.0
+2016,3,Bayonne Bridge,Total Vehicles,1287266.0
+2016,4,Bayonne Bridge,Total Vehicles,1292835.0
+2016,5,Bayonne Bridge,Total Vehicles,1376413.0
+2016,6,Bayonne Bridge,Total Vehicles,1374100.0
+2016,7,Bayonne Bridge,Total Vehicles,1428957.0
+2016,8,Bayonne Bridge,Total Vehicles,1434492.0
+2016,9,Bayonne Bridge,Total Vehicles,1313677.0
+2016,10,Bayonne Bridge,Total Vehicles,1303599.0
+2016,11,Bayonne Bridge,Total Vehicles,1276940.0
+2016,12,Bayonne Bridge,Total Vehicles,1316571.0
+2017,1,All Crossings,Automobiles,8303266.0
+2017,2,All Crossings,Automobiles,7704449.0
+2017,3,All Crossings,Automobiles,8577084.0
+2017,4,All Crossings,Automobiles,9143075.0
+2017,5,All Crossings,Automobiles,9429117.0
+2017,6,All Crossings,Automobiles,9454253.0
+2017,7,All Crossings,Automobiles,9791872.0
+2017,8,All Crossings,Automobiles,9879403.0
+2017,9,All Crossings,Automobiles,9213345.0
+2017,10,All Crossings,Automobiles,9391364.0
+2017,11,All Crossings,Automobiles,9031438.0
+2017,12,All Crossings,Automobiles,9193698.0
+2017,1,All Crossings,Buses,229804.0
+2017,2,All Crossings,Buses,211571.0
+2017,3,All Crossings,Buses,241926.0
+2017,4,All Crossings,Buses,239964.0
+2017,5,All Crossings,Buses,259601.0
+2017,6,All Crossings,Buses,259384.0
+2017,7,All Crossings,Buses,261899.0
+2017,8,All Crossings,Buses,268170.0
+2017,9,All Crossings,Buses,243816.0
+2017,10,All Crossings,Buses,258844.0
+2017,11,All Crossings,Buses,245496.0
+2017,12,All Crossings,Buses,241375.0
+2017,1,All Crossings,Trucks,569124.0
+2017,2,All Crossings,Trucks,531124.0
+2017,3,All Crossings,Trucks,614650.0
+2017,4,All Crossings,Trucks,580321.0
+2017,5,All Crossings,Trucks,644415.0
+2017,6,All Crossings,Trucks,648428.0
+2017,7,All Crossings,Trucks,598301.0
+2017,8,All Crossings,Trucks,657753.0
+2017,9,All Crossings,Trucks,614732.0
+2017,10,All Crossings,Trucks,645106.0
+2017,11,All Crossings,Trucks,620752.0
+2017,12,All Crossings,Trucks,595471.0
+2017,1,All Crossings,Total Vehicles,9102194.0
+2017,2,All Crossings,Total Vehicles,8447144.0
+2017,3,All Crossings,Total Vehicles,9433660.0
+2017,4,All Crossings,Total Vehicles,9963360.0
+2017,5,All Crossings,Total Vehicles,10333133.0
+2017,6,All Crossings,Total Vehicles,10362065.0
+2017,7,All Crossings,Total Vehicles,10652072.0
+2017,8,All Crossings,Total Vehicles,10805326.0
+2017,9,All Crossings,Total Vehicles,10071893.0
+2017,10,All Crossings,Total Vehicles,10295314.0
+2017,11,All Crossings,Total Vehicles,9897686.0
+2017,12,All Crossings,Total Vehicles,10030544.0
+2017,1,Lincoln Tunnel,E-ZPass Usage (%),83.1
+2017,2,Lincoln Tunnel,E-ZPass Usage (%),83.2
+2017,3,Lincoln Tunnel,E-ZPass Usage (%),83.1
+2017,4,Lincoln Tunnel,E-ZPass Usage (%),82.3
+2017,5,Lincoln Tunnel,E-ZPass Usage (%),82.9
+2017,6,Lincoln Tunnel,E-ZPass Usage (%),82.9
+2017,7,Lincoln Tunnel,E-ZPass Usage (%),81.8
+2017,8,Lincoln Tunnel,E-ZPass Usage (%),83.1
+2017,9,Lincoln Tunnel,E-ZPass Usage (%),83.7
+2017,10,Lincoln Tunnel,E-ZPass Usage (%),84.5
+2017,11,Lincoln Tunnel,E-ZPass Usage (%),84.4
+2017,12,Lincoln Tunnel,E-ZPass Usage (%),83.9
+2017,1,Holland Tunnel,Automobiles,1228194.0
+2017,2,Holland Tunnel,Automobiles,1153453.0
+2017,3,Holland Tunnel,Automobiles,1283209.0
+2017,4,Holland Tunnel,Automobiles,1350422.0
+2017,5,Holland Tunnel,Automobiles,1370134.0
+2017,6,Holland Tunnel,Automobiles,1358222.0
+2017,7,Holland Tunnel,Automobiles,1352605.0
+2017,8,Holland Tunnel,Automobiles,1363452.0
+2017,9,Holland Tunnel,Automobiles,1343010.0
+2017,10,Holland Tunnel,Automobiles,1381436.0
+2017,11,Holland Tunnel,Automobiles,1310582.0
+2017,12,Holland Tunnel,Automobiles,1346254.0
+2017,1,Holland Tunnel,Buses,170346.0
+2017,2,Holland Tunnel,Buses,156633.0
+2017,3,Holland Tunnel,Buses,178538.0
+2017,4,Holland Tunnel,Buses,175732.0
+2017,5,Holland Tunnel,Buses,187157.0
+2017,6,Holland Tunnel,Buses,186184.0
+2017,7,Holland Tunnel,Buses,185731.0
+2017,8,Holland Tunnel,Buses,193325.0
+2017,9,Holland Tunnel,Buses,178305.0
+2017,10,Holland Tunnel,Buses,187785.0
+2017,11,Holland Tunnel,Buses,181165.0
+2017,12,Holland Tunnel,Buses,180029.0
+2017,1,Holland Tunnel,Trucks,81197.0
+2017,2,Holland Tunnel,Trucks,76924.0
+2017,3,Holland Tunnel,Trucks,86876.0
+2017,4,Holland Tunnel,Trucks,82323.0
+2017,5,Holland Tunnel,Trucks,89831.0
+2017,6,Holland Tunnel,Trucks,90485.0
+2017,7,Holland Tunnel,Trucks,81607.0
+2017,8,Holland Tunnel,Trucks,92421.0
+2017,9,Holland Tunnel,Trucks,88725.0
+2017,10,Holland Tunnel,Trucks,93771.0
+2017,11,Holland Tunnel,Trucks,90542.0
+2017,12,Holland Tunnel,Trucks,82605.0
+2017,1,Holland Tunnel,Total Vehicles,1479737.0
+2017,2,Holland Tunnel,Total Vehicles,1387010.0
+2017,3,Holland Tunnel,Total Vehicles,1548623.0
+2017,4,Holland Tunnel,Total Vehicles,1608477.0
+2017,5,Holland Tunnel,Total Vehicles,1647122.0
+2017,6,Holland Tunnel,Total Vehicles,1634891.0
+2017,7,Holland Tunnel,Total Vehicles,1619943.0
+2017,8,Holland Tunnel,Total Vehicles,1649198.0
+2017,9,Holland Tunnel,Total Vehicles,1610040.0
+2017,10,Holland Tunnel,Total Vehicles,1662992.0
+2017,11,Holland Tunnel,Total Vehicles,1582289.0
+2017,12,Holland Tunnel,Total Vehicles,1608888.0
+2017,1,Outerbridge Crossing,E-ZPass Usage (%),82.7
+2017,2,Outerbridge Crossing,E-ZPass Usage (%),82.8
+2017,3,Outerbridge Crossing,E-ZPass Usage (%),83.1
+2017,4,Outerbridge Crossing,E-ZPass Usage (%),82.3
+2017,5,Outerbridge Crossing,E-ZPass Usage (%),82.8
+2017,6,Outerbridge Crossing,E-ZPass Usage (%),82.3
+2017,7,Outerbridge Crossing,E-ZPass Usage (%),81.2
+2017,8,Outerbridge Crossing,E-ZPass Usage (%),82.3
+2017,9,Outerbridge Crossing,E-ZPass Usage (%),83.1
+2017,10,Outerbridge Crossing,E-ZPass Usage (%),84.1
+2017,11,Outerbridge Crossing,E-ZPass Usage (%),83.9
+2017,12,Outerbridge Crossing,E-ZPass Usage (%),83.5
+2017,1,Bayonne Bridge,Automobiles,1103786.0
+2017,2,Bayonne Bridge,Automobiles,1044948.0
+2017,3,Bayonne Bridge,Automobiles,1125476.0
+2017,4,Bayonne Bridge,Automobiles,1211667.0
+2017,5,Bayonne Bridge,Automobiles,1258418.0
+2017,6,Bayonne Bridge,Automobiles,1211490.0
+2017,7,Bayonne Bridge,Automobiles,1319924.0
+2017,8,Bayonne Bridge,Automobiles,1334953.0
+2017,9,Bayonne Bridge,Automobiles,1244706.0
+2017,10,Bayonne Bridge,Automobiles,1252654.0
+2017,11,Bayonne Bridge,Automobiles,1198359.0
+2017,12,Bayonne Bridge,Automobiles,1235335.0
+2017,1,Bayonne Bridge,Buses,9149.0
+2017,2,Bayonne Bridge,Buses,8386.0
+2017,3,Bayonne Bridge,Buses,9682.0
+2017,4,Bayonne Bridge,Buses,9223.0
+2017,5,Bayonne Bridge,Buses,11168.0
+2017,6,Bayonne Bridge,Buses,11277.0
+2017,7,Bayonne Bridge,Buses,11292.0
+2017,8,Bayonne Bridge,Buses,11623.0
+2017,9,Bayonne Bridge,Buses,9731.0
+2017,10,Bayonne Bridge,Buses,10484.0
+2017,11,Bayonne Bridge,Buses,9649.0
+2017,12,Bayonne Bridge,Buses,9333.0
+2017,1,Bayonne Bridge,Trucks,89573.0
+2017,2,Bayonne Bridge,Trucks,81448.0
+2017,3,Bayonne Bridge,Trucks,93653.0
+2017,4,Bayonne Bridge,Trucks,87911.0
+2017,5,Bayonne Bridge,Trucks,99975.0
+2017,6,Bayonne Bridge,Trucks,103422.0
+2017,7,Bayonne Bridge,Trucks,95120.0
+2017,8,Bayonne Bridge,Trucks,106800.0
+2017,9,Bayonne Bridge,Trucks,98623.0
+2017,10,Bayonne Bridge,Trucks,101442.0
+2017,11,Bayonne Bridge,Trucks,98284.0
+2017,12,Bayonne Bridge,Trucks,94497.0
+2017,1,Bayonne Bridge,Total Vehicles,1202508.0
+2017,2,Bayonne Bridge,Total Vehicles,1134782.0
+2017,3,Bayonne Bridge,Total Vehicles,1228811.0
+2017,4,Bayonne Bridge,Total Vehicles,1308801.0
+2017,5,Bayonne Bridge,Total Vehicles,1369561.0
+2017,6,Bayonne Bridge,Total Vehicles,1326189.0
+2017,7,Bayonne Bridge,Total Vehicles,1426336.0
+2017,8,Bayonne Bridge,Total Vehicles,1453376.0
+2017,9,Bayonne Bridge,Total Vehicles,1353060.0
+2017,10,Bayonne Bridge,Total Vehicles,1364580.0
+2017,11,Bayonne Bridge,Total Vehicles,1306292.0
+2017,12,Bayonne Bridge,Total Vehicles,1339165.0
+2018,1,All Crossings,Automobiles,8198267.0
+2018,2,All Crossings,Automobiles,7815814.0
+2018,3,All Crossings,Automobiles,8750521.0
+2018,4,All Crossings,Automobiles,9087314.0
+2018,5,All Crossings,Automobiles,9562460.0
+2018,6,All Crossings,Automobiles,9613013.0
+2018,7,All Crossings,Automobiles,9794424.0
+2018,8,All Crossings,Automobiles,9932063.0
+2018,9,All Crossings,Automobiles,9202817.0
+2018,10,All Crossings,Automobiles,9446206.0
+2018,11,All Crossings,Automobiles,8996544.0
+2018,12,All Crossings,Automobiles,9441750.0
+2018,1,All Crossings,Buses,231859.0
+2018,2,All Crossings,Buses,218179.0
+2018,3,All Crossings,Buses,242823.0
+2018,4,All Crossings,Buses,248856.0
+2018,5,All Crossings,Buses,261427.0
+2018,6,All Crossings,Buses,257222.0
+2018,7,All Crossings,Buses,260612.0
+2018,8,All Crossings,Buses,267323.0
+2018,9,All Crossings,Buses,237518.0
+2018,10,All Crossings,Buses,266254.0
+2018,11,All Crossings,Buses,240965.0
+2018,12,All Crossings,Buses,239928.0
+2018,1,All Crossings,Trucks,586010.0
+2018,2,All Crossings,Trucks,545985.0
+2018,3,All Crossings,Trucks,611518.0
+2018,4,All Crossings,Trucks,609980.0
+2018,5,All Crossings,Trucks,666588.0
+2018,6,All Crossings,Trucks,651742.0
+2018,7,All Crossings,Trucks,635722.0
+2018,8,All Crossings,Trucks,671030.0
+2018,9,All Crossings,Trucks,592845.0
+2018,10,All Crossings,Trucks,666934.0
+2018,11,All Crossings,Trucks,613247.0
+2018,12,All Crossings,Trucks,591969.0
+2018,1,All Crossings,Total Vehicles,9016136.0
+2018,2,All Crossings,Total Vehicles,8579978.0
+2018,3,All Crossings,Total Vehicles,9604862.0
+2018,4,All Crossings,Total Vehicles,9946150.0
+2018,5,All Crossings,Total Vehicles,10490475.0
+2018,6,All Crossings,Total Vehicles,10521977.0
+2018,7,All Crossings,Total Vehicles,10690758.0
+2018,8,All Crossings,Total Vehicles,10870416.0
+2018,9,All Crossings,Total Vehicles,10033180.0
+2018,10,All Crossings,Total Vehicles,10379394.0
+2018,11,All Crossings,Total Vehicles,9850756.0
+2018,12,All Crossings,Total Vehicles,10273647.0
+2018,1,All Crossings,E-ZPass Usage (%),86.8
+2018,2,All Crossings,E-ZPass Usage (%),87.1
+2018,3,All Crossings,E-ZPass Usage (%),86.7
+2018,4,All Crossings,E-ZPass Usage (%),86.9
+2018,5,All Crossings,E-ZPass Usage (%),86.9
+2018,6,All Crossings,E-ZPass Usage (%),86.4
+2018,7,All Crossings,E-ZPass Usage (%),85.8
+2018,8,All Crossings,E-ZPass Usage (%),86.2
+2018,9,All Crossings,E-ZPass Usage (%),86.8
+2018,10,All Crossings,E-ZPass Usage (%),87.7
+2018,11,All Crossings,E-ZPass Usage (%),87.5
+2018,12,All Crossings,E-ZPass Usage (%),87.0
+2018,1,George Washington Bridge,Automobiles,3537542.0
+2018,2,George Washington Bridge,Automobiles,3371104.0
+2018,3,George Washington Bridge,Automobiles,3753545.0
+2018,4,George Washington Bridge,Automobiles,3927179.0
+2018,5,George Washington Bridge,Automobiles,4147409.0
+2018,6,George Washington Bridge,Automobiles,4160343.0
+2018,7,George Washington Bridge,Automobiles,4235102.0
+2018,8,George Washington Bridge,Automobiles,4319604.0
+2018,9,George Washington Bridge,Automobiles,3946592.0
+2018,10,George Washington Bridge,Automobiles,4007231.0
+2018,11,George Washington Bridge,Automobiles,3829643.0
+2018,12,George Washington Bridge,Automobiles,4028730.0
+2018,1,George Washington Bridge,Buses,33810.0
+2018,2,George Washington Bridge,Buses,33185.0
+2018,3,George Washington Bridge,Buses,36304.0
+2018,4,George Washington Bridge,Buses,38113.0
+2018,5,George Washington Bridge,Buses,40555.0
+2018,6,George Washington Bridge,Buses,40955.0
+2018,7,George Washington Bridge,Buses,42940.0
+2018,8,George Washington Bridge,Buses,40626.0
+2018,9,George Washington Bridge,Buses,34768.0
+2018,10,George Washington Bridge,Buses,38967.0
+2018,11,George Washington Bridge,Buses,34772.0
+2018,12,George Washington Bridge,Buses,33492.0
+2018,1,George Washington Bridge,Trucks,300007.0
+2018,2,George Washington Bridge,Trucks,279652.0
+2018,3,George Washington Bridge,Trucks,314191.0
+2018,4,George Washington Bridge,Trucks,310039.0
+2018,5,George Washington Bridge,Trucks,340032.0
+2018,6,George Washington Bridge,Trucks,333335.0
+2018,7,George Washington Bridge,Trucks,323040.0
+2018,8,George Washington Bridge,Trucks,334954.0
+2018,9,George Washington Bridge,Trucks,300037.0
+2018,10,George Washington Bridge,Trucks,337989.0
+2018,11,George Washington Bridge,Trucks,312519.0
+2018,12,George Washington Bridge,Trucks,306378.0
+2018,1,George Washington Bridge,Total Vehicles,3871359.0
+2018,2,George Washington Bridge,Total Vehicles,3683941.0
+2018,3,George Washington Bridge,Total Vehicles,4104040.0
+2018,4,George Washington Bridge,Total Vehicles,4275331.0
+2018,5,George Washington Bridge,Total Vehicles,4527996.0
+2018,6,George Washington Bridge,Total Vehicles,4534633.0
+2018,7,George Washington Bridge,Total Vehicles,4601082.0
+2018,8,George Washington Bridge,Total Vehicles,4695184.0
+2018,9,George Washington Bridge,Total Vehicles,4281397.0
+2018,10,George Washington Bridge,Total Vehicles,4384187.0
+2018,11,George Washington Bridge,Total Vehicles,4176934.0
+2018,12,George Washington Bridge,Total Vehicles,4368600.0
+2018,1,George Washington Bridge,E-ZPass Usage (%),85.2
+2018,2,George Washington Bridge,E-ZPass Usage (%),85.4
+2018,3,George Washington Bridge,E-ZPass Usage (%),84.9
+2018,4,George Washington Bridge,E-ZPass Usage (%),85.2
+2018,5,George Washington Bridge,E-ZPass Usage (%),85.2
+2018,6,George Washington Bridge,E-ZPass Usage (%),84.7
+2018,7,George Washington Bridge,E-ZPass Usage (%),84.1
+2018,8,George Washington Bridge,E-ZPass Usage (%),84.7
+2018,9,George Washington Bridge,E-ZPass Usage (%),85.2
+2018,10,George Washington Bridge,E-ZPass Usage (%),86.1
+2018,11,George Washington Bridge,E-ZPass Usage (%),86.0
+2018,12,George Washington Bridge,E-ZPass Usage (%),85.5
+2018,1,Lincoln Tunnel,Automobiles,1210788.0
+2018,2,Lincoln Tunnel,Automobiles,1146328.0
+2018,3,Lincoln Tunnel,Automobiles,1308361.0
+2018,4,Lincoln Tunnel,Automobiles,1336737.0
+2018,5,Lincoln Tunnel,Automobiles,1375807.0
+2018,6,Lincoln Tunnel,Automobiles,1358583.0
+2018,7,Lincoln Tunnel,Automobiles,1366572.0
+2018,8,Lincoln Tunnel,Automobiles,1338140.0
+2018,9,Lincoln Tunnel,Automobiles,1317163.0
+2018,10,Lincoln Tunnel,Automobiles,1362216.0
+2018,11,Lincoln Tunnel,Automobiles,1291219.0
+2018,12,Lincoln Tunnel,Automobiles,1330127.0
+2018,1,Lincoln Tunnel,Buses,174177.0
+2018,2,Lincoln Tunnel,Buses,161192.0
+2018,3,Lincoln Tunnel,Buses,179319.0
+2018,4,Lincoln Tunnel,Buses,181938.0
+2018,5,Lincoln Tunnel,Buses,188704.0
+2018,6,Lincoln Tunnel,Buses,182840.0
+2018,7,Lincoln Tunnel,Buses,184677.0
+2018,8,Lincoln Tunnel,Buses,191948.0
+2018,9,Lincoln Tunnel,Buses,173497.0
+2018,10,Lincoln Tunnel,Buses,193888.0
+2018,11,Lincoln Tunnel,Buses,177952.0
+2018,12,Lincoln Tunnel,Buses,179738.0
+2018,1,Lincoln Tunnel,Trucks,82679.0
+2018,2,Lincoln Tunnel,Trucks,78110.0
+2018,3,Lincoln Tunnel,Trucks,85759.0
+2018,4,Lincoln Tunnel,Trucks,86662.0
+2018,5,Lincoln Tunnel,Trucks,93108.0
+2018,6,Lincoln Tunnel,Trucks,90952.0
+2018,7,Lincoln Tunnel,Trucks,88599.0
+2018,8,Lincoln Tunnel,Trucks,94756.0
+2018,9,Lincoln Tunnel,Trucks,84316.0
+2018,10,Lincoln Tunnel,Trucks,96672.0
+2018,11,Lincoln Tunnel,Trucks,86478.0
+2018,12,Lincoln Tunnel,Trucks,80004.0
+2018,1,Lincoln Tunnel,Total Vehicles,1467644.0
+2018,2,Lincoln Tunnel,Total Vehicles,1385630.0
+2018,3,Lincoln Tunnel,Total Vehicles,1573439.0
+2018,4,Lincoln Tunnel,Total Vehicles,1605337.0
+2018,5,Lincoln Tunnel,Total Vehicles,1657619.0
+2018,6,Lincoln Tunnel,Total Vehicles,1632375.0
+2018,7,Lincoln Tunnel,Total Vehicles,1639848.0
+2018,8,Lincoln Tunnel,Total Vehicles,1624844.0
+2018,9,Lincoln Tunnel,Total Vehicles,1574976.0
+2018,10,Lincoln Tunnel,Total Vehicles,1652776.0
+2018,11,Lincoln Tunnel,Total Vehicles,1555649.0
+2018,12,Lincoln Tunnel,Total Vehicles,1589869.0
+2018,1,Lincoln Tunnel,E-ZPass Usage (%),88.3
+2018,2,Lincoln Tunnel,E-ZPass Usage (%),88.6
+2018,3,Lincoln Tunnel,E-ZPass Usage (%),88.4
+2018,4,Lincoln Tunnel,E-ZPass Usage (%),88.4
+2018,5,Lincoln Tunnel,E-ZPass Usage (%),88.5
+2018,6,Lincoln Tunnel,E-ZPass Usage (%),87.8
+2018,7,Lincoln Tunnel,E-ZPass Usage (%),86.8
+2018,8,Lincoln Tunnel,E-ZPass Usage (%),87.1
+2018,9,Lincoln Tunnel,E-ZPass Usage (%),87.9
+2018,10,Lincoln Tunnel,E-ZPass Usage (%),88.9
+2018,11,Lincoln Tunnel,E-ZPass Usage (%),88.8
+2018,12,Lincoln Tunnel,E-ZPass Usage (%),88.1
+2018,1,Holland Tunnel,Automobiles,1086414.0
+2018,2,Holland Tunnel,Automobiles,1039416.0
+2018,3,Holland Tunnel,Automobiles,1171366.0
+2018,4,Holland Tunnel,Automobiles,1168331.0
+2018,5,Holland Tunnel,Automobiles,1248648.0
+2018,6,Holland Tunnel,Automobiles,1243676.0
+2018,7,Holland Tunnel,Automobiles,1251774.0
+2018,8,Holland Tunnel,Automobiles,1270737.0
+2018,9,Holland Tunnel,Automobiles,1212724.0
+2018,10,Holland Tunnel,Automobiles,1278950.0
+2018,11,Holland Tunnel,Automobiles,1205211.0
+2018,12,Holland Tunnel,Automobiles,1282520.0
+2018,1,Holland Tunnel,Buses,10910.0
+2018,2,Holland Tunnel,Buses,10812.0
+2018,3,Holland Tunnel,Buses,12595.0
+2018,4,Holland Tunnel,Buses,13581.0
+2018,5,Holland Tunnel,Buses,15276.0
+2018,6,Holland Tunnel,Buses,15904.0
+2018,7,Holland Tunnel,Buses,15725.0
+2018,8,Holland Tunnel,Buses,16747.0
+2018,9,Holland Tunnel,Buses,14308.0
+2018,10,Holland Tunnel,Buses,16102.0
+2018,11,Holland Tunnel,Buses,13516.0
+2018,12,Holland Tunnel,Buses,13009.0
+2018,1,Holland Tunnel,Trucks,35925.0
+2018,2,Holland Tunnel,Trucks,32794.0
+2018,3,Holland Tunnel,Trucks,37099.0
+2018,4,Holland Tunnel,Trucks,35753.0
+2018,5,Holland Tunnel,Trucks,39144.0
+2018,6,Holland Tunnel,Trucks,38161.0
+2018,7,Holland Tunnel,Trucks,37145.0
+2018,8,Holland Tunnel,Trucks,39810.0
+2018,9,Holland Tunnel,Trucks,34932.0
+2018,10,Holland Tunnel,Trucks,40309.0
+2018,11,Holland Tunnel,Trucks,36681.0
+2018,12,Holland Tunnel,Trucks,35059.0
+2018,1,Holland Tunnel,Total Vehicles,1133249.0
+2018,2,Holland Tunnel,Total Vehicles,1083022.0
+2018,3,Holland Tunnel,Total Vehicles,1221060.0
+2018,4,Holland Tunnel,Total Vehicles,1217665.0
+2018,5,Holland Tunnel,Total Vehicles,1303068.0
+2018,6,Holland Tunnel,Total Vehicles,1297741.0
+2018,7,Holland Tunnel,Total Vehicles,1304644.0
+2018,8,Holland Tunnel,Total Vehicles,1327294.0
+2018,9,Holland Tunnel,Total Vehicles,1261964.0
+2018,10,Holland Tunnel,Total Vehicles,1335361.0
+2018,11,Holland Tunnel,Total Vehicles,1255408.0
+2018,12,Holland Tunnel,Total Vehicles,1330588.0
+2018,1,Holland Tunnel,E-ZPass Usage (%),84.7
+2018,2,Holland Tunnel,E-ZPass Usage (%),85.2
+2018,3,Holland Tunnel,E-ZPass Usage (%),84.9
+2018,4,Holland Tunnel,E-ZPass Usage (%),85.2
+2018,5,Holland Tunnel,E-ZPass Usage (%),85.2
+2018,6,Holland Tunnel,E-ZPass Usage (%),84.5
+2018,7,Holland Tunnel,E-ZPass Usage (%),83.8
+2018,8,Holland Tunnel,E-ZPass Usage (%),84.1
+2018,9,Holland Tunnel,E-ZPass Usage (%),84.9
+2018,10,Holland Tunnel,E-ZPass Usage (%),85.8
+2018,11,Holland Tunnel,E-ZPass Usage (%),85.7
+2018,12,Holland Tunnel,E-ZPass Usage (%),85.2
+2018,1,Goethals Bridge,Automobiles,1066035.0
+2018,2,Goethals Bridge,Automobiles,1052465.0
+2018,3,Goethals Bridge,Automobiles,1174165.0
+2018,4,Goethals Bridge,Automobiles,1242677.0
+2018,5,Goethals Bridge,Automobiles,1277667.0
+2018,6,Goethals Bridge,Automobiles,1283749.0
+2018,7,Goethals Bridge,Automobiles,1410456.0
+2018,8,Goethals Bridge,Automobiles,1435758.0
+2018,9,Goethals Bridge,Automobiles,1306556.0
+2018,10,Goethals Bridge,Automobiles,1351330.0
+2018,11,Goethals Bridge,Automobiles,1295461.0
+2018,12,Goethals Bridge,Automobiles,1351997.0
+2018,1,Goethals Bridge,Buses,8826.0
+2018,2,Goethals Bridge,Buses,8868.0
+2018,3,Goethals Bridge,Buses,10267.0
+2018,4,Goethals Bridge,Buses,10471.0
+2018,5,Goethals Bridge,Buses,11508.0
+2018,6,Goethals Bridge,Buses,11793.0
+2018,7,Goethals Bridge,Buses,11587.0
+2018,8,Goethals Bridge,Buses,12374.0
+2018,9,Goethals Bridge,Buses,10423.0
+2018,10,Goethals Bridge,Buses,11849.0
+2018,11,Goethals Bridge,Buses,10360.0
+2018,12,Goethals Bridge,Buses,9993.0
+2018,1,Goethals Bridge,Trucks,90404.0
+2018,2,Goethals Bridge,Trucks,83439.0
+2018,3,Goethals Bridge,Trucks,93206.0
+2018,4,Goethals Bridge,Trucks,94789.0
+2018,5,Goethals Bridge,Trucks,102232.0
+2018,6,Goethals Bridge,Trucks,98835.0
+2018,7,Goethals Bridge,Trucks,103968.0
+2018,8,Goethals Bridge,Trucks,113378.0
+2018,9,Goethals Bridge,Trucks,97882.0
+2018,10,Goethals Bridge,Trucks,115580.0
+2018,11,Goethals Bridge,Trucks,106404.0
+2018,12,Goethals Bridge,Trucks,100788.0
+2018,1,Goethals Bridge,Total Vehicles,1165265.0
+2018,2,Goethals Bridge,Total Vehicles,1144772.0
+2018,3,Goethals Bridge,Total Vehicles,1277638.0
+2018,4,Goethals Bridge,Total Vehicles,1347937.0
+2018,5,Goethals Bridge,Total Vehicles,1391407.0
+2018,6,Goethals Bridge,Total Vehicles,1394377.0
+2018,7,Goethals Bridge,Total Vehicles,1526011.0
+2018,8,Goethals Bridge,Total Vehicles,1561510.0
+2018,9,Goethals Bridge,Total Vehicles,1414861.0
+2018,10,Goethals Bridge,Total Vehicles,1478759.0
+2018,11,Goethals Bridge,Total Vehicles,1412225.0
+2018,12,Goethals Bridge,Total Vehicles,1462778.0
+2018,1,Goethals Bridge,E-ZPass Usage (%),87.4
+2018,2,Goethals Bridge,E-ZPass Usage (%),87.9
+2018,3,Goethals Bridge,E-ZPass Usage (%),87.5
+2018,4,Goethals Bridge,E-ZPass Usage (%),87.6
+2018,5,Goethals Bridge,E-ZPass Usage (%),87.6
+2018,6,Goethals Bridge,E-ZPass Usage (%),87.1
+2018,7,Goethals Bridge,E-ZPass Usage (%),86.7
+2018,8,Goethals Bridge,E-ZPass Usage (%),87.0
+2018,9,Goethals Bridge,E-ZPass Usage (%),87.6
+2018,10,Goethals Bridge,E-ZPass Usage (%),88.6
+2018,11,Goethals Bridge,E-ZPass Usage (%),88.5
+2018,12,Goethals Bridge,E-ZPass Usage (%),87.9
+2018,1,Outerbridge Crossing,Automobiles,1091251.0
+2018,2,Outerbridge Crossing,Automobiles,1022961.0
+2018,3,Outerbridge Crossing,Automobiles,1138674.0
+2018,4,Outerbridge Crossing,Automobiles,1203353.0
+2018,5,Outerbridge Crossing,Automobiles,1266029.0
+2018,6,Outerbridge Crossing,Automobiles,1300530.0
+2018,7,Outerbridge Crossing,Automobiles,1310667.0
+2018,8,Outerbridge Crossing,Automobiles,1323731.0
+2018,9,Outerbridge Crossing,Automobiles,1201614.0
+2018,10,Outerbridge Crossing,Automobiles,1220949.0
+2018,11,Outerbridge Crossing,Automobiles,1155750.0
+2018,12,Outerbridge Crossing,Automobiles,1224331.0
+2018,1,Outerbridge Crossing,Buses,3178.0
+2018,2,Outerbridge Crossing,Buses,3238.0
+2018,3,Outerbridge Crossing,Buses,3386.0
+2018,4,Outerbridge Crossing,Buses,3778.0
+2018,5,Outerbridge Crossing,Buses,4164.0
+2018,6,Outerbridge Crossing,Buses,4423.0
+2018,7,Outerbridge Crossing,Buses,4533.0
+2018,8,Outerbridge Crossing,Buses,4465.0
+2018,9,Outerbridge Crossing,Buses,3533.0
+2018,10,Outerbridge Crossing,Buses,4332.0
+2018,11,Outerbridge Crossing,Buses,3373.0
+2018,12,Outerbridge Crossing,Buses,2730.0
+2018,1,Outerbridge Crossing,Trucks,62783.0
+2018,2,Outerbridge Crossing,Trucks,58965.0
+2018,3,Outerbridge Crossing,Trucks,65289.0
+2018,4,Outerbridge Crossing,Trucks,69151.0
+2018,5,Outerbridge Crossing,Trucks,76239.0
+2018,6,Outerbridge Crossing,Trucks,73852.0
+2018,7,Outerbridge Crossing,Trucks,68888.0
+2018,8,Outerbridge Crossing,Trucks,72830.0
+2018,9,Outerbridge Crossing,Trucks,62541.0
+2018,10,Outerbridge Crossing,Trucks,61188.0
+2018,11,Outerbridge Crossing,Trucks,56818.0
+2018,12,Outerbridge Crossing,Trucks,56224.0
+2018,1,Outerbridge Crossing,Total Vehicles,1157212.0
+2018,2,Outerbridge Crossing,Total Vehicles,1085164.0
+2018,3,Outerbridge Crossing,Total Vehicles,1207349.0
+2018,4,Outerbridge Crossing,Total Vehicles,1276282.0
+2018,5,Outerbridge Crossing,Total Vehicles,1346432.0
+2018,6,Outerbridge Crossing,Total Vehicles,1378805.0
+2018,7,Outerbridge Crossing,Total Vehicles,1384088.0
+2018,8,Outerbridge Crossing,Total Vehicles,1401026.0
+2018,9,Outerbridge Crossing,Total Vehicles,1267688.0
+2018,10,Outerbridge Crossing,Total Vehicles,1286469.0
+2018,11,Outerbridge Crossing,Total Vehicles,1215941.0
+2018,12,Outerbridge Crossing,Total Vehicles,1283285.0
+2018,1,Outerbridge Crossing,E-ZPass Usage (%),90.7
+2018,2,Outerbridge Crossing,E-ZPass Usage (%),90.9
+2018,3,Outerbridge Crossing,E-ZPass Usage (%),90.9
+2018,4,Outerbridge Crossing,E-ZPass Usage (%),90.9
+2018,5,Outerbridge Crossing,E-ZPass Usage (%),90.9
+2018,6,Outerbridge Crossing,E-ZPass Usage (%),90.5
+2018,7,Outerbridge Crossing,E-ZPass Usage (%),90.2
+2018,8,Outerbridge Crossing,E-ZPass Usage (%),90.6
+2018,9,Outerbridge Crossing,E-ZPass Usage (%),90.8
+2018,10,Outerbridge Crossing,E-ZPass Usage (%),91.5
+2018,11,Outerbridge Crossing,E-ZPass Usage (%),91.3
+2018,12,Outerbridge Crossing,E-ZPass Usage (%),91.0
+2018,1,Bayonne Bridge,Automobiles,2.0
+2018,2,Bayonne Bridge,Automobiles,6237.0
+2018,3,Bayonne Bridge,Automobiles,1.0
+2018,4,Bayonne Bridge,Automobiles,83540.0
+2018,5,Bayonne Bridge,Automobiles,2.0
+2018,6,Bayonne Bridge,Automobiles,4410.0
+2018,7,Bayonne Bridge,Automobiles,2.0
+2018,8,Bayonne Bridge,Automobiles,9037.0
+2018,9,Bayonne Bridge,Automobiles,246900.0
+2018,10,Bayonne Bridge,Automobiles,266132.0
+2018,11,Bayonne Bridge,Automobiles,219853.0
+2018,12,Bayonne Bridge,Automobiles,244093.0
+2018,1,Bayonne Bridge,Buses,958.0
+2018,2,Bayonne Bridge,Buses,884.0
+2018,3,Bayonne Bridge,Buses,952.0
+2018,4,Bayonne Bridge,Buses,975.0
+2018,5,Bayonne Bridge,Buses,1220.0
+2018,6,Bayonne Bridge,Buses,1307.0
+2018,7,Bayonne Bridge,Buses,1150.0
+2018,8,Bayonne Bridge,Buses,1163.0
+2018,9,Bayonne Bridge,Buses,9.0
+2018,10,Bayonne Bridge,Buses,89.0
+2018,11,Bayonne Bridge,Buses,1116.0
+2018,12,Bayonne Bridge,Buses,992.0
+2018,1,Bayonne Bridge,Trucks,14212.0
+2018,2,Bayonne Bridge,Trucks,13025.0
+2018,3,Bayonne Bridge,Trucks,15974.0
+2018,4,Bayonne Bridge,Trucks,13586.0
+2018,5,Bayonne Bridge,Trucks,15833.0
+2018,6,Bayonne Bridge,Trucks,16607.0
+2018,7,Bayonne Bridge,Trucks,14082.0
+2018,8,Bayonne Bridge,Trucks,15302.0
+2018,9,Bayonne Bridge,Trucks,13137.0
+2018,10,Bayonne Bridge,Trucks,15196.0
+2018,11,Bayonne Bridge,Trucks,14347.0
+2018,12,Bayonne Bridge,Trucks,13516.0
+2018,1,Bayonne Bridge,Total Vehicles,221407.0
+2018,2,Bayonne Bridge,Total Vehicles,197449.0
+2018,3,Bayonne Bridge,Total Vehicles,221336.0
+2018,4,Bayonne Bridge,Total Vehicles,223598.0
+2018,5,Bayonne Bridge,Total Vehicles,263953.0
+2018,6,Bayonne Bridge,Total Vehicles,284046.0
+2018,7,Bayonne Bridge,Total Vehicles,235085.0
+2018,8,Bayonne Bridge,Total Vehicles,260558.0
+2018,9,Bayonne Bridge,Total Vehicles,232294.0
+2018,10,Bayonne Bridge,Total Vehicles,241842.0
+2018,11,Bayonne Bridge,Total Vehicles,234599.0
+2018,12,Bayonne Bridge,Total Vehicles,238527.0
+2018,1,Bayonne Bridge,E-ZPass Usage (%),92.0
+2018,2,Bayonne Bridge,E-ZPass Usage (%),92.5
+2018,3,Bayonne Bridge,E-ZPass Usage (%),92.3
+2018,4,Bayonne Bridge,E-ZPass Usage (%),92.4
+2018,5,Bayonne Bridge,E-ZPass Usage (%),92.0
+2018,6,Bayonne Bridge,E-ZPass Usage (%),91.7
+2018,7,Bayonne Bridge,E-ZPass Usage (%),91.5
+2018,8,Bayonne Bridge,E-ZPass Usage (%),91.4
+2018,9,Bayonne Bridge,E-ZPass Usage (%),91.8
+2018,10,Bayonne Bridge,E-ZPass Usage (%),92.8
+2018,11,Bayonne Bridge,E-ZPass Usage (%),92.3
+2018,12,Bayonne Bridge,E-ZPass Usage (%),91.7
+2019,1,All Crossings,Automobiles,8399371.0
+2019,2,All Crossings,Automobiles,7904169.0
+2019,3,All Crossings,Automobiles,9144855.0
+2019,4,All Crossings,Automobiles,9210806.0
+2019,5,All Crossings,Automobiles,9724774.0
+2019,6,All Crossings,Automobiles,9720676.0
+2019,7,All Crossings,Automobiles,9872238.0
+2019,8,All Crossings,Automobiles,10091355.0
+2019,9,All Crossings,Automobiles,9433397.0
+2019,10,All Crossings,Automobiles,9540159.0
+2019,11,All Crossings,Automobiles,9287870.0
+2019,12,All Crossings,Automobiles,9465110.0
+2019,1,All Crossings,Buses,234955.0
+2019,2,All Crossings,Buses,216103.0
+2019,3,All Crossings,Buses,245981.0
+2019,4,All Crossings,Buses,252186.0
+2019,5,All Crossings,Buses,261454.0
+2019,6,All Crossings,Buses,246296.0
+2019,7,All Crossings,Buses,258497.0
+2019,8,All Crossings,Buses,258282.0
+2019,9,All Crossings,Buses,236342.0
+2019,10,All Crossings,Buses,256361.0
+2019,11,All Crossings,Buses,234762.0
+2019,12,All Crossings,Buses,239192.0
+2019,1,All Crossings,Trucks,607775.0
+2019,2,All Crossings,Trucks,548663.0
+2019,3,All Crossings,Trucks,611774.0
+2019,4,All Crossings,Trucks,636264.0
+2019,5,All Crossings,Trucks,666342.0
+2019,6,All Crossings,Trucks,616907.0
+2019,7,All Crossings,Trucks,621923.0
+2019,8,All Crossings,Trucks,626847.0
+2019,9,All Crossings,Trucks,620150.0
+2019,10,All Crossings,Trucks,688279.0
+2019,11,All Crossings,Trucks,621079.0
+2019,12,All Crossings,Trucks,626482.0
+2019,1,All Crossings,Total Vehicles,9242101.0
+2019,2,All Crossings,Total Vehicles,8668935.0
+2019,3,All Crossings,Total Vehicles,10002610.0
+2019,4,All Crossings,Total Vehicles,10099256.0
+2019,5,All Crossings,Total Vehicles,10652570.0
+2019,6,All Crossings,Total Vehicles,10583879.0
+2019,7,All Crossings,Total Vehicles,10752658.0
+2019,8,All Crossings,Total Vehicles,10976484.0
+2019,9,All Crossings,Total Vehicles,10289889.0
+2019,10,All Crossings,Total Vehicles,10484799.0
+2019,11,All Crossings,Total Vehicles,10143711.0
+2019,12,All Crossings,Total Vehicles,10330784.0
+2019,1,All Crossings,E-ZPass Usage (%),88.2
+2019,2,All Crossings,E-ZPass Usage (%),88.1
+2019,3,All Crossings,E-ZPass Usage (%),87.7
+2019,4,All Crossings,E-ZPass Usage (%),87.8
+2019,5,All Crossings,E-ZPass Usage (%),87.8
+2019,6,All Crossings,E-ZPass Usage (%),87.2
+2019,7,All Crossings,E-ZPass Usage (%),86.8
+2019,8,All Crossings,E-ZPass Usage (%),86.9
+2019,9,All Crossings,E-ZPass Usage (%),88.1
+2019,10,All Crossings,E-ZPass Usage (%),88.6
+2019,11,All Crossings,E-ZPass Usage (%),88.5
+2019,12,All Crossings,E-ZPass Usage (%),88.1
+2019,1,George Washington Bridge,Automobiles,3575199.0
+2019,2,George Washington Bridge,Automobiles,3366075.0
+2019,3,George Washington Bridge,Automobiles,3893602.0
+2019,4,George Washington Bridge,Automobiles,3918710.0
+2019,5,George Washington Bridge,Automobiles,4136028.0
+2019,6,George Washington Bridge,Automobiles,4161458.0
+2019,7,George Washington Bridge,Automobiles,4315761.0
+2019,8,George Washington Bridge,Automobiles,4374108.0
+2019,9,George Washington Bridge,Automobiles,4004852.0
+2019,10,George Washington Bridge,Automobiles,4061636.0
+2019,11,George Washington Bridge,Automobiles,3989057.0
+2019,12,George Washington Bridge,Automobiles,4012105.0
+2019,1,George Washington Bridge,Buses,32746.0
+2019,2,George Washington Bridge,Buses,31047.0
+2019,3,George Washington Bridge,Buses,35646.0
+2019,4,George Washington Bridge,Buses,36133.0
+2019,5,George Washington Bridge,Buses,39420.0
+2019,6,George Washington Bridge,Buses,36816.0
+2019,7,George Washington Bridge,Buses,39797.0
+2019,8,George Washington Bridge,Buses,37549.0
+2019,9,George Washington Bridge,Buses,34134.0
+2019,10,George Washington Bridge,Buses,37158.0
+2019,11,George Washington Bridge,Buses,35213.0
+2019,12,George Washington Bridge,Buses,32791.0
+2019,1,George Washington Bridge,Trucks,312702.0
+2019,2,George Washington Bridge,Trucks,280444.0
+2019,3,George Washington Bridge,Trucks,312514.0
+2019,4,George Washington Bridge,Trucks,324044.0
+2019,5,George Washington Bridge,Trucks,336075.0
+2019,6,George Washington Bridge,Trucks,306617.0
+2019,7,George Washington Bridge,Trucks,299823.0
+2019,8,George Washington Bridge,Trucks,300681.0
+2019,9,George Washington Bridge,Trucks,294056.0
+2019,10,George Washington Bridge,Trucks,340714.0
+2019,11,George Washington Bridge,Trucks,307206.0
+2019,12,George Washington Bridge,Trucks,309045.0
+2019,1,George Washington Bridge,Total Vehicles,3920647.0
+2019,2,George Washington Bridge,Total Vehicles,3677566.0
+2019,3,George Washington Bridge,Total Vehicles,4241762.0
+2019,4,George Washington Bridge,Total Vehicles,4278887.0
+2019,5,George Washington Bridge,Total Vehicles,4511523.0
+2019,6,George Washington Bridge,Total Vehicles,4504891.0
+2019,7,George Washington Bridge,Total Vehicles,4655381.0
+2019,8,George Washington Bridge,Total Vehicles,4712338.0
+2019,9,George Washington Bridge,Total Vehicles,4333042.0
+2019,10,George Washington Bridge,Total Vehicles,4439508.0
+2019,11,George Washington Bridge,Total Vehicles,4331476.0
+2019,12,George Washington Bridge,Total Vehicles,4353941.0
+2019,1,George Washington Bridge,E-ZPass Usage (%),86.7
+2019,2,George Washington Bridge,E-ZPass Usage (%),86.4
+2019,3,George Washington Bridge,E-ZPass Usage (%),85.9
+2019,4,George Washington Bridge,E-ZPass Usage (%),86.2
+2019,5,George Washington Bridge,E-ZPass Usage (%),86.1
+2019,6,George Washington Bridge,E-ZPass Usage (%),85.4
+2019,7,George Washington Bridge,E-ZPass Usage (%),85.0
+2019,8,George Washington Bridge,E-ZPass Usage (%),85.2
+2019,9,George Washington Bridge,E-ZPass Usage (%),86.2
+2019,10,George Washington Bridge,E-ZPass Usage (%),86.8
+2019,11,George Washington Bridge,E-ZPass Usage (%),86.5
+2019,12,George Washington Bridge,E-ZPass Usage (%),86.1
+2019,1,Lincoln Tunnel,Automobiles,1180091.0
+2019,2,Lincoln Tunnel,Automobiles,1119844.0
+2019,3,Lincoln Tunnel,Automobiles,1317523.0
+2019,4,Lincoln Tunnel,Automobiles,1292726.0
+2019,5,Lincoln Tunnel,Automobiles,1344294.0
+2019,6,Lincoln Tunnel,Automobiles,1317860.0
+2019,7,Lincoln Tunnel,Automobiles,1262364.0
+2019,8,Lincoln Tunnel,Automobiles,1329733.0
+2019,9,Lincoln Tunnel,Automobiles,1313111.0
+2019,10,Lincoln Tunnel,Automobiles,1304263.0
+2019,11,Lincoln Tunnel,Automobiles,1261677.0
+2019,12,Lincoln Tunnel,Automobiles,1273817.0
+2019,1,Lincoln Tunnel,Buses,176833.0
+2019,2,Lincoln Tunnel,Buses,161274.0
+2019,3,Lincoln Tunnel,Buses,182740.0
+2019,4,Lincoln Tunnel,Buses,186473.0
+2019,5,Lincoln Tunnel,Buses,190834.0
+2019,6,Lincoln Tunnel,Buses,179223.0
+2019,7,Lincoln Tunnel,Buses,187215.0
+2019,8,Lincoln Tunnel,Buses,190215.0
+2019,9,Lincoln Tunnel,Buses,177189.0
+2019,10,Lincoln Tunnel,Buses,192758.0
+2019,11,Lincoln Tunnel,Buses,177216.0
+2019,12,Lincoln Tunnel,Buses,184254.0
+2019,1,Lincoln Tunnel,Trucks,81467.0
+2019,2,Lincoln Tunnel,Trucks,76089.0
+2019,3,Lincoln Tunnel,Trucks,84844.0
+2019,4,Lincoln Tunnel,Trucks,88148.0
+2019,5,Lincoln Tunnel,Trucks,93794.0
+2019,6,Lincoln Tunnel,Trucks,87198.0
+2019,7,Lincoln Tunnel,Trucks,87039.0
+2019,8,Lincoln Tunnel,Trucks,89094.0
+2019,9,Lincoln Tunnel,Trucks,86412.0
+2019,10,Lincoln Tunnel,Trucks,91700.0
+2019,11,Lincoln Tunnel,Trucks,83783.0
+2019,12,Lincoln Tunnel,Trucks,81213.0
+2019,1,Lincoln Tunnel,Total Vehicles,1438391.0
+2019,2,Lincoln Tunnel,Total Vehicles,1357207.0
+2019,3,Lincoln Tunnel,Total Vehicles,1585107.0
+2019,4,Lincoln Tunnel,Total Vehicles,1567347.0
+2019,5,Lincoln Tunnel,Total Vehicles,1628922.0
+2019,6,Lincoln Tunnel,Total Vehicles,1584281.0
+2019,7,Lincoln Tunnel,Total Vehicles,1536618.0
+2019,8,Lincoln Tunnel,Total Vehicles,1609042.0
+2019,9,Lincoln Tunnel,Total Vehicles,1576712.0
+2019,10,Lincoln Tunnel,Total Vehicles,1588721.0
+2019,11,Lincoln Tunnel,Total Vehicles,1522676.0
+2019,12,Lincoln Tunnel,Total Vehicles,1539284.0
+2019,1,Lincoln Tunnel,E-ZPass Usage (%),89.4
+2019,2,Lincoln Tunnel,E-ZPass Usage (%),89.2
+2019,3,Lincoln Tunnel,E-ZPass Usage (%),88.8
+2019,4,Lincoln Tunnel,E-ZPass Usage (%),88.8
+2019,5,Lincoln Tunnel,E-ZPass Usage (%),88.5
+2019,6,Lincoln Tunnel,E-ZPass Usage (%),87.6
+2019,7,Lincoln Tunnel,E-ZPass Usage (%),86.8
+2019,8,Lincoln Tunnel,E-ZPass Usage (%),86.6
+2019,9,Lincoln Tunnel,E-ZPass Usage (%),87.6
+2019,10,Lincoln Tunnel,E-ZPass Usage (%),87.9
+2019,11,Lincoln Tunnel,E-ZPass Usage (%),88.3
+2019,12,Lincoln Tunnel,E-ZPass Usage (%),87.7
+2019,1,Holland Tunnel,Automobiles,1161741.0
+2019,2,Holland Tunnel,Automobiles,1083719.0
+2019,3,Holland Tunnel,Automobiles,1217840.0
+2019,4,Holland Tunnel,Automobiles,1248989.0
+2019,5,Holland Tunnel,Automobiles,1308409.0
+2019,6,Holland Tunnel,Automobiles,1278609.0
+2019,7,Holland Tunnel,Automobiles,1277907.0
+2019,8,Holland Tunnel,Automobiles,1304354.0
+2019,9,Holland Tunnel,Automobiles,1263253.0
+2019,10,Holland Tunnel,Automobiles,1313534.0
+2019,11,Holland Tunnel,Automobiles,1266028.0
+2019,12,Holland Tunnel,Automobiles,1308498.0
+2019,1,Holland Tunnel,Buses,11609.0
+2019,2,Holland Tunnel,Buses,11093.0
+2019,3,Holland Tunnel,Buses,12843.0
+2019,4,Holland Tunnel,Buses,14160.0
+2019,5,Holland Tunnel,Buses,14537.0
+2019,6,Holland Tunnel,Buses,14531.0
+2019,7,Holland Tunnel,Buses,14984.0
+2019,8,Holland Tunnel,Buses,14353.0
+2019,9,Holland Tunnel,Buses,13545.0
+2019,10,Holland Tunnel,Buses,14394.0
+2019,11,Holland Tunnel,Buses,11438.0
+2019,12,Holland Tunnel,Buses,11348.0
+2019,1,Holland Tunnel,Trucks,36616.0
+2019,2,Holland Tunnel,Trucks,33274.0
+2019,3,Holland Tunnel,Trucks,35888.0
+2019,4,Holland Tunnel,Trucks,37174.0
+2019,5,Holland Tunnel,Trucks,39059.0
+2019,6,Holland Tunnel,Trucks,37095.0
+2019,7,Holland Tunnel,Trucks,37680.0
+2019,8,Holland Tunnel,Trucks,38395.0
+2019,9,Holland Tunnel,Trucks,36651.0
+2019,10,Holland Tunnel,Trucks,39193.0
+2019,11,Holland Tunnel,Trucks,35480.0
+2019,12,Holland Tunnel,Trucks,36188.0
+2019,1,Holland Tunnel,Total Vehicles,1209966.0
+2019,2,Holland Tunnel,Total Vehicles,1128086.0
+2019,3,Holland Tunnel,Total Vehicles,1266571.0
+2019,4,Holland Tunnel,Total Vehicles,1300323.0
+2019,5,Holland Tunnel,Total Vehicles,1362005.0
+2019,6,Holland Tunnel,Total Vehicles,1330235.0
+2019,7,Holland Tunnel,Total Vehicles,1330571.0
+2019,8,Holland Tunnel,Total Vehicles,1357102.0
+2019,9,Holland Tunnel,Total Vehicles,1313449.0
+2019,10,Holland Tunnel,Total Vehicles,1367121.0
+2019,11,Holland Tunnel,Total Vehicles,1312946.0
+2019,12,Holland Tunnel,Total Vehicles,1356034.0
+2019,1,Holland Tunnel,E-ZPass Usage (%),86.2
+2019,2,Holland Tunnel,E-ZPass Usage (%),86.2
+2019,3,Holland Tunnel,E-ZPass Usage (%),86.1
+2019,4,Holland Tunnel,E-ZPass Usage (%),85.9
+2019,5,Holland Tunnel,E-ZPass Usage (%),85.8
+2019,6,Holland Tunnel,E-ZPass Usage (%),85.1
+2019,7,Holland Tunnel,E-ZPass Usage (%),84.7
+2019,8,Holland Tunnel,E-ZPass Usage (%),84.7
+2019,9,Holland Tunnel,E-ZPass Usage (%),85.9
+2019,10,Holland Tunnel,E-ZPass Usage (%),86.6
+2019,11,Holland Tunnel,E-ZPass Usage (%),86.3
+2019,12,Holland Tunnel,E-ZPass Usage (%),85.8
+2019,1,Goethals Bridge,Automobiles,1209579.0
+2019,2,Goethals Bridge,Automobiles,1139663.0
+2019,3,Goethals Bridge,Automobiles,1313981.0
+2019,4,Goethals Bridge,Automobiles,1370389.0
+2019,5,Goethals Bridge,Automobiles,1421857.0
+2019,6,Goethals Bridge,Automobiles,1430192.0
+2019,7,Goethals Bridge,Automobiles,1455159.0
+2019,8,Goethals Bridge,Automobiles,1479286.0
+2019,9,Goethals Bridge,Automobiles,1337964.0
+2019,10,Goethals Bridge,Automobiles,1351494.0
+2019,11,Goethals Bridge,Automobiles,1300313.0
+2019,12,Goethals Bridge,Automobiles,1356032.0
+2019,1,Goethals Bridge,Buses,10146.0
+2019,2,Goethals Bridge,Buses,9243.0
+2019,3,Goethals Bridge,Buses,10753.0
+2019,4,Goethals Bridge,Buses,11434.0
+2019,5,Goethals Bridge,Buses,12501.0
+2019,6,Goethals Bridge,Buses,11931.0
+2019,7,Goethals Bridge,Buses,12370.0
+2019,8,Goethals Bridge,Buses,12189.0
+2019,9,Goethals Bridge,Buses,7575.0
+2019,10,Goethals Bridge,Buses,7941.0
+2019,11,Goethals Bridge,Buses,6983.0
+2019,12,Goethals Bridge,Buses,6823.0
+2019,1,Goethals Bridge,Trucks,107142.0
+2019,2,Goethals Bridge,Trucks,95808.0
+2019,3,Goethals Bridge,Trucks,106421.0
+2019,4,Goethals Bridge,Trucks,110944.0
+2019,5,Goethals Bridge,Trucks,116266.0
+2019,6,Goethals Bridge,Trucks,110710.0
+2019,7,Goethals Bridge,Trucks,117873.0
+2019,8,Goethals Bridge,Trucks,115007.0
+2019,9,Goethals Bridge,Trucks,123655.0
+2019,10,Goethals Bridge,Trucks,133578.0
+2019,11,Goethals Bridge,Trucks,118596.0
+2019,12,Goethals Bridge,Trucks,123568.0
+2019,1,Goethals Bridge,Total Vehicles,1326867.0
+2019,2,Goethals Bridge,Total Vehicles,1244714.0
+2019,3,Goethals Bridge,Total Vehicles,1431155.0
+2019,4,Goethals Bridge,Total Vehicles,1492767.0
+2019,5,Goethals Bridge,Total Vehicles,1550624.0
+2019,6,Goethals Bridge,Total Vehicles,1552833.0
+2019,7,Goethals Bridge,Total Vehicles,1585402.0
+2019,8,Goethals Bridge,Total Vehicles,1606482.0
+2019,9,Goethals Bridge,Total Vehicles,1469194.0
+2019,10,Goethals Bridge,Total Vehicles,1493013.0
+2019,11,Goethals Bridge,Total Vehicles,1425892.0
+2019,12,Goethals Bridge,Total Vehicles,1486423.0
+2019,1,Goethals Bridge,E-ZPass Usage (%),89.1
+2019,2,Goethals Bridge,E-ZPass Usage (%),89.1
+2019,3,Goethals Bridge,E-ZPass Usage (%),88.6
+2019,4,Goethals Bridge,E-ZPass Usage (%),88.7
+2019,5,Goethals Bridge,E-ZPass Usage (%),88.3
+2019,6,Goethals Bridge,E-ZPass Usage (%),87.7
+2019,7,Goethals Bridge,E-ZPass Usage (%),87.4
+2019,8,Goethals Bridge,E-ZPass Usage (%),87.5
+2019,9,Goethals Bridge,E-ZPass Usage (%),90.5
+2019,10,Goethals Bridge,E-ZPass Usage (%),91.3
+2019,11,Goethals Bridge,E-ZPass Usage (%),91.1
+2019,12,Goethals Bridge,E-ZPass Usage (%),90.9
+2019,1,Outerbridge Crossing,Automobiles,1085139.0
+2019,2,Outerbridge Crossing,Automobiles,1015924.0
+2019,3,Outerbridge Crossing,Automobiles,1168007.0
+2019,4,Outerbridge Crossing,Automobiles,1175002.0
+2019,5,Outerbridge Crossing,Automobiles,1235445.0
+2019,6,Outerbridge Crossing,Automobiles,1246344.0
+2019,7,Outerbridge Crossing,Automobiles,1269437.0
+2019,8,Outerbridge Crossing,Automobiles,1295800.0
+2019,9,Outerbridge Crossing,Automobiles,1215474.0
+2019,10,Outerbridge Crossing,Automobiles,1210509.0
+2019,11,Outerbridge Crossing,Automobiles,1178547.0
+2019,12,Outerbridge Crossing,Automobiles,1214875.0
+2019,1,Outerbridge Crossing,Buses,2650.0
+2019,2,Outerbridge Crossing,Buses,2684.0
+2019,3,Outerbridge Crossing,Buses,2995.0
+2019,4,Outerbridge Crossing,Buses,3032.0
+2019,5,Outerbridge Crossing,Buses,3184.0
+2019,6,Outerbridge Crossing,Buses,2964.0
+2019,7,Outerbridge Crossing,Buses,2972.0
+2019,8,Outerbridge Crossing,Buses,2863.0
+2019,9,Outerbridge Crossing,Buses,2857.0
+2019,10,Outerbridge Crossing,Buses,2855.0
+2019,11,Outerbridge Crossing,Buses,2760.0
+2019,12,Outerbridge Crossing,Buses,2868.0
+2019,1,Outerbridge Crossing,Trucks,56045.0
+2019,2,Outerbridge Crossing,Trucks,51006.0
+2019,3,Outerbridge Crossing,Trucks,58235.0
+2019,4,Outerbridge Crossing,Trucks,61901.0
+2019,5,Outerbridge Crossing,Trucks,65700.0
+2019,6,Outerbridge Crossing,Trucks,60103.0
+2019,7,Outerbridge Crossing,Trucks,63689.0
+2019,8,Outerbridge Crossing,Trucks,66930.0
+2019,9,Outerbridge Crossing,Trucks,63536.0
+2019,10,Outerbridge Crossing,Trucks,65837.0
+2019,11,Outerbridge Crossing,Trucks,60441.0
+2019,12,Outerbridge Crossing,Trucks,59290.0
+2019,1,Outerbridge Crossing,Total Vehicles,1143834.0
+2019,2,Outerbridge Crossing,Total Vehicles,1069614.0
+2019,3,Outerbridge Crossing,Total Vehicles,1229237.0
+2019,4,Outerbridge Crossing,Total Vehicles,1239935.0
+2019,5,Outerbridge Crossing,Total Vehicles,1304329.0
+2019,6,Outerbridge Crossing,Total Vehicles,1309411.0
+2019,7,Outerbridge Crossing,Total Vehicles,1336098.0
+2019,8,Outerbridge Crossing,Total Vehicles,1365593.0
+2019,9,Outerbridge Crossing,Total Vehicles,1281867.0
+2019,10,Outerbridge Crossing,Total Vehicles,1279201.0
+2019,11,Outerbridge Crossing,Total Vehicles,1241748.0
+2019,12,Outerbridge Crossing,Total Vehicles,1277033.0
+2019,1,Outerbridge Crossing,E-ZPass Usage (%),91.9
+2019,2,Outerbridge Crossing,E-ZPass Usage (%),92.1
+2019,3,Outerbridge Crossing,E-ZPass Usage (%),91.9
+2019,4,Outerbridge Crossing,E-ZPass Usage (%),92.5
+2019,5,Outerbridge Crossing,E-ZPass Usage (%),93.8
+2019,6,Outerbridge Crossing,E-ZPass Usage (%),93.5
+2019,7,Outerbridge Crossing,E-ZPass Usage (%),93.2
+2019,8,Outerbridge Crossing,E-ZPass Usage (%),93.2
+2019,9,Outerbridge Crossing,E-ZPass Usage (%),93.7
+2019,10,Outerbridge Crossing,E-ZPass Usage (%),93.8
+2019,11,Outerbridge Crossing,E-ZPass Usage (%),93.7
+2019,12,Outerbridge Crossing,E-ZPass Usage (%),93.6
+2019,1,Bayonne Bridge,Automobiles,187622.0
+2019,2,Bayonne Bridge,Automobiles,178944.0
+2019,3,Bayonne Bridge,Automobiles,233902.0
+2019,4,Bayonne Bridge,Automobiles,204990.0
+2019,5,Bayonne Bridge,Automobiles,278741.0
+2019,6,Bayonne Bridge,Automobiles,286213.0
+2019,7,Bayonne Bridge,Automobiles,291610.0
+2019,8,Bayonne Bridge,Automobiles,308074.0
+2019,9,Bayonne Bridge,Automobiles,298743.0
+2019,10,Bayonne Bridge,Automobiles,298723.0
+2019,11,Bayonne Bridge,Automobiles,292248.0
+2019,12,Bayonne Bridge,Automobiles,299783.0
+2019,1,Bayonne Bridge,Buses,971.0
+2019,2,Bayonne Bridge,Buses,762.0
+2019,3,Bayonne Bridge,Buses,1004.0
+2019,4,Bayonne Bridge,Buses,9.0
+2019,5,Bayonne Bridge,Buses,54.0
+2019,6,Bayonne Bridge,Buses,9.0
+2019,7,Bayonne Bridge,Buses,78.0
+2019,8,Bayonne Bridge,Buses,8.0
+2019,9,Bayonne Bridge,Buses,31.0
+2019,10,Bayonne Bridge,Buses,1159.0
+2019,11,Bayonne Bridge,Buses,1113.0
+2019,12,Bayonne Bridge,Buses,1042.0
+2019,1,Bayonne Bridge,Trucks,13803.0
+2019,2,Bayonne Bridge,Trucks,12042.0
+2019,3,Bayonne Bridge,Trucks,13872.0
+2019,4,Bayonne Bridge,Trucks,14053.0
+2019,5,Bayonne Bridge,Trucks,15448.0
+2019,6,Bayonne Bridge,Trucks,15184.0
+2019,7,Bayonne Bridge,Trucks,15819.0
+2019,8,Bayonne Bridge,Trucks,16740.0
+2019,9,Bayonne Bridge,Trucks,15840.0
+2019,10,Bayonne Bridge,Trucks,17257.0
+2019,11,Bayonne Bridge,Trucks,15573.0
+2019,12,Bayonne Bridge,Trucks,17178.0
+2019,1,Bayonne Bridge,Total Vehicles,202396.0
+2019,2,Bayonne Bridge,Total Vehicles,191748.0
+2019,3,Bayonne Bridge,Total Vehicles,248778.0
+2019,4,Bayonne Bridge,Total Vehicles,219997.0
+2019,5,Bayonne Bridge,Total Vehicles,295167.0
+2019,6,Bayonne Bridge,Total Vehicles,302228.0
+2019,7,Bayonne Bridge,Total Vehicles,308588.0
+2019,8,Bayonne Bridge,Total Vehicles,325927.0
+2019,9,Bayonne Bridge,Total Vehicles,315625.0
+2019,10,Bayonne Bridge,Total Vehicles,317235.0
+2019,11,Bayonne Bridge,Total Vehicles,308973.0
+2019,12,Bayonne Bridge,Total Vehicles,318069.0
+2019,1,Bayonne Bridge,E-ZPass Usage (%),92.5
+2019,2,Bayonne Bridge,E-ZPass Usage (%),93.2
+2019,3,Bayonne Bridge,E-ZPass Usage (%),92.7
+2019,4,Bayonne Bridge,E-ZPass Usage (%),93.1
+2019,5,Bayonne Bridge,E-ZPass Usage (%),92.4
+2019,6,Bayonne Bridge,E-ZPass Usage (%),91.6
+2019,7,Bayonne Bridge,E-ZPass Usage (%),91.4
+2019,8,Bayonne Bridge,E-ZPass Usage (%),91.4
+2019,9,Bayonne Bridge,E-ZPass Usage (%),91.7
+2019,10,Bayonne Bridge,E-ZPass Usage (%),92.0
+2019,11,Bayonne Bridge,E-ZPass Usage (%),91.8
+2019,12,Bayonne Bridge,E-ZPass Usage (%),91.6
+2020,1,All Crossings,Automobiles,8719766.0
+2020,2,All Crossings,Automobiles,8492197.0
+2020,3,All Crossings,Automobiles,6456792.0
+2020,4,All Crossings,Automobiles,3446043.0
+2020,5,All Crossings,Automobiles,5548460.0
+2020,6,All Crossings,Automobiles,7096905.0
+2020,7,All Crossings,Automobiles,8238320.0
+2020,8,All Crossings,Automobiles,8710828.0
+2020,9,All Crossings,Automobiles,8352603.0
+2020,10,All Crossings,Automobiles,8512919.0
+2020,11,All Crossings,Automobiles,7762308.0
+2020,12,All Crossings,Automobiles,7595392.0
+2020,1,All Crossings,Buses,233267.0
+2020,2,All Crossings,Buses,218995.0
+2020,3,All Crossings,Buses,181665.0
+2020,4,All Crossings,Buses,74809.0
+2020,5,All Crossings,Buses,90819.0
+2020,6,All Crossings,Buses,128822.0
+2020,7,All Crossings,Buses,150639.0
+2020,8,All Crossings,Buses,149573.0
+2020,9,All Crossings,Buses,144665.0
+2020,10,All Crossings,Buses,152143.0
+2020,11,All Crossings,Buses,138453.0
+2020,12,All Crossings,Buses,143123.0
+2020,1,All Crossings,Trucks,624241.0
+2020,2,All Crossings,Trucks,573120.0
+2020,3,All Crossings,Trucks,596714.0
+2020,4,All Crossings,Trucks,444102.0
+2020,5,All Crossings,Trucks,517020.0
+2020,6,All Crossings,Trucks,599518.0
+2020,7,All Crossings,Trucks,623538.0
+2020,8,All Crossings,Trucks,611208.0
+2020,9,All Crossings,Trucks,614705.0
+2020,10,All Crossings,Trucks,644799.0
+2020,11,All Crossings,Trucks,602381.0
+2020,12,All Crossings,Trucks,638256.0
+2020,1,All Crossings,Total Vehicles,9577274.0
+2020,2,All Crossings,Total Vehicles,9284312.0
+2020,3,All Crossings,Total Vehicles,7235171.0
+2020,4,All Crossings,Total Vehicles,3964954.0
+2020,5,All Crossings,Total Vehicles,6156299.0
+2020,6,All Crossings,Total Vehicles,7825245.0
+2020,7,All Crossings,Total Vehicles,9012497.0
+2020,8,All Crossings,Total Vehicles,9471609.0
+2020,9,All Crossings,Total Vehicles,9111973.0
+2020,10,All Crossings,Total Vehicles,9309861.0
+2020,11,All Crossings,Total Vehicles,8503142.0
+2020,12,All Crossings,Total Vehicles,8376771.0
+2020,1,Lincoln Tunnel,E-ZPass Usage (%),87.2
+2020,2,Lincoln Tunnel,E-ZPass Usage (%),87.2
+2020,3,Lincoln Tunnel,E-ZPass Usage (%),86.6
+2020,4,Lincoln Tunnel,E-ZPass Usage (%),86.6
+2020,5,Lincoln Tunnel,E-ZPass Usage (%),86.1
+2020,6,Lincoln Tunnel,E-ZPass Usage (%),86.3
+2020,7,Lincoln Tunnel,E-ZPass Usage (%),86.1
+2020,8,Lincoln Tunnel,E-ZPass Usage (%),86.2
+2020,9,Lincoln Tunnel,E-ZPass Usage (%),86.5
+2020,10,Lincoln Tunnel,E-ZPass Usage (%),86.6
+2020,11,Lincoln Tunnel,E-ZPass Usage (%),85.2
+2020,12,Lincoln Tunnel,E-ZPass Usage (%),84.6
+2020,1,Holland Tunnel,Automobiles,1170919.0
+2020,2,Holland Tunnel,Automobiles,1148542.0
+2020,3,Holland Tunnel,Automobiles,813745.0
+2020,4,Holland Tunnel,Automobiles,383971.0
+2020,5,Holland Tunnel,Automobiles,609548.0
+2020,6,Holland Tunnel,Automobiles,812672.0
+2020,7,Holland Tunnel,Automobiles,989456.0
+2020,8,Holland Tunnel,Automobiles,1130222.0
+2020,9,Holland Tunnel,Automobiles,1123701.0
+2020,10,Holland Tunnel,Automobiles,1198572.0
+2020,11,Holland Tunnel,Automobiles,1067069.0
+2020,12,Holland Tunnel,Automobiles,1065246.0
+2020,1,Holland Tunnel,Buses,179633.0
+2020,2,Holland Tunnel,Buses,167082.0
+2020,3,Holland Tunnel,Buses,143343.0
+2020,4,Holland Tunnel,Buses,59029.0
+2020,5,Holland Tunnel,Buses,72462.0
+2020,6,Holland Tunnel,Buses,100995.0
+2020,7,Holland Tunnel,Buses,118319.0
+2020,8,Holland Tunnel,Buses,115284.0
+2020,9,Holland Tunnel,Buses,110544.0
+2020,10,Holland Tunnel,Buses,115238.0
+2020,11,Holland Tunnel,Buses,104465.0
+2020,12,Holland Tunnel,Buses,109603.0
+2020,1,Holland Tunnel,Trucks,82076.0
+2020,2,Holland Tunnel,Trucks,77647.0
+2020,3,Holland Tunnel,Trucks,68955.0
+2020,4,Holland Tunnel,Trucks,34458.0
+2020,5,Holland Tunnel,Trucks,44682.0
+2020,6,Holland Tunnel,Trucks,58367.0
+2020,7,Holland Tunnel,Trucks,66296.0
+2020,8,Holland Tunnel,Trucks,66340.0
+2020,9,Holland Tunnel,Trucks,67194.0
+2020,10,Holland Tunnel,Trucks,73460.0
+2020,11,Holland Tunnel,Trucks,65235.0
+2020,12,Holland Tunnel,Trucks,68285.0
+2020,1,Holland Tunnel,Total Vehicles,1432628.0
+2020,2,Holland Tunnel,Total Vehicles,1393271.0
+2020,3,Holland Tunnel,Total Vehicles,1026043.0
+2020,4,Holland Tunnel,Total Vehicles,477458.0
+2020,5,Holland Tunnel,Total Vehicles,726692.0
+2020,6,Holland Tunnel,Total Vehicles,972034.0
+2020,7,Holland Tunnel,Total Vehicles,1174071.0
+2020,8,Holland Tunnel,Total Vehicles,1311846.0
+2020,9,Holland Tunnel,Total Vehicles,1301439.0
+2020,10,Holland Tunnel,Total Vehicles,1387270.0
+2020,11,Holland Tunnel,Total Vehicles,1236769.0
+2020,12,Holland Tunnel,Total Vehicles,1243134.0
+2020,1,Outerbridge Crossing,E-ZPass Usage (%),86.9
+2020,2,Outerbridge Crossing,E-ZPass Usage (%),87.0
+2020,3,Outerbridge Crossing,E-ZPass Usage (%),86.3
+2020,4,Outerbridge Crossing,E-ZPass Usage (%),85.3
+2020,5,Outerbridge Crossing,E-ZPass Usage (%),85.7
+2020,6,Outerbridge Crossing,E-ZPass Usage (%),86.2
+2020,7,Outerbridge Crossing,E-ZPass Usage (%),86.0
+2020,8,Outerbridge Crossing,E-ZPass Usage (%),86.3
+2020,9,Outerbridge Crossing,E-ZPass Usage (%),86.6
+2020,10,Outerbridge Crossing,E-ZPass Usage (%),87.1
+2020,11,Outerbridge Crossing,E-ZPass Usage (%),86.8
+2020,12,Outerbridge Crossing,E-ZPass Usage (%),86.1
+2020,1,Bayonne Bridge,Automobiles,1245951.0
+2020,2,Bayonne Bridge,Automobiles,1225161.0
+2020,3,Bayonne Bridge,Automobiles,940770.0
+2020,4,Bayonne Bridge,Automobiles,486631.0
+2020,5,Bayonne Bridge,Automobiles,796197.0
+2020,6,Bayonne Bridge,Automobiles,1053083.0
+2020,7,Bayonne Bridge,Automobiles,1233205.0
+2020,8,Bayonne Bridge,Automobiles,1303366.0
+2020,9,Bayonne Bridge,Automobiles,1244659.0
+2020,10,Bayonne Bridge,Automobiles,1201319.0
+2020,11,Bayonne Bridge,Automobiles,1159532.0
+2020,12,Bayonne Bridge,Automobiles,1110455.0
+2020,1,Bayonne Bridge,Buses,6961.0
+2020,2,Bayonne Bridge,Buses,7396.0
+2020,3,Bayonne Bridge,Buses,7091.0
+2020,4,Bayonne Bridge,Buses,2859.0
+2020,5,Bayonne Bridge,Buses,1776.0
+2020,6,Bayonne Bridge,Buses,5808.0
+2020,7,Bayonne Bridge,Buses,7200.0
+2020,8,Bayonne Bridge,Buses,7102.0
+2020,9,Bayonne Bridge,Buses,6838.0
+2020,10,Bayonne Bridge,Buses,6987.0
+2020,11,Bayonne Bridge,Buses,6257.0
+2020,12,Bayonne Bridge,Buses,6798.0
+2020,1,Bayonne Bridge,Trucks,120473.0
+2020,2,Bayonne Bridge,Trucks,106229.0
+2020,3,Bayonne Bridge,Trucks,113825.0
+2020,4,Bayonne Bridge,Trucks,85934.0
+2020,5,Bayonne Bridge,Trucks,103336.0
+2020,6,Bayonne Bridge,Trucks,116048.0
+2020,7,Bayonne Bridge,Trucks,121008.0
+2020,8,Bayonne Bridge,Trucks,122102.0
+2020,9,Bayonne Bridge,Trucks,122724.0
+2020,10,Bayonne Bridge,Trucks,125991.0
+2020,11,Bayonne Bridge,Trucks,123400.0
+2020,12,Bayonne Bridge,Trucks,135082.0
+2020,1,Bayonne Bridge,Total Vehicles,1373385.0
+2020,2,Bayonne Bridge,Total Vehicles,1338786.0
+2020,3,Bayonne Bridge,Total Vehicles,1061686.0
+2020,4,Bayonne Bridge,Total Vehicles,575424.0
+2020,5,Bayonne Bridge,Total Vehicles,901309.0
+2020,6,Bayonne Bridge,Total Vehicles,1174939.0
+2020,7,Bayonne Bridge,Total Vehicles,1361413.0
+2020,8,Bayonne Bridge,Total Vehicles,1432570.0
+2020,9,Bayonne Bridge,Total Vehicles,1374221.0
+2020,10,Bayonne Bridge,Total Vehicles,1334297.0
+2020,11,Bayonne Bridge,Total Vehicles,1289189.0
+2020,12,Bayonne Bridge,Total Vehicles,1252335.0
+2021,1,All Crossings,Automobiles,7523213.0
+2021,2,All Crossings,Automobiles,6381651.0
+2021,3,All Crossings,Automobiles,8424052.0
+2021,4,All Crossings,Automobiles,8578752.0
+2021,5,All Crossings,Automobiles,9367853.0
+2021,6,All Crossings,Automobiles,9535539.0
+2021,7,All Crossings,Automobiles,9870864.0
+2021,8,All Crossings,Automobiles,9820421.0
+2021,9,All Crossings,Automobiles,9135062.0
+2021,10,All Crossings,Automobiles,9574846.0
+2021,11,All Crossings,Automobiles,9222246.0
+2021,12,All Crossings,Automobiles,9070930.0
+2021,1,All Crossings,Buses,136117.0
+2021,2,All Crossings,Buses,119304.0
+2021,3,All Crossings,Buses,153001.0
+2021,4,All Crossings,Buses,151988.0
+2021,5,All Crossings,Buses,150055.0
+2021,6,All Crossings,Buses,158466.0
+2021,7,All Crossings,Buses,166406.0
+2021,8,All Crossings,Buses,167859.0
+2021,9,All Crossings,Buses,158633.0
+2021,10,All Crossings,Buses,166973.0
+2021,11,All Crossings,Buses,164003.0
+2021,12,All Crossings,Buses,164857.0
+2021,1,All Crossings,Trucks,600290.0
+2021,2,All Crossings,Trucks,533089.0
+2021,3,All Crossings,Trucks,671108.0
+2021,4,All Crossings,Trucks,654877.0
+2021,5,All Crossings,Trucks,639337.0
+2021,6,All Crossings,Trucks,677251.0
+2021,7,All Crossings,Trucks,648027.0
+2021,8,All Crossings,Trucks,663660.0
+2021,9,All Crossings,Trucks,638725.0
+2021,10,All Crossings,Trucks,649391.0
+2021,11,All Crossings,Trucks,651348.0
+2021,12,All Crossings,Trucks,663120.0
+2021,1,All Crossings,Total Vehicles,8259620.0
+2021,2,All Crossings,Total Vehicles,7034044.0
+2021,3,All Crossings,Total Vehicles,9248161.0
+2021,4,All Crossings,Total Vehicles,9385617.0
+2021,5,All Crossings,Total Vehicles,10157245.0
+2021,6,All Crossings,Total Vehicles,10371256.0
+2021,7,All Crossings,Total Vehicles,10685297.0
+2021,8,All Crossings,Total Vehicles,10651940.0
+2021,9,All Crossings,Total Vehicles,9932420.0
+2021,10,All Crossings,Total Vehicles,10391210.0
+2021,11,All Crossings,Total Vehicles,10037597.0
+2021,12,All Crossings,Total Vehicles,9898907.0
+2021,1,Lincoln Tunnel,E-ZPass Usage (%),84.8
+2021,2,Lincoln Tunnel,E-ZPass Usage (%),85.0
+2021,3,Lincoln Tunnel,E-ZPass Usage (%),85.0
+2021,4,Lincoln Tunnel,E-ZPass Usage (%),85.0
+2021,5,Lincoln Tunnel,E-ZPass Usage (%),85.3
+2021,6,Lincoln Tunnel,E-ZPass Usage (%),85.5
+2021,7,Lincoln Tunnel,E-ZPass Usage (%),85.1
+2021,8,Lincoln Tunnel,E-ZPass Usage (%),85.7
+2021,9,Lincoln Tunnel,E-ZPass Usage (%),86.1
+2021,10,Lincoln Tunnel,E-ZPass Usage (%),86.4
+2021,11,Lincoln Tunnel,E-ZPass Usage (%),86.4
+2021,12,Lincoln Tunnel,E-ZPass Usage (%),86.1
+2021,1,Holland Tunnel,Automobiles,1028403.0
+2021,2,Holland Tunnel,Automobiles,884903.0
+2021,3,Holland Tunnel,Automobiles,1212214.0
+2021,4,Holland Tunnel,Automobiles,1264320.0
+2021,5,Holland Tunnel,Automobiles,1360862.0
+2021,6,Holland Tunnel,Automobiles,1395132.0
+2021,7,Holland Tunnel,Automobiles,1409921.0
+2021,8,Holland Tunnel,Automobiles,1406138.0
+2021,9,Holland Tunnel,Automobiles,1392837.0
+2021,10,Holland Tunnel,Automobiles,1495687.0
+2021,11,Holland Tunnel,Automobiles,1409039.0
+2021,12,Holland Tunnel,Automobiles,1372296.0
+2021,1,Holland Tunnel,Buses,104311.0
+2021,2,Holland Tunnel,Buses,90379.0
+2021,3,Holland Tunnel,Buses,115614.0
+2021,4,Holland Tunnel,Buses,115299.0
+2021,5,Holland Tunnel,Buses,113574.0
+2021,6,Holland Tunnel,Buses,120250.0
+2021,7,Holland Tunnel,Buses,121176.0
+2021,8,Holland Tunnel,Buses,123808.0
+2021,9,Holland Tunnel,Buses,120497.0
+2021,10,Holland Tunnel,Buses,125072.0
+2021,11,Holland Tunnel,Buses,123848.0
+2021,12,Holland Tunnel,Buses,125501.0
+2021,1,Holland Tunnel,Trucks,64158.0
+2021,2,Holland Tunnel,Trucks,56851.0
+2021,3,Holland Tunnel,Trucks,72297.0
+2021,4,Holland Tunnel,Trucks,73065.0
+2021,5,Holland Tunnel,Trucks,70245.0
+2021,6,Holland Tunnel,Trucks,76381.0
+2021,7,Holland Tunnel,Trucks,73551.0
+2021,8,Holland Tunnel,Trucks,76660.0
+2021,9,Holland Tunnel,Trucks,74376.0
+2021,10,Holland Tunnel,Trucks,78492.0
+2021,11,Holland Tunnel,Trucks,77283.0
+2021,12,Holland Tunnel,Trucks,77236.0
+2021,1,Holland Tunnel,Total Vehicles,1196872.0
+2021,2,Holland Tunnel,Total Vehicles,1032133.0
+2021,3,Holland Tunnel,Total Vehicles,1400125.0
+2021,4,Holland Tunnel,Total Vehicles,1452684.0
+2021,5,Holland Tunnel,Total Vehicles,1544681.0
+2021,6,Holland Tunnel,Total Vehicles,1591763.0
+2021,7,Holland Tunnel,Total Vehicles,1604648.0
+2021,8,Holland Tunnel,Total Vehicles,1606606.0
+2021,9,Holland Tunnel,Total Vehicles,1587710.0
+2021,10,Holland Tunnel,Total Vehicles,1699251.0
+2021,11,Holland Tunnel,Total Vehicles,1610170.0
+2021,12,Holland Tunnel,Total Vehicles,1575033.0
+2021,1,Outerbridge Crossing,E-ZPass Usage (%),86.0
+2021,2,Outerbridge Crossing,E-ZPass Usage (%),86.5
+2021,3,Outerbridge Crossing,E-ZPass Usage (%),86.3
+2021,4,Outerbridge Crossing,E-ZPass Usage (%),85.8
+2021,5,Outerbridge Crossing,E-ZPass Usage (%),85.7
+2021,6,Outerbridge Crossing,E-ZPass Usage (%),85.1
+2021,7,Outerbridge Crossing,E-ZPass Usage (%),85.1
+2021,8,Outerbridge Crossing,E-ZPass Usage (%),85.9
+2021,9,Outerbridge Crossing,E-ZPass Usage (%),86.7
+2021,10,Outerbridge Crossing,E-ZPass Usage (%),87.4
+2021,11,Outerbridge Crossing,E-ZPass Usage (%),87.8
+2021,12,Outerbridge Crossing,E-ZPass Usage (%),87.8
+2021,1,Bayonne Bridge,Automobiles,1090197.0
+2021,2,Bayonne Bridge,Automobiles,915546.0
+2021,3,Bayonne Bridge,Automobiles,1201208.0
+2021,4,Bayonne Bridge,Automobiles,1234266.0
+2021,5,Bayonne Bridge,Automobiles,1335222.0
+2021,6,Bayonne Bridge,Automobiles,1343914.0
+2021,7,Bayonne Bridge,Automobiles,1420866.0
+2021,8,Bayonne Bridge,Automobiles,1428752.0
+2021,9,Bayonne Bridge,Automobiles,1326644.0
+2021,10,Bayonne Bridge,Automobiles,1379662.0
+2021,11,Bayonne Bridge,Automobiles,1317656.0
+2021,12,Bayonne Bridge,Automobiles,1322538.0
+2021,1,Bayonne Bridge,Buses,6558.0
+2021,2,Bayonne Bridge,Buses,6298.0
+2021,3,Bayonne Bridge,Buses,7739.0
+2021,4,Bayonne Bridge,Buses,7915.0
+2021,5,Bayonne Bridge,Buses,7576.0
+2021,6,Bayonne Bridge,Buses,8316.0
+2021,7,Bayonne Bridge,Buses,10530.0
+2021,8,Bayonne Bridge,Buses,10851.0
+2021,9,Bayonne Bridge,Buses,8839.0
+2021,10,Bayonne Bridge,Buses,9421.0
+2021,11,Bayonne Bridge,Buses,8872.0
+2021,12,Bayonne Bridge,Buses,8706.0
+2021,1,Bayonne Bridge,Trucks,130719.0
+2021,2,Bayonne Bridge,Trucks,113386.0
+2021,3,Bayonne Bridge,Trucks,143062.0
+2021,4,Bayonne Bridge,Trucks,135912.0
+2021,5,Bayonne Bridge,Trucks,135173.0
+2021,6,Bayonne Bridge,Trucks,148452.0
+2021,7,Bayonne Bridge,Trucks,140962.0
+2021,8,Bayonne Bridge,Trucks,145693.0
+2021,9,Bayonne Bridge,Trucks,134725.0
+2021,10,Bayonne Bridge,Trucks,139529.0
+2021,11,Bayonne Bridge,Trucks,142117.0
+2021,12,Bayonne Bridge,Trucks,146113.0
+2021,1,Bayonne Bridge,Total Vehicles,1227474.0
+2021,2,Bayonne Bridge,Total Vehicles,1035230.0
+2021,3,Bayonne Bridge,Total Vehicles,1352009.0
+2021,4,Bayonne Bridge,Total Vehicles,1378093.0
+2021,5,Bayonne Bridge,Total Vehicles,1477971.0
+2021,6,Bayonne Bridge,Total Vehicles,1500682.0
+2021,7,Bayonne Bridge,Total Vehicles,1572358.0
+2021,8,Bayonne Bridge,Total Vehicles,1585296.0
+2021,9,Bayonne Bridge,Total Vehicles,1470208.0
+2021,10,Bayonne Bridge,Total Vehicles,1528612.0
+2021,11,Bayonne Bridge,Total Vehicles,1468645.0
+2021,12,Bayonne Bridge,Total Vehicles,1477357.0
+2022,1,All Crossings,Automobiles,7603937.0
+2022,2,All Crossings,Automobiles,7995480.0
+2022,3,All Crossings,Automobiles,9114308.0
+2022,4,All Crossings,Automobiles,9247628.0
+2022,5,All Crossings,Automobiles,9733518.0
+2022,6,All Crossings,Automobiles,9668775.0
+2022,7,All Crossings,Automobiles,9881991.0
+2022,8,All Crossings,Automobiles,9910427.0
+2022,9,All Crossings,Automobiles,9403585.0
+2022,10,All Crossings,Automobiles,9538144.0
+2022,11,All Crossings,Automobiles,9150272.0
+2022,12,All Crossings,Automobiles,9384984.0
+2022,1,All Crossings,Buses,149915.0
+2022,2,All Crossings,Buses,148230.0
+2022,3,All Crossings,Buses,174089.0
+2022,4,All Crossings,Buses,165514.0
+2022,5,All Crossings,Buses,170649.0
+2022,6,All Crossings,Buses,175403.0
+2022,7,All Crossings,Buses,164810.0
+2022,8,All Crossings,Buses,174026.0
+2022,9,All Crossings,Buses,163611.0
+2022,10,All Crossings,Buses,167711.0
+2022,11,All Crossings,Buses,163609.0
+2022,12,All Crossings,Buses,165460.0
+2022,1,All Crossings,Trucks,597780.0
+2022,2,All Crossings,Trucks,589174.0
+2022,3,All Crossings,Trucks,690575.0
+2022,4,All Crossings,Trucks,638475.0
+2022,5,All Crossings,Trucks,664967.0
+2022,6,All Crossings,Trucks,688771.0
+2022,7,All Crossings,Trucks,680071.0
+2022,8,All Crossings,Trucks,743863.0
+2022,9,All Crossings,Trucks,707930.0
+2022,10,All Crossings,Trucks,709911.0
+2022,11,All Crossings,Trucks,693873.0
+2022,12,All Crossings,Trucks,695557.0
+2022,1,All Crossings,Total Vehicles,8351632.0
+2022,2,All Crossings,Total Vehicles,8732884.0
+2022,3,All Crossings,Total Vehicles,9978972.0
+2022,4,All Crossings,Total Vehicles,10051617.0
+2022,5,All Crossings,Total Vehicles,10569134.0
+2022,6,All Crossings,Total Vehicles,10532949.0
+2022,7,All Crossings,Total Vehicles,10726872.0
+2022,8,All Crossings,Total Vehicles,10828316.0
+2022,9,All Crossings,Total Vehicles,10275126.0
+2022,10,All Crossings,Total Vehicles,10415766.0
+2022,11,All Crossings,Total Vehicles,10007754.0
+2022,12,All Crossings,Total Vehicles,10246001.0
+2022,1,All Crossings,E-ZPass Usage (%),88.6
+2022,2,All Crossings,E-ZPass Usage (%),89.0
+2022,3,All Crossings,E-ZPass Usage (%),89.2
+2022,4,All Crossings,E-ZPass Usage (%),89.0
+2022,5,All Crossings,E-ZPass Usage (%),89.0
+2022,6,All Crossings,E-ZPass Usage (%),88.7
+2022,7,All Crossings,E-ZPass Usage (%),88.3
+2022,8,All Crossings,E-ZPass Usage (%),89.0
+2022,9,All Crossings,E-ZPass Usage (%),89.3
+2022,10,All Crossings,E-ZPass Usage (%),89.5
+2022,11,All Crossings,E-ZPass Usage (%),89.3
+2022,12,All Crossings,E-ZPass Usage (%),89.0
+2022,1,George Washington Bridge,Automobiles,3190102.0
+2022,2,George Washington Bridge,Automobiles,3290088.0
+2022,3,George Washington Bridge,Automobiles,3719260.0
+2022,4,George Washington Bridge,Automobiles,3801252.0
+2022,5,George Washington Bridge,Automobiles,4026955.0
+2022,6,George Washington Bridge,Automobiles,3982680.0
+2022,7,George Washington Bridge,Automobiles,4112758.0
+2022,8,George Washington Bridge,Automobiles,4113329.0
+2022,9,George Washington Bridge,Automobiles,3848803.0
+2022,10,George Washington Bridge,Automobiles,3903529.0
+2022,11,George Washington Bridge,Automobiles,3759337.0
+2022,12,George Washington Bridge,Automobiles,3846165.0
+2022,1,George Washington Bridge,Buses,21034.0
+2022,2,George Washington Bridge,Buses,21519.0
+2022,3,George Washington Bridge,Buses,25486.0
+2022,4,George Washington Bridge,Buses,23938.0
+2022,5,George Washington Bridge,Buses,25479.0
+2022,6,George Washington Bridge,Buses,26392.0
+2022,7,George Washington Bridge,Buses,21184.0
+2022,8,George Washington Bridge,Buses,20061.0
+2022,9,George Washington Bridge,Buses,17634.0
+2022,10,George Washington Bridge,Buses,18690.0
+2022,11,George Washington Bridge,Buses,17817.0
+2022,12,George Washington Bridge,Buses,17211.0
+2022,1,George Washington Bridge,Trucks,302665.0
+2022,2,George Washington Bridge,Trucks,298277.0
+2022,3,George Washington Bridge,Trucks,346206.0
+2022,4,George Washington Bridge,Trucks,317753.0
+2022,5,George Washington Bridge,Trucks,330691.0
+2022,6,George Washington Bridge,Trucks,335904.0
+2022,7,George Washington Bridge,Trucks,344690.0
+2022,8,George Washington Bridge,Trucks,383492.0
+2022,9,George Washington Bridge,Trucks,360196.0
+2022,10,George Washington Bridge,Trucks,367880.0
+2022,11,George Washington Bridge,Trucks,359033.0
+2022,12,George Washington Bridge,Trucks,356906.0
+2022,1,George Washington Bridge,Total Vehicles,3513801.0
+2022,2,George Washington Bridge,Total Vehicles,3609884.0
+2022,3,George Washington Bridge,Total Vehicles,4090952.0
+2022,4,George Washington Bridge,Total Vehicles,4142943.0
+2022,5,George Washington Bridge,Total Vehicles,4383125.0
+2022,6,George Washington Bridge,Total Vehicles,4344976.0
+2022,7,George Washington Bridge,Total Vehicles,4478632.0
+2022,8,George Washington Bridge,Total Vehicles,4516882.0
+2022,9,George Washington Bridge,Total Vehicles,4226633.0
+2022,10,George Washington Bridge,Total Vehicles,4290099.0
+2022,11,George Washington Bridge,Total Vehicles,4136187.0
+2022,12,George Washington Bridge,Total Vehicles,4220282.0
+2022,1,George Washington Bridge,E-ZPass Usage (%),86.3
+2022,2,George Washington Bridge,E-ZPass Usage (%),86.7
+2022,3,George Washington Bridge,E-ZPass Usage (%),86.9
+2022,4,George Washington Bridge,E-ZPass Usage (%),86.7
+2022,5,George Washington Bridge,E-ZPass Usage (%),86.8
+2022,6,George Washington Bridge,E-ZPass Usage (%),86.5
+2022,7,George Washington Bridge,E-ZPass Usage (%),86.6
+2022,8,George Washington Bridge,E-ZPass Usage (%),87.6
+2022,9,George Washington Bridge,E-ZPass Usage (%),87.8
+2022,10,George Washington Bridge,E-ZPass Usage (%),88.0
+2022,11,George Washington Bridge,E-ZPass Usage (%),87.7
+2022,12,George Washington Bridge,E-ZPass Usage (%),87.3
+2022,1,Lincoln Tunnel,Automobiles,1135056.0
+2022,2,Lincoln Tunnel,Automobiles,1250149.0
+2022,3,Lincoln Tunnel,Automobiles,1481852.0
+2022,4,Lincoln Tunnel,Automobiles,1466856.0
+2022,5,Lincoln Tunnel,Automobiles,1512587.0
+2022,6,Lincoln Tunnel,Automobiles,1502968.0
+2022,7,Lincoln Tunnel,Automobiles,1498193.0
+2022,8,Lincoln Tunnel,Automobiles,1531902.0
+2022,9,Lincoln Tunnel,Automobiles,1463702.0
+2022,10,Lincoln Tunnel,Automobiles,1493928.0
+2022,11,Lincoln Tunnel,Automobiles,1411185.0
+2022,12,Lincoln Tunnel,Automobiles,1433393.0
+2022,1,Lincoln Tunnel,Buses,114707.0
+2022,2,Lincoln Tunnel,Buses,112336.0
+2022,3,Lincoln Tunnel,Buses,131149.0
+2022,4,Lincoln Tunnel,Buses,125361.0
+2022,5,Lincoln Tunnel,Buses,127605.0
+2022,6,Lincoln Tunnel,Buses,130414.0
+2022,7,Lincoln Tunnel,Buses,127075.0
+2022,8,Lincoln Tunnel,Buses,136221.0
+2022,9,Lincoln Tunnel,Buses,129338.0
+2022,10,Lincoln Tunnel,Buses,131841.0
+2022,11,Lincoln Tunnel,Buses,128871.0
+2022,12,Lincoln Tunnel,Buses,131644.0
+2022,1,Lincoln Tunnel,Trucks,67995.0
+2022,2,Lincoln Tunnel,Trucks,69019.0
+2022,3,Lincoln Tunnel,Trucks,82473.0
+2022,4,Lincoln Tunnel,Trucks,78783.0
+2022,5,Lincoln Tunnel,Trucks,81588.0
+2022,6,Lincoln Tunnel,Trucks,86984.0
+2022,7,Lincoln Tunnel,Trucks,80759.0
+2022,8,Lincoln Tunnel,Trucks,88662.0
+2022,9,Lincoln Tunnel,Trucks,86533.0
+2022,10,Lincoln Tunnel,Trucks,87372.0
+2022,11,Lincoln Tunnel,Trucks,83922.0
+2022,12,Lincoln Tunnel,Trucks,85465.0
+2022,1,Lincoln Tunnel,Total Vehicles,1317758.0
+2022,2,Lincoln Tunnel,Total Vehicles,1431504.0
+2022,3,Lincoln Tunnel,Total Vehicles,1695474.0
+2022,4,Lincoln Tunnel,Total Vehicles,1671000.0
+2022,5,Lincoln Tunnel,Total Vehicles,1721780.0
+2022,6,Lincoln Tunnel,Total Vehicles,1720366.0
+2022,7,Lincoln Tunnel,Total Vehicles,1706027.0
+2022,8,Lincoln Tunnel,Total Vehicles,1756785.0
+2022,9,Lincoln Tunnel,Total Vehicles,1679573.0
+2022,10,Lincoln Tunnel,Total Vehicles,1713141.0
+2022,11,Lincoln Tunnel,Total Vehicles,1623978.0
+2022,12,Lincoln Tunnel,Total Vehicles,1650502.0
+2022,1,Lincoln Tunnel,E-ZPass Usage (%),89.9
+2022,2,Lincoln Tunnel,E-ZPass Usage (%),90.2
+2022,3,Lincoln Tunnel,E-ZPass Usage (%),90.3
+2022,4,Lincoln Tunnel,E-ZPass Usage (%),90.0
+2022,5,Lincoln Tunnel,E-ZPass Usage (%),90.1
+2022,6,Lincoln Tunnel,E-ZPass Usage (%),89.7
+2022,7,Lincoln Tunnel,E-ZPass Usage (%),88.5
+2022,8,Lincoln Tunnel,E-ZPass Usage (%),88.9
+2022,9,Lincoln Tunnel,E-ZPass Usage (%),89.5
+2022,10,Lincoln Tunnel,E-ZPass Usage (%),89.9
+2022,11,Lincoln Tunnel,E-ZPass Usage (%),90.0
+2022,12,Lincoln Tunnel,E-ZPass Usage (%),90.4
+2022,1,Holland Tunnel,Automobiles,1013607.0
+2022,2,Holland Tunnel,Automobiles,1054205.0
+2022,3,Holland Tunnel,Automobiles,1194854.0
+2022,4,Holland Tunnel,Automobiles,1188428.0
+2022,5,Holland Tunnel,Automobiles,1238209.0
+2022,6,Holland Tunnel,Automobiles,1225393.0
+2022,7,Holland Tunnel,Automobiles,1235817.0
+2022,8,Holland Tunnel,Automobiles,1231615.0
+2022,9,Holland Tunnel,Automobiles,1215551.0
+2022,10,Holland Tunnel,Automobiles,1238376.0
+2022,11,Holland Tunnel,Automobiles,1208795.0
+2022,12,Holland Tunnel,Automobiles,1254687.0
+2022,1,Holland Tunnel,Buses,2813.0
+2022,2,Holland Tunnel,Buses,2607.0
+2022,3,Holland Tunnel,Buses,3505.0
+2022,4,Holland Tunnel,Buses,3532.0
+2022,5,Holland Tunnel,Buses,3813.0
+2022,6,Holland Tunnel,Buses,4030.0
+2022,7,Holland Tunnel,Buses,3919.0
+2022,8,Holland Tunnel,Buses,4088.0
+2022,9,Holland Tunnel,Buses,4046.0
+2022,10,Holland Tunnel,Buses,4203.0
+2022,11,Holland Tunnel,Buses,3829.0
+2022,12,Holland Tunnel,Buses,3576.0
+2022,1,Holland Tunnel,Trucks,28222.0
+2022,2,Holland Tunnel,Trucks,27386.0
+2022,3,Holland Tunnel,Trucks,31739.0
+2022,4,Holland Tunnel,Trucks,29516.0
+2022,5,Holland Tunnel,Trucks,30837.0
+2022,6,Holland Tunnel,Trucks,31791.0
+2022,7,Holland Tunnel,Trucks,29495.0
+2022,8,Holland Tunnel,Trucks,31599.0
+2022,9,Holland Tunnel,Trucks,31607.0
+2022,10,Holland Tunnel,Trucks,31166.0
+2022,11,Holland Tunnel,Trucks,30846.0
+2022,12,Holland Tunnel,Trucks,31289.0
+2022,1,Holland Tunnel,Total Vehicles,1044642.0
+2022,2,Holland Tunnel,Total Vehicles,1084198.0
+2022,3,Holland Tunnel,Total Vehicles,1230098.0
+2022,4,Holland Tunnel,Total Vehicles,1221476.0
+2022,5,Holland Tunnel,Total Vehicles,1272859.0
+2022,6,Holland Tunnel,Total Vehicles,1261214.0
+2022,7,Holland Tunnel,Total Vehicles,1269231.0
+2022,8,Holland Tunnel,Total Vehicles,1267302.0
+2022,9,Holland Tunnel,Total Vehicles,1251204.0
+2022,10,Holland Tunnel,Total Vehicles,1273745.0
+2022,11,Holland Tunnel,Total Vehicles,1243470.0
+2022,12,Holland Tunnel,Total Vehicles,1289552.0
+2022,1,Holland Tunnel,E-ZPass Usage (%),88.4
+2022,2,Holland Tunnel,E-ZPass Usage (%),88.8
+2022,3,Holland Tunnel,E-ZPass Usage (%),89.0
+2022,4,Holland Tunnel,E-ZPass Usage (%),88.8
+2022,5,Holland Tunnel,E-ZPass Usage (%),88.9
+2022,6,Holland Tunnel,E-ZPass Usage (%),88.4
+2022,7,Holland Tunnel,E-ZPass Usage (%),87.6
+2022,8,Holland Tunnel,E-ZPass Usage (%),88.5
+2022,9,Holland Tunnel,E-ZPass Usage (%),88.8
+2022,10,Holland Tunnel,E-ZPass Usage (%),89.4
+2022,11,Holland Tunnel,E-ZPass Usage (%),89.1
+2022,12,Holland Tunnel,E-ZPass Usage (%),88.7
+2022,1,Goethals Bridge,Automobiles,1096469.0
+2022,2,Goethals Bridge,Automobiles,1169475.0
+2022,3,Goethals Bridge,Automobiles,1305835.0
+2022,4,Goethals Bridge,Automobiles,1351885.0
+2022,5,Goethals Bridge,Automobiles,1419455.0
+2022,6,Goethals Bridge,Automobiles,1385305.0
+2022,7,Goethals Bridge,Automobiles,1441826.0
+2022,8,Goethals Bridge,Automobiles,1413203.0
+2022,9,Goethals Bridge,Automobiles,1374438.0
+2022,10,Goethals Bridge,Automobiles,1369221.0
+2022,11,Goethals Bridge,Automobiles,1316856.0
+2022,12,Goethals Bridge,Automobiles,1357658.0
+2022,1,Goethals Bridge,Buses,7922.0
+2022,2,Goethals Bridge,Buses,8347.0
+2022,3,Goethals Bridge,Buses,10049.0
+2022,4,Goethals Bridge,Buses,9055.0
+2022,5,Goethals Bridge,Buses,9878.0
+2022,6,Goethals Bridge,Buses,10495.0
+2022,7,Goethals Bridge,Buses,8849.0
+2022,8,Goethals Bridge,Buses,9821.0
+2022,9,Goethals Bridge,Buses,9183.0
+2022,10,Goethals Bridge,Buses,9499.0
+2022,11,Goethals Bridge,Buses,9379.0
+2022,12,Goethals Bridge,Buses,9478.0
+2022,1,Goethals Bridge,Trucks,128723.0
+2022,2,Goethals Bridge,Trucks,128479.0
+2022,3,Goethals Bridge,Trucks,149794.0
+2022,4,Goethals Bridge,Trucks,138399.0
+2022,5,Goethals Bridge,Trucks,144612.0
+2022,6,Goethals Bridge,Trucks,149813.0
+2022,7,Goethals Bridge,Trucks,142438.0
+2022,8,Goethals Bridge,Trucks,152758.0
+2022,9,Goethals Bridge,Trucks,147832.0
+2022,10,Goethals Bridge,Trucks,142358.0
+2022,11,Goethals Bridge,Trucks,139339.0
+2022,12,Goethals Bridge,Trucks,141620.0
+2022,1,Goethals Bridge,Total Vehicles,1233114.0
+2022,2,Goethals Bridge,Total Vehicles,1306301.0
+2022,3,Goethals Bridge,Total Vehicles,1465678.0
+2022,4,Goethals Bridge,Total Vehicles,1499339.0
+2022,5,Goethals Bridge,Total Vehicles,1573945.0
+2022,6,Goethals Bridge,Total Vehicles,1545613.0
+2022,7,Goethals Bridge,Total Vehicles,1593113.0
+2022,8,Goethals Bridge,Total Vehicles,1575782.0
+2022,9,Goethals Bridge,Total Vehicles,1531453.0
+2022,10,Goethals Bridge,Total Vehicles,1521078.0
+2022,11,Goethals Bridge,Total Vehicles,1465574.0
+2022,12,Goethals Bridge,Total Vehicles,1508756.0
+2022,1,Goethals Bridge,E-ZPass Usage (%),90.0
+2022,2,Goethals Bridge,E-ZPass Usage (%),90.4
+2022,3,Goethals Bridge,E-ZPass Usage (%),90.4
+2022,4,Goethals Bridge,E-ZPass Usage (%),90.3
+2022,5,Goethals Bridge,E-ZPass Usage (%),90.2
+2022,6,Goethals Bridge,E-ZPass Usage (%),90.0
+2022,7,Goethals Bridge,E-ZPass Usage (%),89.5
+2022,8,Goethals Bridge,E-ZPass Usage (%),89.9
+2022,9,Goethals Bridge,E-ZPass Usage (%),89.9
+2022,10,Goethals Bridge,E-ZPass Usage (%),90.0
+2022,11,Goethals Bridge,E-ZPass Usage (%),89.7
+2022,12,Goethals Bridge,E-ZPass Usage (%),89.2
+2022,1,Outerbridge Crossing,Automobiles,933625.0
+2022,2,Outerbridge Crossing,Automobiles,982402.0
+2022,3,Outerbridge Crossing,Automobiles,1125416.0
+2022,4,Outerbridge Crossing,Automobiles,1140865.0
+2022,5,Outerbridge Crossing,Automobiles,1204500.0
+2022,6,Outerbridge Crossing,Automobiles,1232392.0
+2022,7,Outerbridge Crossing,Automobiles,1261734.0
+2022,8,Outerbridge Crossing,Automobiles,1283988.0
+2022,9,Outerbridge Crossing,Automobiles,1187839.0
+2022,10,Outerbridge Crossing,Automobiles,1198522.0
+2022,11,Outerbridge Crossing,Automobiles,1136797.0
+2022,12,Outerbridge Crossing,Automobiles,1172903.0
+2022,1,Outerbridge Crossing,Buses,2399.0
+2022,2,Outerbridge Crossing,Buses,2411.0
+2022,3,Outerbridge Crossing,Buses,2648.0
+2022,4,Outerbridge Crossing,Buses,2459.0
+2022,5,Outerbridge Crossing,Buses,2567.0
+2022,6,Outerbridge Crossing,Buses,2697.0
+2022,7,Outerbridge Crossing,Buses,2714.0
+2022,8,Outerbridge Crossing,Buses,2632.0
+2022,9,Outerbridge Crossing,Buses,2259.0
+2022,10,Outerbridge Crossing,Buses,2311.0
+2022,11,Outerbridge Crossing,Buses,2347.0
+2022,12,Outerbridge Crossing,Buses,2350.0
+2022,1,Outerbridge Crossing,Trucks,54085.0
+2022,2,Outerbridge Crossing,Trucks,50524.0
+2022,3,Outerbridge Crossing,Trucks,60260.0
+2022,4,Outerbridge Crossing,Trucks,56784.0
+2022,5,Outerbridge Crossing,Trucks,58838.0
+2022,6,Outerbridge Crossing,Trucks,64054.0
+2022,7,Outerbridge Crossing,Trucks,64618.0
+2022,8,Outerbridge Crossing,Trucks,68176.0
+2022,9,Outerbridge Crossing,Trucks,64317.0
+2022,10,Outerbridge Crossing,Trucks,63140.0
+2022,11,Outerbridge Crossing,Trucks,63679.0
+2022,12,Outerbridge Crossing,Trucks,62608.0
+2022,1,Outerbridge Crossing,Total Vehicles,990109.0
+2022,2,Outerbridge Crossing,Total Vehicles,1035337.0
+2022,3,Outerbridge Crossing,Total Vehicles,1188324.0
+2022,4,Outerbridge Crossing,Total Vehicles,1200108.0
+2022,5,Outerbridge Crossing,Total Vehicles,1265905.0
+2022,6,Outerbridge Crossing,Total Vehicles,1299143.0
+2022,7,Outerbridge Crossing,Total Vehicles,1329066.0
+2022,8,Outerbridge Crossing,Total Vehicles,1354796.0
+2022,9,Outerbridge Crossing,Total Vehicles,1254415.0
+2022,10,Outerbridge Crossing,Total Vehicles,1263973.0
+2022,11,Outerbridge Crossing,Total Vehicles,1202823.0
+2022,12,Outerbridge Crossing,Total Vehicles,1237861.0
+2022,1,Outerbridge Crossing,E-ZPass Usage (%),93.7
+2022,2,Outerbridge Crossing,E-ZPass Usage (%),93.9
+2022,3,Outerbridge Crossing,E-ZPass Usage (%),93.9
+2022,4,Outerbridge Crossing,E-ZPass Usage (%),93.7
+2022,5,Outerbridge Crossing,E-ZPass Usage (%),93.7
+2022,6,Outerbridge Crossing,E-ZPass Usage (%),93.6
+2022,7,Outerbridge Crossing,E-ZPass Usage (%),93.3
+2022,8,Outerbridge Crossing,E-ZPass Usage (%),93.5
+2022,9,Outerbridge Crossing,E-ZPass Usage (%),93.6
+2022,10,Outerbridge Crossing,E-ZPass Usage (%),93.6
+2022,11,Outerbridge Crossing,E-ZPass Usage (%),93.3
+2022,12,Outerbridge Crossing,E-ZPass Usage (%),93.1
+2022,1,Bayonne Bridge,Automobiles,235078.0
+2022,2,Bayonne Bridge,Automobiles,249161.0
+2022,3,Bayonne Bridge,Automobiles,287091.0
+2022,4,Bayonne Bridge,Automobiles,298342.0
+2022,5,Bayonne Bridge,Automobiles,331812.0
+2022,6,Bayonne Bridge,Automobiles,340037.0
+2022,7,Bayonne Bridge,Automobiles,331663.0
+2022,8,Bayonne Bridge,Automobiles,336390.0
+2022,9,Bayonne Bridge,Automobiles,313252.0
+2022,10,Bayonne Bridge,Automobiles,334568.0
+2022,11,Bayonne Bridge,Automobiles,317302.0
+2022,12,Bayonne Bridge,Automobiles,320178.0
+2022,1,Bayonne Bridge,Buses,1040.0
+2022,2,Bayonne Bridge,Buses,1010.0
+2022,3,Bayonne Bridge,Buses,1252.0
+2022,4,Bayonne Bridge,Buses,1.0
+2022,5,Bayonne Bridge,Buses,169.0
+2022,6,Bayonne Bridge,Buses,1.0
+2022,7,Bayonne Bridge,Buses,307.0
+2022,8,Bayonne Bridge,Buses,1.0
+2022,9,Bayonne Bridge,Buses,375.0
+2022,10,Bayonne Bridge,Buses,1.0
+2022,11,Bayonne Bridge,Buses,69.0
+2022,12,Bayonne Bridge,Buses,1.0
+2022,1,Bayonne Bridge,Trucks,16090.0
+2022,2,Bayonne Bridge,Trucks,15489.0
+2022,3,Bayonne Bridge,Trucks,20103.0
+2022,4,Bayonne Bridge,Trucks,17240.0
+2022,5,Bayonne Bridge,Trucks,18401.0
+2022,6,Bayonne Bridge,Trucks,20225.0
+2022,7,Bayonne Bridge,Trucks,18071.0
+2022,8,Bayonne Bridge,Trucks,19176.0
+2022,9,Bayonne Bridge,Trucks,17445.0
+2022,10,Bayonne Bridge,Trucks,17995.0
+2022,11,Bayonne Bridge,Trucks,17054.0
+2022,12,Bayonne Bridge,Trucks,17669.0
+2022,1,Bayonne Bridge,Total Vehicles,252208.0
+2022,2,Bayonne Bridge,Total Vehicles,265660.0
+2022,3,Bayonne Bridge,Total Vehicles,308446.0
+2022,4,Bayonne Bridge,Total Vehicles,316751.0
+2022,5,Bayonne Bridge,Total Vehicles,351520.0
+2022,6,Bayonne Bridge,Total Vehicles,361637.0
+2022,7,Bayonne Bridge,Total Vehicles,350803.0
+2022,8,Bayonne Bridge,Total Vehicles,356769.0
+2022,9,Bayonne Bridge,Total Vehicles,331848.0
+2022,10,Bayonne Bridge,Total Vehicles,353730.0
+2022,11,Bayonne Bridge,Total Vehicles,335722.0
+2022,12,Bayonne Bridge,Total Vehicles,339048.0
+2022,1,Bayonne Bridge,E-ZPass Usage (%),89.0
+2022,2,Bayonne Bridge,E-ZPass Usage (%),89.6
+2022,3,Bayonne Bridge,E-ZPass Usage (%),89.8
+2022,4,Bayonne Bridge,E-ZPass Usage (%),89.7
+2022,5,Bayonne Bridge,E-ZPass Usage (%),89.6
+2022,6,Bayonne Bridge,E-ZPass Usage (%),89.2
+2022,7,Bayonne Bridge,E-ZPass Usage (%),88.8
+2022,8,Bayonne Bridge,E-ZPass Usage (%),89.1
+2022,9,Bayonne Bridge,E-ZPass Usage (%),89.4
+2022,10,Bayonne Bridge,E-ZPass Usage (%),89.5
+2022,11,Bayonne Bridge,E-ZPass Usage (%),88.9
+2022,12,Bayonne Bridge,E-ZPass Usage (%),88.7
+2023,1,All Crossings,Automobiles,8833560.0
+2023,2,All Crossings,Automobiles,8147835.0
+2023,3,All Crossings,Automobiles,9214076.0
+2023,4,All Crossings,Automobiles,9212508.0
+2023,5,All Crossings,Automobiles,9814404.0
+2023,6,All Crossings,Automobiles,9660130.0
+2023,7,All Crossings,Automobiles,9930808.0
+2023,8,All Crossings,Automobiles,9902452.0
+2023,9,All Crossings,Automobiles,9197289.0
+2023,10,All Crossings,Automobiles,9551153.0
+2023,11,All Crossings,Automobiles,9218513.0
+2023,12,All Crossings,Automobiles,9497284.0
+2023,1,All Crossings,Buses,159000.0
+2023,2,All Crossings,Buses,148826.0
+2023,3,All Crossings,Buses,174605.0
+2023,4,All Crossings,Buses,164415.0
+2023,5,All Crossings,Buses,177849.0
+2023,6,All Crossings,Buses,177879.0
+2023,7,All Crossings,Buses,173211.0
+2023,8,All Crossings,Buses,183632.0
+2023,9,All Crossings,Buses,168766.0
+2023,10,All Crossings,Buses,183639.0
+2023,11,All Crossings,Buses,172877.0
+2023,12,All Crossings,Buses,169543.0
+2023,1,All Crossings,Trucks,673232.0
+2023,2,All Crossings,Trucks,624007.0
+2023,3,All Crossings,Trucks,738947.0
+2023,4,All Crossings,Trucks,670928.0
+2023,5,All Crossings,Trucks,740815.0
+2023,6,All Crossings,Trucks,732906.0
+2023,7,All Crossings,Trucks,681661.0
+2023,8,All Crossings,Trucks,729883.0
+2023,9,All Crossings,Trucks,682443.0
+2023,10,All Crossings,Trucks,734507.0
+2023,11,All Crossings,Trucks,704168.0
+2023,12,All Crossings,Trucks,680565.0
+2023,1,All Crossings,Total Vehicles,9665792.0
+2023,2,All Crossings,Total Vehicles,8920668.0
+2023,3,All Crossings,Total Vehicles,10127628.0
+2023,4,All Crossings,Total Vehicles,10047851.0
+2023,5,All Crossings,Total Vehicles,10733068.0
+2023,6,All Crossings,Total Vehicles,10570915.0
+2023,7,All Crossings,Total Vehicles,10785680.0
+2023,8,All Crossings,Total Vehicles,10815967.0
+2023,9,All Crossings,Total Vehicles,10048498.0
+2023,10,All Crossings,Total Vehicles,10469299.0
+2023,11,All Crossings,Total Vehicles,10095558.0
+2023,12,All Crossings,Total Vehicles,10347392.0
+2023,1,All Crossings,E-ZPass Usage (%),89.5
+2023,2,All Crossings,E-ZPass Usage (%),89.6
+2023,3,All Crossings,E-ZPass Usage (%),89.7
+2023,4,All Crossings,E-ZPass Usage (%),89.5
+2023,5,All Crossings,E-ZPass Usage (%),89.5
+2023,6,All Crossings,E-ZPass Usage (%),89.2
+2023,7,All Crossings,E-ZPass Usage (%),88.4
+2023,8,All Crossings,E-ZPass Usage (%),88.7
+2023,9,All Crossings,E-ZPass Usage (%),88.8
+2023,10,All Crossings,E-ZPass Usage (%),89.2
+2023,11,All Crossings,E-ZPass Usage (%),89.1
+2023,12,All Crossings,E-ZPass Usage (%),88.8
+2023,1,George Washington Bridge,Automobiles,3682717.0
+2023,2,George Washington Bridge,Automobiles,3374937.0
+2023,3,George Washington Bridge,Automobiles,3748618.0
+2023,4,George Washington Bridge,Automobiles,3775652.0
+2023,5,George Washington Bridge,Automobiles,3976208.0
+2023,6,George Washington Bridge,Automobiles,3934865.0
+2023,7,George Washington Bridge,Automobiles,4121023.0
+2023,8,George Washington Bridge,Automobiles,4079071.0
+2023,9,George Washington Bridge,Automobiles,3751767.0
+2023,10,George Washington Bridge,Automobiles,3892055.0
+2023,11,George Washington Bridge,Automobiles,3778766.0
+2023,12,George Washington Bridge,Automobiles,3903446.0
+2023,1,George Washington Bridge,Buses,16981.0
+2023,2,George Washington Bridge,Buses,16128.0
+2023,3,George Washington Bridge,Buses,18957.0
+2023,4,George Washington Bridge,Buses,17890.0
+2023,5,George Washington Bridge,Buses,19954.0
+2023,6,George Washington Bridge,Buses,21528.0
+2023,7,George Washington Bridge,Buses,22697.0
+2023,8,George Washington Bridge,Buses,22760.0
+2023,9,George Washington Bridge,Buses,19841.0
+2023,10,George Washington Bridge,Buses,22134.0
+2023,11,George Washington Bridge,Buses,21078.0
+2023,12,George Washington Bridge,Buses,19821.0
+2023,1,George Washington Bridge,Trucks,349920.0
+2023,2,George Washington Bridge,Trucks,324503.0
+2023,3,George Washington Bridge,Trucks,388488.0
+2023,4,George Washington Bridge,Trucks,347481.0
+2023,5,George Washington Bridge,Trucks,378588.0
+2023,6,George Washington Bridge,Trucks,380310.0
+2023,7,George Washington Bridge,Trucks,357764.0
+2023,8,George Washington Bridge,Trucks,379363.0
+2023,9,George Washington Bridge,Trucks,357850.0
+2023,10,George Washington Bridge,Trucks,383630.0
+2023,11,George Washington Bridge,Trucks,365524.0
+2023,12,George Washington Bridge,Trucks,355749.0
+2023,1,George Washington Bridge,Total Vehicles,4049618.0
+2023,2,George Washington Bridge,Total Vehicles,3715568.0
+2023,3,George Washington Bridge,Total Vehicles,4156063.0
+2023,4,George Washington Bridge,Total Vehicles,4141023.0
+2023,5,George Washington Bridge,Total Vehicles,4374750.0
+2023,6,George Washington Bridge,Total Vehicles,4336703.0
+2023,7,George Washington Bridge,Total Vehicles,4501484.0
+2023,8,George Washington Bridge,Total Vehicles,4481194.0
+2023,9,George Washington Bridge,Total Vehicles,4129458.0
+2023,10,George Washington Bridge,Total Vehicles,4297819.0
+2023,11,George Washington Bridge,Total Vehicles,4165368.0
+2023,12,George Washington Bridge,Total Vehicles,4279016.0
+2023,1,George Washington Bridge,E-ZPass Usage (%),87.7
+2023,2,George Washington Bridge,E-ZPass Usage (%),87.9
+2023,3,George Washington Bridge,E-ZPass Usage (%),87.9
+2023,4,George Washington Bridge,E-ZPass Usage (%),87.7
+2023,5,George Washington Bridge,E-ZPass Usage (%),87.7
+2023,6,George Washington Bridge,E-ZPass Usage (%),87.3
+2023,7,George Washington Bridge,E-ZPass Usage (%),86.6
+2023,8,George Washington Bridge,E-ZPass Usage (%),87.0
+2023,9,George Washington Bridge,E-ZPass Usage (%),86.9
+2023,10,George Washington Bridge,E-ZPass Usage (%),87.4
+2023,11,George Washington Bridge,E-ZPass Usage (%),87.4
+2023,12,George Washington Bridge,E-ZPass Usage (%),87.0
+2023,1,Lincoln Tunnel,Automobiles,1333451.0
+2023,2,Lincoln Tunnel,Automobiles,1212408.0
+2023,3,Lincoln Tunnel,Automobiles,1404622.0
+2023,4,Lincoln Tunnel,Automobiles,1350572.0
+2023,5,Lincoln Tunnel,Automobiles,1476545.0
+2023,6,Lincoln Tunnel,Automobiles,1403948.0
+2023,7,Lincoln Tunnel,Automobiles,1403779.0
+2023,8,Lincoln Tunnel,Automobiles,1448787.0
+2023,9,Lincoln Tunnel,Automobiles,1382148.0
+2023,10,Lincoln Tunnel,Automobiles,1424032.0
+2023,11,Lincoln Tunnel,Automobiles,1341207.0
+2023,12,Lincoln Tunnel,Automobiles,1364413.0
+2023,1,Lincoln Tunnel,Buses,125894.0
+2023,2,Lincoln Tunnel,Buses,117194.0
+2023,3,Lincoln Tunnel,Buses,137650.0
+2023,4,Lincoln Tunnel,Buses,130614.0
+2023,5,Lincoln Tunnel,Buses,139641.0
+2023,6,Lincoln Tunnel,Buses,137749.0
+2023,7,Lincoln Tunnel,Buses,133964.0
+2023,8,Lincoln Tunnel,Buses,143143.0
+2023,9,Lincoln Tunnel,Buses,133759.0
+2023,10,Lincoln Tunnel,Buses,144059.0
+2023,11,Lincoln Tunnel,Buses,135526.0
+2023,12,Lincoln Tunnel,Buses,134568.0
+2023,1,Lincoln Tunnel,Trucks,85767.0
+2023,2,Lincoln Tunnel,Trucks,79682.0
+2023,3,Lincoln Tunnel,Trucks,93571.0
+2023,4,Lincoln Tunnel,Trucks,85654.0
+2023,5,Lincoln Tunnel,Trucks,96228.0
+2023,6,Lincoln Tunnel,Trucks,96245.0
+2023,7,Lincoln Tunnel,Trucks,86218.0
+2023,8,Lincoln Tunnel,Trucks,98328.0
+2023,9,Lincoln Tunnel,Trucks,93123.0
+2023,10,Lincoln Tunnel,Trucks,98751.0
+2023,11,Lincoln Tunnel,Trucks,93482.0
+2023,12,Lincoln Tunnel,Trucks,87732.0
+2023,1,Lincoln Tunnel,Total Vehicles,1545112.0
+2023,2,Lincoln Tunnel,Total Vehicles,1409284.0
+2023,3,Lincoln Tunnel,Total Vehicles,1635843.0
+2023,4,Lincoln Tunnel,Total Vehicles,1566840.0
+2023,5,Lincoln Tunnel,Total Vehicles,1712414.0
+2023,6,Lincoln Tunnel,Total Vehicles,1637942.0
+2023,7,Lincoln Tunnel,Total Vehicles,1623961.0
+2023,8,Lincoln Tunnel,Total Vehicles,1690258.0
+2023,9,Lincoln Tunnel,Total Vehicles,1609030.0
+2023,10,Lincoln Tunnel,Total Vehicles,1666842.0
+2023,11,Lincoln Tunnel,Total Vehicles,1570215.0
+2023,12,Lincoln Tunnel,Total Vehicles,1586713.0
+2023,1,Lincoln Tunnel,E-ZPass Usage (%),91.2
+2023,2,Lincoln Tunnel,E-ZPass Usage (%),91.3
+2023,3,Lincoln Tunnel,E-ZPass Usage (%),91.6
+2023,4,Lincoln Tunnel,E-ZPass Usage (%),91.2
+2023,5,Lincoln Tunnel,E-ZPass Usage (%),91.3
+2023,6,Lincoln Tunnel,E-ZPass Usage (%),91.1
+2023,7,Lincoln Tunnel,E-ZPass Usage (%),90.1
+2023,8,Lincoln Tunnel,E-ZPass Usage (%),90.3
+2023,9,Lincoln Tunnel,E-ZPass Usage (%),90.7
+2023,10,Lincoln Tunnel,E-ZPass Usage (%),91.2
+2023,11,Lincoln Tunnel,E-ZPass Usage (%),91.1
+2023,12,Lincoln Tunnel,E-ZPass Usage (%),90.5
+2023,1,Holland Tunnel,Automobiles,1170217.0
+2023,2,Holland Tunnel,Automobiles,1126812.0
+2023,3,Holland Tunnel,Automobiles,1281823.0
+2023,4,Holland Tunnel,Automobiles,1272587.0
+2023,5,Holland Tunnel,Automobiles,1343776.0
+2023,6,Holland Tunnel,Automobiles,1310802.0
+2023,7,Holland Tunnel,Automobiles,1293799.0
+2023,8,Holland Tunnel,Automobiles,1295833.0
+2023,9,Holland Tunnel,Automobiles,1247446.0
+2023,10,Holland Tunnel,Automobiles,1287146.0
+2023,11,Holland Tunnel,Automobiles,1260070.0
+2023,12,Holland Tunnel,Automobiles,1310810.0
+2023,1,Holland Tunnel,Buses,3276.0
+2023,2,Holland Tunnel,Buses,3285.0
+2023,3,Holland Tunnel,Buses,4432.0
+2023,4,Holland Tunnel,Buses,4579.0
+2023,5,Holland Tunnel,Buses,4899.0
+2023,6,Holland Tunnel,Buses,4991.0
+2023,7,Holland Tunnel,Buses,4617.0
+2023,8,Holland Tunnel,Buses,4699.0
+2023,9,Holland Tunnel,Buses,4453.0
+2023,10,Holland Tunnel,Buses,5039.0
+2023,11,Holland Tunnel,Buses,4368.0
+2023,12,Holland Tunnel,Buses,3903.0
+2023,1,Holland Tunnel,Trucks,30846.0
+2023,2,Holland Tunnel,Trucks,30095.0
+2023,3,Holland Tunnel,Trucks,39060.0
+2023,4,Holland Tunnel,Trucks,34525.0
+2023,5,Holland Tunnel,Trucks,40194.0
+2023,6,Holland Tunnel,Trucks,39773.0
+2023,7,Holland Tunnel,Trucks,35272.0
+2023,8,Holland Tunnel,Trucks,38815.0
+2023,9,Holland Tunnel,Trucks,37209.0
+2023,10,Holland Tunnel,Trucks,39502.0
+2023,11,Holland Tunnel,Trucks,37871.0
+2023,12,Holland Tunnel,Trucks,36086.0
+2023,1,Holland Tunnel,Total Vehicles,1204339.0
+2023,2,Holland Tunnel,Total Vehicles,1160192.0
+2023,3,Holland Tunnel,Total Vehicles,1325315.0
+2023,4,Holland Tunnel,Total Vehicles,1311691.0
+2023,5,Holland Tunnel,Total Vehicles,1388869.0
+2023,6,Holland Tunnel,Total Vehicles,1355566.0
+2023,7,Holland Tunnel,Total Vehicles,1333688.0
+2023,8,Holland Tunnel,Total Vehicles,1339347.0
+2023,9,Holland Tunnel,Total Vehicles,1289108.0
+2023,10,Holland Tunnel,Total Vehicles,1331687.0
+2023,11,Holland Tunnel,Total Vehicles,1302309.0
+2023,12,Holland Tunnel,Total Vehicles,1350799.0
+2023,1,Holland Tunnel,E-ZPass Usage (%),88.8
+2023,2,Holland Tunnel,E-ZPass Usage (%),89.1
+2023,3,Holland Tunnel,E-ZPass Usage (%),89.4
+2023,4,Holland Tunnel,E-ZPass Usage (%),89.1
+2023,5,Holland Tunnel,E-ZPass Usage (%),89.3
+2023,6,Holland Tunnel,E-ZPass Usage (%),88.8
+2023,7,Holland Tunnel,E-ZPass Usage (%),87.7
+2023,8,Holland Tunnel,E-ZPass Usage (%),87.9
+2023,9,Holland Tunnel,E-ZPass Usage (%),88.2
+2023,10,Holland Tunnel,E-ZPass Usage (%),88.6
+2023,11,Holland Tunnel,E-ZPass Usage (%),88.6
+2023,12,Holland Tunnel,E-ZPass Usage (%),88.3
+2023,1,Goethals Bridge,Automobiles,1285082.0
+2023,2,Goethals Bridge,Automobiles,1185497.0
+2023,3,Goethals Bridge,Automobiles,1335915.0
+2023,4,Goethals Bridge,Automobiles,1350446.0
+2023,5,Goethals Bridge,Automobiles,1395053.0
+2023,6,Goethals Bridge,Automobiles,1396079.0
+2023,7,Goethals Bridge,Automobiles,1464133.0
+2023,8,Goethals Bridge,Automobiles,1445425.0
+2023,9,Goethals Bridge,Automobiles,1340821.0
+2023,10,Goethals Bridge,Automobiles,1394503.0
+2023,11,Goethals Bridge,Automobiles,1347093.0
+2023,12,Goethals Bridge,Automobiles,1377745.0
+2023,1,Goethals Bridge,Buses,9543.0
+2023,2,Goethals Bridge,Buses,9112.0
+2023,3,Goethals Bridge,Buses,9798.0
+2023,4,Goethals Bridge,Buses,8339.0
+2023,5,Goethals Bridge,Buses,9838.0
+2023,6,Goethals Bridge,Buses,9772.0
+2023,7,Goethals Bridge,Buses,8464.0
+2023,8,Goethals Bridge,Buses,9411.0
+2023,9,Goethals Bridge,Buses,7779.0
+2023,10,Goethals Bridge,Buses,9109.0
+2023,11,Goethals Bridge,Buses,8856.0
+2023,12,Goethals Bridge,Buses,8328.0
+2023,1,Goethals Bridge,Trucks,131822.0
+2023,2,Goethals Bridge,Trucks,120516.0
+2023,3,Goethals Bridge,Trucks,137429.0
+2023,4,Goethals Bridge,Trucks,129636.0
+2023,5,Goethals Bridge,Trucks,142997.0
+2023,6,Goethals Bridge,Trucks,135690.0
+2023,7,Goethals Bridge,Trucks,129173.0
+2023,8,Goethals Bridge,Trucks,135636.0
+2023,9,Goethals Bridge,Trucks,124347.0
+2023,10,Goethals Bridge,Trucks,135440.0
+2023,11,Goethals Bridge,Trucks,132337.0
+2023,12,Goethals Bridge,Trucks,129432.0
+2023,1,Goethals Bridge,Total Vehicles,1426447.0
+2023,2,Goethals Bridge,Total Vehicles,1315125.0
+2023,3,Goethals Bridge,Total Vehicles,1483142.0
+2023,4,Goethals Bridge,Total Vehicles,1488421.0
+2023,5,Goethals Bridge,Total Vehicles,1547888.0
+2023,6,Goethals Bridge,Total Vehicles,1541541.0
+2023,7,Goethals Bridge,Total Vehicles,1601770.0
+2023,8,Goethals Bridge,Total Vehicles,1590472.0
+2023,9,Goethals Bridge,Total Vehicles,1472947.0
+2023,10,Goethals Bridge,Total Vehicles,1539052.0
+2023,11,Goethals Bridge,Total Vehicles,1488286.0
+2023,12,Goethals Bridge,Total Vehicles,1515505.0
+2023,1,Goethals Bridge,E-ZPass Usage (%),89.9
+2023,2,Goethals Bridge,E-ZPass Usage (%),89.9
+2023,3,Goethals Bridge,E-ZPass Usage (%),90.0
+2023,4,Goethals Bridge,E-ZPass Usage (%),89.8
+2023,5,Goethals Bridge,E-ZPass Usage (%),89.7
+2023,6,Goethals Bridge,E-ZPass Usage (%),89.5
+2023,7,Goethals Bridge,E-ZPass Usage (%),88.8
+2023,8,Goethals Bridge,E-ZPass Usage (%),89.2
+2023,9,Goethals Bridge,E-ZPass Usage (%),88.9
+2023,10,Goethals Bridge,E-ZPass Usage (%),89.3
+2023,11,Goethals Bridge,E-ZPass Usage (%),89.2
+2023,12,Goethals Bridge,E-ZPass Usage (%),88.9
+2023,1,Outerbridge Crossing,Automobiles,1086858.0
+2023,2,Outerbridge Crossing,Automobiles,999049.0
+2023,3,Outerbridge Crossing,Automobiles,1151705.0
+2023,4,Outerbridge Crossing,Automobiles,1165184.0
+2023,5,Outerbridge Crossing,Automobiles,1266210.0
+2023,6,Outerbridge Crossing,Automobiles,1266862.0
+2023,7,Outerbridge Crossing,Automobiles,1296313.0
+2023,8,Outerbridge Crossing,Automobiles,1293767.0
+2023,9,Outerbridge Crossing,Automobiles,1168260.0
+2023,10,Outerbridge Crossing,Automobiles,1222543.0
+2023,11,Outerbridge Crossing,Automobiles,1166839.0
+2023,12,Outerbridge Crossing,Automobiles,1213203.0
+2023,1,Outerbridge Crossing,Buses,2118.0
+2023,2,Outerbridge Crossing,Buses,2077.0
+2023,3,Outerbridge Crossing,Buses,2370.0
+2023,4,Outerbridge Crossing,Buses,1831.0
+2023,5,Outerbridge Crossing,Buses,2094.0
+2023,6,Outerbridge Crossing,Buses,2319.0
+2023,7,Outerbridge Crossing,Buses,2113.0
+2023,8,Outerbridge Crossing,Buses,2107.0
+2023,9,Outerbridge Crossing,Buses,1622.0
+2023,10,Outerbridge Crossing,Buses,1817.0
+2023,11,Outerbridge Crossing,Buses,1731.0
+2023,12,Outerbridge Crossing,Buses,1661.0
+2023,1,Outerbridge Crossing,Trucks,58259.0
+2023,2,Outerbridge Crossing,Trucks,53886.0
+2023,3,Outerbridge Crossing,Trucks,63164.0
+2023,4,Outerbridge Crossing,Trucks,58609.0
+2023,5,Outerbridge Crossing,Trucks,64828.0
+2023,6,Outerbridge Crossing,Trucks,63391.0
+2023,7,Outerbridge Crossing,Trucks,57661.0
+2023,8,Outerbridge Crossing,Trucks,60662.0
+2023,9,Outerbridge Crossing,Trucks,54235.0
+2023,10,Outerbridge Crossing,Trucks,60019.0
+2023,11,Outerbridge Crossing,Trucks,57676.0
+2023,12,Outerbridge Crossing,Trucks,54981.0
+2023,1,Outerbridge Crossing,Total Vehicles,1147235.0
+2023,2,Outerbridge Crossing,Total Vehicles,1055012.0
+2023,3,Outerbridge Crossing,Total Vehicles,1217239.0
+2023,4,Outerbridge Crossing,Total Vehicles,1225624.0
+2023,5,Outerbridge Crossing,Total Vehicles,1333132.0
+2023,6,Outerbridge Crossing,Total Vehicles,1332572.0
+2023,7,Outerbridge Crossing,Total Vehicles,1356087.0
+2023,8,Outerbridge Crossing,Total Vehicles,1356536.0
+2023,9,Outerbridge Crossing,Total Vehicles,1224117.0
+2023,10,Outerbridge Crossing,Total Vehicles,1284379.0
+2023,11,Outerbridge Crossing,Total Vehicles,1226246.0
+2023,12,Outerbridge Crossing,Total Vehicles,1269845.0
+2023,1,Outerbridge Crossing,E-ZPass Usage (%),93.5
+2023,2,Outerbridge Crossing,E-ZPass Usage (%),93.4
+2023,3,Outerbridge Crossing,E-ZPass Usage (%),93.6
+2023,4,Outerbridge Crossing,E-ZPass Usage (%),93.3
+2023,5,Outerbridge Crossing,E-ZPass Usage (%),93.3
+2023,6,Outerbridge Crossing,E-ZPass Usage (%),93.2
+2023,7,Outerbridge Crossing,E-ZPass Usage (%),92.9
+2023,8,Outerbridge Crossing,E-ZPass Usage (%),93.0
+2023,9,Outerbridge Crossing,E-ZPass Usage (%),93.0
+2023,10,Outerbridge Crossing,E-ZPass Usage (%),93.1
+2023,11,Outerbridge Crossing,E-ZPass Usage (%),93.1
+2023,12,Outerbridge Crossing,E-ZPass Usage (%),92.9
+2023,1,Bayonne Bridge,Automobiles,275235.0
+2023,2,Bayonne Bridge,Automobiles,249132.0
+2023,3,Bayonne Bridge,Automobiles,291393.0
+2023,4,Bayonne Bridge,Automobiles,298067.0
+2023,5,Bayonne Bridge,Automobiles,356612.0
+2023,6,Bayonne Bridge,Automobiles,347574.0
+2023,7,Bayonne Bridge,Automobiles,351761.0
+2023,8,Bayonne Bridge,Automobiles,339569.0
+2023,9,Bayonne Bridge,Automobiles,306847.0
+2023,10,Bayonne Bridge,Automobiles,330874.0
+2023,11,Bayonne Bridge,Automobiles,324538.0
+2023,12,Bayonne Bridge,Automobiles,327667.0
+2023,1,Bayonne Bridge,Buses,1188.0
+2023,2,Bayonne Bridge,Buses,1030.0
+2023,3,Bayonne Bridge,Buses,1398.0
+2023,4,Bayonne Bridge,Buses,1.0
+2023,5,Bayonne Bridge,Buses,162.0
+2023,6,Bayonne Bridge,Buses,1.0
+2023,7,Bayonne Bridge,Buses,423.0
+2023,8,Bayonne Bridge,Buses,1.0
+2023,9,Bayonne Bridge,Buses,520.0
+2023,10,Bayonne Bridge,Buses,1.0
+2023,11,Bayonne Bridge,Buses,356.0
+2023,12,Bayonne Bridge,Buses,1.0
+2023,1,Bayonne Bridge,Trucks,16618.0
+2023,2,Bayonne Bridge,Trucks,15325.0
+2023,3,Bayonne Bridge,Trucks,17235.0
+2023,4,Bayonne Bridge,Trucks,15023.0
+2023,5,Bayonne Bridge,Trucks,17980.0
+2023,6,Bayonne Bridge,Trucks,17497.0
+2023,7,Bayonne Bridge,Trucks,15573.0
+2023,8,Bayonne Bridge,Trucks,17079.0
+2023,9,Bayonne Bridge,Trucks,15679.0
+2023,10,Bayonne Bridge,Trucks,17165.0
+2023,11,Bayonne Bridge,Trucks,17278.0
+2023,12,Bayonne Bridge,Trucks,16585.0
+2023,1,Bayonne Bridge,Total Vehicles,293041.0
+2023,2,Bayonne Bridge,Total Vehicles,265487.0
+2023,3,Bayonne Bridge,Total Vehicles,310026.0
+2023,4,Bayonne Bridge,Total Vehicles,314252.0
+2023,5,Bayonne Bridge,Total Vehicles,376015.0
+2023,6,Bayonne Bridge,Total Vehicles,366591.0
+2023,7,Bayonne Bridge,Total Vehicles,368690.0
+2023,8,Bayonne Bridge,Total Vehicles,358160.0
+2023,9,Bayonne Bridge,Total Vehicles,323838.0
+2023,10,Bayonne Bridge,Total Vehicles,349520.0
+2023,11,Bayonne Bridge,Total Vehicles,343134.0
+2023,12,Bayonne Bridge,Total Vehicles,345514.0
+2023,1,Bayonne Bridge,E-ZPass Usage (%),89.0
+2023,2,Bayonne Bridge,E-ZPass Usage (%),89.4
+2023,3,Bayonne Bridge,E-ZPass Usage (%),89.7
+2023,4,Bayonne Bridge,E-ZPass Usage (%),89.5
+2023,5,Bayonne Bridge,E-ZPass Usage (%),89.4
+2023,6,Bayonne Bridge,E-ZPass Usage (%),89.1
+2023,7,Bayonne Bridge,E-ZPass Usage (%),88.3
+2023,8,Bayonne Bridge,E-ZPass Usage (%),88.7
+2023,9,Bayonne Bridge,E-ZPass Usage (%),88.5
+2023,10,Bayonne Bridge,E-ZPass Usage (%),89.0
+2023,11,Bayonne Bridge,E-ZPass Usage (%),88.7
+2023,12,Bayonne Bridge,E-ZPass Usage (%),88.4
+2024,1,All Crossings,Automobiles,8415266.0
+2024,2,All Crossings,Automobiles,8311615.0
+2024,3,All Crossings,Automobiles,9223498.0
+2024,4,All Crossings,Automobiles,9107817.0
+2024,5,All Crossings,Automobiles,9721620.0
+2024,6,All Crossings,Automobiles,9697277.0
+2024,7,All Crossings,Automobiles,9753988.0
+2024,8,All Crossings,Automobiles,9776034.0
+2024,9,All Crossings,Automobiles,9328932.0
+2024,10,All Crossings,Automobiles,9619698.0
+2024,11,All Crossings,Automobiles,9208864.0
+2024,12,All Crossings,Automobiles,9536454.0
+2024,1,All Crossings,Buses,169828.0
+2024,2,All Crossings,Buses,163390.0
+2024,3,All Crossings,Buses,177724.0
+2024,4,All Crossings,Buses,178981.0
+2024,5,All Crossings,Buses,184406.0
+2024,6,All Crossings,Buses,173922.0
+2024,7,All Crossings,Buses,183414.0
+2024,8,All Crossings,Buses,181581.0
+2024,9,All Crossings,Buses,171190.0
+2024,10,All Crossings,Buses,188169.0
+2024,11,All Crossings,Buses,168381.0
+2024,12,All Crossings,Buses,172791.0
+2024,1,All Crossings,Trucks,688096.0
+2024,2,All Crossings,Trucks,657445.0
+2024,3,All Crossings,Trucks,699126.0
+2024,4,All Crossings,Trucks,722287.0
+2024,5,All Crossings,Trucks,752825.0
+2024,6,All Crossings,Trucks,718993.0
+2024,7,All Crossings,Trucks,746468.0
+2024,8,All Crossings,Trucks,734833.0
+2024,9,All Crossings,Trucks,695333.0
+2024,10,All Crossings,Trucks,766322.0
+2024,11,All Crossings,Trucks,707192.0
+2024,12,All Crossings,Trucks,720683.0
+2024,1,All Crossings,Total Vehicles,9273190.0
+2024,2,All Crossings,Total Vehicles,9132450.0
+2024,3,All Crossings,Total Vehicles,10100348.0
+2024,4,All Crossings,Total Vehicles,10009085.0
+2024,5,All Crossings,Total Vehicles,10658851.0
+2024,6,All Crossings,Total Vehicles,10590192.0
+2024,7,All Crossings,Total Vehicles,10683870.0
+2024,8,All Crossings,Total Vehicles,10692448.0
+2024,9,All Crossings,Total Vehicles,10195455.0
+2024,10,All Crossings,Total Vehicles,10574189.0
+2024,11,All Crossings,Total Vehicles,10084437.0
+2024,12,All Crossings,Total Vehicles,10429928.0
+2024,1,Lincoln Tunnel,E-ZPass Usage (%),87.5
+2024,2,Lincoln Tunnel,E-ZPass Usage (%),87.6
+2024,3,Lincoln Tunnel,E-ZPass Usage (%),87.3
+2024,4,Lincoln Tunnel,E-ZPass Usage (%),87.5
+2024,5,Lincoln Tunnel,E-ZPass Usage (%),87.6
+2024,6,Lincoln Tunnel,E-ZPass Usage (%),87.1
+2024,7,Lincoln Tunnel,E-ZPass Usage (%),86.8
+2024,8,Lincoln Tunnel,E-ZPass Usage (%),87.0
+2024,9,Lincoln Tunnel,E-ZPass Usage (%),87.0
+2024,10,Lincoln Tunnel,E-ZPass Usage (%),87.2
+2024,11,Lincoln Tunnel,E-ZPass Usage (%),87.2
+2024,12,Lincoln Tunnel,E-ZPass Usage (%),87.0
+2024,1,Holland Tunnel,Automobiles,1225543.0
+2024,2,Holland Tunnel,Automobiles,1217559.0
+2024,3,Holland Tunnel,Automobiles,1368943.0
+2024,4,Holland Tunnel,Automobiles,1345618.0
+2024,5,Holland Tunnel,Automobiles,1441254.0
+2024,6,Holland Tunnel,Automobiles,1399173.0
+2024,7,Holland Tunnel,Automobiles,1363933.0
+2024,8,Holland Tunnel,Automobiles,1410989.0
+2024,9,Holland Tunnel,Automobiles,1399025.0
+2024,10,Holland Tunnel,Automobiles,1436004.0
+2024,11,Holland Tunnel,Automobiles,1324217.0
+2024,12,Holland Tunnel,Automobiles,1348481.0
+2024,1,Holland Tunnel,Buses,135235.0
+2024,2,Holland Tunnel,Buses,128853.0
+2024,3,Holland Tunnel,Buses,140030.0
+2024,4,Holland Tunnel,Buses,140382.0
+2024,5,Holland Tunnel,Buses,142727.0
+2024,6,Holland Tunnel,Buses,134165.0
+2024,7,Holland Tunnel,Buses,140817.0
+2024,8,Holland Tunnel,Buses,140197.0
+2024,9,Holland Tunnel,Buses,131861.0
+2024,10,Holland Tunnel,Buses,145540.0
+2024,11,Holland Tunnel,Buses,131560.0
+2024,12,Holland Tunnel,Buses,136784.0
+2024,1,Holland Tunnel,Trucks,87590.0
+2024,2,Holland Tunnel,Trucks,82750.0
+2024,3,Holland Tunnel,Trucks,87330.0
+2024,4,Holland Tunnel,Trucks,91284.0
+2024,5,Holland Tunnel,Trucks,96363.0
+2024,6,Holland Tunnel,Trucks,89835.0
+2024,7,Holland Tunnel,Trucks,91026.0
+2024,8,Holland Tunnel,Trucks,95223.0
+2024,9,Holland Tunnel,Trucks,93684.0
+2024,10,Holland Tunnel,Trucks,101158.0
+2024,11,Holland Tunnel,Trucks,88529.0
+2024,12,Holland Tunnel,Trucks,88557.0
+2024,1,Holland Tunnel,Total Vehicles,1448368.0
+2024,2,Holland Tunnel,Total Vehicles,1429162.0
+2024,3,Holland Tunnel,Total Vehicles,1596303.0
+2024,4,Holland Tunnel,Total Vehicles,1577284.0
+2024,5,Holland Tunnel,Total Vehicles,1680344.0
+2024,6,Holland Tunnel,Total Vehicles,1623173.0
+2024,7,Holland Tunnel,Total Vehicles,1595776.0
+2024,8,Holland Tunnel,Total Vehicles,1646409.0
+2024,9,Holland Tunnel,Total Vehicles,1624570.0
+2024,10,Holland Tunnel,Total Vehicles,1682702.0
+2024,11,Holland Tunnel,Total Vehicles,1544306.0
+2024,12,Holland Tunnel,Total Vehicles,1573822.0
+2024,1,Outerbridge Crossing,E-ZPass Usage (%),88.7
+2024,2,Outerbridge Crossing,E-ZPass Usage (%),88.8
+2024,3,Outerbridge Crossing,E-ZPass Usage (%),88.6
+2024,4,Outerbridge Crossing,E-ZPass Usage (%),88.6
+2024,5,Outerbridge Crossing,E-ZPass Usage (%),88.5
+2024,6,Outerbridge Crossing,E-ZPass Usage (%),88.0
+2024,7,Outerbridge Crossing,E-ZPass Usage (%),87.5
+2024,8,Outerbridge Crossing,E-ZPass Usage (%),87.5
+2024,9,Outerbridge Crossing,E-ZPass Usage (%),88.0
+2024,10,Outerbridge Crossing,E-ZPass Usage (%),88.3
+2024,11,Outerbridge Crossing,E-ZPass Usage (%),88.3
+2024,12,Outerbridge Crossing,E-ZPass Usage (%),88.2
+2024,1,Bayonne Bridge,Automobiles,1226564.0
+2024,2,Bayonne Bridge,Automobiles,1215077.0
+2024,3,Bayonne Bridge,Automobiles,1328027.0
+2024,4,Bayonne Bridge,Automobiles,1330228.0
+2024,5,Bayonne Bridge,Automobiles,1448068.0
+2024,6,Bayonne Bridge,Automobiles,1449078.0
+2024,7,Bayonne Bridge,Automobiles,1472209.0
+2024,8,Bayonne Bridge,Automobiles,1461604.0
+2024,9,Bayonne Bridge,Automobiles,1333418.0
+2024,10,Bayonne Bridge,Automobiles,1400313.0
+2024,11,Bayonne Bridge,Automobiles,1342680.0
+2024,12,Bayonne Bridge,Automobiles,1401223.0
+2024,1,Bayonne Bridge,Buses,8541.0
+2024,2,Bayonne Bridge,Buses,8588.0
+2024,3,Bayonne Bridge,Buses,9029.0
+2024,4,Bayonne Bridge,Buses,8971.0
+2024,5,Bayonne Bridge,Buses,9547.0
+2024,6,Bayonne Bridge,Buses,9064.0
+2024,7,Bayonne Bridge,Buses,9592.0
+2024,8,Bayonne Bridge,Buses,9245.0
+2024,9,Bayonne Bridge,Buses,8174.0
+2024,10,Bayonne Bridge,Buses,9218.0
+2024,11,Bayonne Bridge,Buses,8045.0
+2024,12,Bayonne Bridge,Buses,8536.0
+2024,1,Bayonne Bridge,Trucks,124914.0
+2024,2,Bayonne Bridge,Trucks,121452.0
+2024,3,Bayonne Bridge,Trucks,127549.0
+2024,4,Bayonne Bridge,Trucks,133198.0
+2024,5,Bayonne Bridge,Trucks,139420.0
+2024,6,Bayonne Bridge,Trucks,137820.0
+2024,7,Bayonne Bridge,Trucks,148153.0
+2024,8,Bayonne Bridge,Trucks,147299.0
+2024,9,Bayonne Bridge,Trucks,141548.0
+2024,10,Bayonne Bridge,Trucks,159252.0
+2024,11,Bayonne Bridge,Trucks,148309.0
+2024,12,Bayonne Bridge,Trucks,148725.0
+2024,1,Bayonne Bridge,Total Vehicles,1360019.0
+2024,2,Bayonne Bridge,Total Vehicles,1345117.0
+2024,3,Bayonne Bridge,Total Vehicles,1464605.0
+2024,4,Bayonne Bridge,Total Vehicles,1472397.0
+2024,5,Bayonne Bridge,Total Vehicles,1597035.0
+2024,6,Bayonne Bridge,Total Vehicles,1595962.0
+2024,7,Bayonne Bridge,Total Vehicles,1629954.0
+2024,8,Bayonne Bridge,Total Vehicles,1618148.0
+2024,9,Bayonne Bridge,Total Vehicles,1483140.0
+2024,10,Bayonne Bridge,Total Vehicles,1568783.0
+2024,11,Bayonne Bridge,Total Vehicles,1499034.0
+2024,12,Bayonne Bridge,Total Vehicles,1558484.0
+2025,1,All Crossings,Automobiles,8340612.0
+2025,2,All Crossings,Automobiles,7732875.0
+2025,3,All Crossings,Automobiles,9147352.0
+2025,4,All Crossings,Automobiles,9055022.0
+2025,5,All Crossings,Automobiles,9768957.0
+2025,6,All Crossings,Automobiles,9541381.0
+2025,7,All Crossings,Automobiles,9783173.0
+2025,8,All Crossings,Automobiles,9992425.0
+2025,9,All Crossings,Automobiles,9302537.0
+2025,10,All Crossings,Automobiles,9464967.0
+2025,11,All Crossings,Automobiles,9218011.0
+2025,12,All Crossings,Automobiles,9239845.0
+2025,1,All Crossings,Buses,170184.0
+2025,2,All Crossings,Buses,160039.0
+2025,3,All Crossings,Buses,176223.0
+2025,4,All Crossings,Buses,179028.0
+2025,5,All Crossings,Buses,182514.0
+2025,6,All Crossings,Buses,177116.0
+2025,7,All Crossings,Buses,181895.0
+2025,8,All Crossings,Buses,176785.0
+2025,9,All Crossings,Buses,168573.0
+2025,10,All Crossings,Buses,179150.0
+2025,11,All Crossings,Buses,168115.0
+2025,12,All Crossings,Buses,180586.0
+2025,1,All Crossings,Trucks,709686.0
+2025,2,All Crossings,Trucks,651999.0
+2025,3,All Crossings,Trucks,725833.0
+2025,4,All Crossings,Trucks,738349.0
+2025,5,All Crossings,Trucks,753133.0
+2025,6,All Crossings,Trucks,732464.0
+2025,7,All Crossings,Trucks,768002.0
+2025,8,All Crossings,Trucks,742405.0
+2025,9,All Crossings,Trucks,749938.0
+2025,10,All Crossings,Trucks,778176.0
+2025,11,All Crossings,Trucks,697403.0
+2025,12,All Crossings,Trucks,747601.0
+2025,1,All Crossings,Total Vehicles,9220482.0
+2025,2,All Crossings,Total Vehicles,8544913.0
+2025,3,All Crossings,Total Vehicles,10049408.0
+2025,4,All Crossings,Total Vehicles,9972399.0
+2025,5,All Crossings,Total Vehicles,10704604.0
+2025,6,All Crossings,Total Vehicles,10450961.0
+2025,7,All Crossings,Total Vehicles,10733070.0
+2025,8,All Crossings,Total Vehicles,10911615.0
+2025,9,All Crossings,Total Vehicles,10221048.0
+2025,10,All Crossings,Total Vehicles,10422293.0
+2025,11,All Crossings,Total Vehicles,10083529.0
+2025,12,All Crossings,Total Vehicles,10168032.0
+2025,1,George Washington Bridge,Automobiles,3515778.0
+2025,2,George Washington Bridge,Automobiles,3231728.0
+2025,3,George Washington Bridge,Automobiles,3800683.0
+2025,4,George Washington Bridge,Automobiles,3754742.0
+2025,5,George Washington Bridge,Automobiles,4027271.0
+2025,6,George Washington Bridge,Automobiles,3911105.0
+2025,7,George Washington Bridge,Automobiles,4075433.0
+2025,8,George Washington Bridge,Automobiles,4157650.0
+2025,9,George Washington Bridge,Automobiles,3831238.0
+2025,10,George Washington Bridge,Automobiles,3893123.0
+2025,11,George Washington Bridge,Automobiles,3834242.0
+2025,12,George Washington Bridge,Automobiles,3867206.0
+2025,1,George Washington Bridge,Buses,19873.0
+2025,2,George Washington Bridge,Buses,18800.0
+2025,3,George Washington Bridge,Buses,21365.0
+2025,4,George Washington Bridge,Buses,21234.0
+2025,5,George Washington Bridge,Buses,23022.0
+2025,6,George Washington Bridge,Buses,22515.0
+2025,7,George Washington Bridge,Buses,24343.0
+2025,8,George Washington Bridge,Buses,21754.0
+2025,9,George Washington Bridge,Buses,20174.0
+2025,10,George Washington Bridge,Buses,22091.0
+2025,11,George Washington Bridge,Buses,20551.0
+2025,12,George Washington Bridge,Buses,20481.0
+2025,1,George Washington Bridge,Trucks,374286.0
+2025,2,George Washington Bridge,Trucks,347881.0
+2025,3,George Washington Bridge,Trucks,383736.0
+2025,4,George Washington Bridge,Trucks,391817.0
+2025,5,George Washington Bridge,Trucks,400208.0
+2025,6,George Washington Bridge,Trucks,388808.0
+2025,7,George Washington Bridge,Trucks,397526.0
+2025,8,George Washington Bridge,Trucks,385734.0
+2025,9,George Washington Bridge,Trucks,383394.0
+2025,10,George Washington Bridge,Trucks,400534.0
+2025,11,George Washington Bridge,Trucks,358187.0
+2025,12,George Washington Bridge,Trucks,382908.0
+2025,1,George Washington Bridge,Total Vehicles,3909937.0
+2025,2,George Washington Bridge,Total Vehicles,3598409.0
+2025,3,George Washington Bridge,Total Vehicles,4205784.0
+2025,4,George Washington Bridge,Total Vehicles,4167793.0
+2025,5,George Washington Bridge,Total Vehicles,4450501.0
+2025,6,George Washington Bridge,Total Vehicles,4322428.0
+2025,7,George Washington Bridge,Total Vehicles,4497302.0
+2025,8,George Washington Bridge,Total Vehicles,4565138.0
+2025,9,George Washington Bridge,Total Vehicles,4234806.0
+2025,10,George Washington Bridge,Total Vehicles,4315748.0
+2025,11,George Washington Bridge,Total Vehicles,4212980.0
+2025,12,George Washington Bridge,Total Vehicles,4270595.0
+2025,1,Lincoln Tunnel,Automobiles,1110491.0
+2025,2,Lincoln Tunnel,Automobiles,1055381.0
+2025,3,Lincoln Tunnel,Automobiles,1274329.0
+2025,4,Lincoln Tunnel,Automobiles,1256524.0
+2025,5,Lincoln Tunnel,Automobiles,1404782.0
+2025,6,Lincoln Tunnel,Automobiles,1342522.0
+2025,7,Lincoln Tunnel,Automobiles,1317030.0
+2025,8,Lincoln Tunnel,Automobiles,1357493.0
+2025,9,Lincoln Tunnel,Automobiles,1303547.0
+2025,10,Lincoln Tunnel,Automobiles,1317680.0
+2025,11,Lincoln Tunnel,Automobiles,1268455.0
+2025,12,Lincoln Tunnel,Automobiles,1230106.0
+2025,1,Lincoln Tunnel,Buses,134254.0
+2025,2,Lincoln Tunnel,Buses,126148.0
+2025,3,Lincoln Tunnel,Buses,137773.0
+2025,4,Lincoln Tunnel,Buses,140474.0
+2025,5,Lincoln Tunnel,Buses,141048.0
+2025,6,Lincoln Tunnel,Buses,136217.0
+2025,7,Lincoln Tunnel,Buses,139201.0
+2025,8,Lincoln Tunnel,Buses,137429.0
+2025,9,Lincoln Tunnel,Buses,134168.0
+2025,10,Lincoln Tunnel,Buses,140480.0
+2025,11,Lincoln Tunnel,Buses,130729.0
+2025,12,Lincoln Tunnel,Buses,142578.0
+2025,1,Lincoln Tunnel,Trucks,85080.0
+2025,2,Lincoln Tunnel,Trucks,80342.0
+2025,3,Lincoln Tunnel,Trucks,90378.0
+2025,4,Lincoln Tunnel,Trucks,91539.0
+2025,5,Lincoln Tunnel,Trucks,92765.0
+2025,6,Lincoln Tunnel,Trucks,90416.0
+2025,7,Lincoln Tunnel,Trucks,95130.0
+2025,8,Lincoln Tunnel,Trucks,91771.0
+2025,9,Lincoln Tunnel,Trucks,98850.0
+2025,10,Lincoln Tunnel,Trucks,105480.0
+2025,11,Lincoln Tunnel,Trucks,87081.0
+2025,12,Lincoln Tunnel,Trucks,90392.0
+2025,1,Lincoln Tunnel,Total Vehicles,1329825.0
+2025,2,Lincoln Tunnel,Total Vehicles,1261871.0
+2025,3,Lincoln Tunnel,Total Vehicles,1502480.0
+2025,4,Lincoln Tunnel,Total Vehicles,1488537.0
+2025,5,Lincoln Tunnel,Total Vehicles,1638595.0
+2025,6,Lincoln Tunnel,Total Vehicles,1569155.0
+2025,7,Lincoln Tunnel,Total Vehicles,1551361.0
+2025,8,Lincoln Tunnel,Total Vehicles,1586693.0
+2025,9,Lincoln Tunnel,Total Vehicles,1536565.0
+2025,10,Lincoln Tunnel,Total Vehicles,1563640.0
+2025,11,Lincoln Tunnel,Total Vehicles,1486265.0
+2025,12,Lincoln Tunnel,Total Vehicles,1463076.0
+2025,1,Holland Tunnel,Automobiles,1109523.0
+2025,2,Holland Tunnel,Automobiles,1041322.0
+2025,3,Holland Tunnel,Automobiles,1220569.0
+2025,4,Holland Tunnel,Automobiles,1201530.0
+2025,5,Holland Tunnel,Automobiles,1285769.0
+2025,6,Holland Tunnel,Automobiles,1265807.0
+2025,7,Holland Tunnel,Automobiles,1278796.0
+2025,8,Holland Tunnel,Automobiles,1313742.0
+2025,9,Holland Tunnel,Automobiles,1256902.0
+2025,10,Holland Tunnel,Automobiles,1287849.0
+2025,11,Holland Tunnel,Automobiles,1253668.0
+2025,12,Holland Tunnel,Automobiles,1282165.0
+2025,1,Holland Tunnel,Buses,3881.0
+2025,2,Holland Tunnel,Buses,3654.0
+2025,3,Holland Tunnel,Buses,4590.0
+2025,4,Holland Tunnel,Buses,4827.0
+2025,5,Holland Tunnel,Buses,5216.0
+2025,6,Holland Tunnel,Buses,5271.0
+2025,7,Holland Tunnel,Buses,5295.0
+2025,8,Holland Tunnel,Buses,4980.0
+2025,9,Holland Tunnel,Buses,3622.0
+2025,10,Holland Tunnel,Buses,4100.0
+2025,11,Holland Tunnel,Buses,4734.0
+2025,12,Holland Tunnel,Buses,4694.0
+2025,1,Holland Tunnel,Trucks,34805.0
+2025,2,Holland Tunnel,Trucks,32916.0
+2025,3,Holland Tunnel,Trucks,36336.0
+2025,4,Holland Tunnel,Trucks,37515.0
+2025,5,Holland Tunnel,Trucks,39452.0
+2025,6,Holland Tunnel,Trucks,38373.0
+2025,7,Holland Tunnel,Trucks,39725.0
+2025,8,Holland Tunnel,Trucks,38493.0
+2025,9,Holland Tunnel,Trucks,39439.0
+2025,10,Holland Tunnel,Trucks,40932.0
+2025,11,Holland Tunnel,Trucks,35740.0
+2025,12,Holland Tunnel,Trucks,39281.0
+2025,1,Holland Tunnel,Total Vehicles,1148209.0
+2025,2,Holland Tunnel,Total Vehicles,1077892.0
+2025,3,Holland Tunnel,Total Vehicles,1261495.0
+2025,4,Holland Tunnel,Total Vehicles,1243872.0
+2025,5,Holland Tunnel,Total Vehicles,1330437.0
+2025,6,Holland Tunnel,Total Vehicles,1309451.0
+2025,7,Holland Tunnel,Total Vehicles,1323816.0
+2025,8,Holland Tunnel,Total Vehicles,1357215.0
+2025,9,Holland Tunnel,Total Vehicles,1299963.0
+2025,10,Holland Tunnel,Total Vehicles,1332881.0
+2025,11,Holland Tunnel,Total Vehicles,1294142.0
+2025,12,Holland Tunnel,Total Vehicles,1326140.0
+2025,1,Goethals Bridge,Automobiles,1268239.0
+2025,2,Goethals Bridge,Automobiles,1163060.0
+2025,3,Goethals Bridge,Automobiles,1379626.0
+2025,4,Goethals Bridge,Automobiles,1368917.0
+2025,5,Goethals Bridge,Automobiles,1450996.0
+2025,6,Goethals Bridge,Automobiles,1429138.0
+2025,7,Goethals Bridge,Automobiles,1469182.0
+2025,8,Goethals Bridge,Automobiles,1507810.0
+2025,9,Goethals Bridge,Automobiles,1374431.0
+2025,10,Goethals Bridge,Automobiles,1428837.0
+2025,11,Goethals Bridge,Automobiles,1370635.0
+2025,12,Goethals Bridge,Automobiles,1390507.0
+2025,1,Goethals Bridge,Buses,9116.0
+2025,2,Goethals Bridge,Buses,8474.0
+2025,3,Goethals Bridge,Buses,9186.0
+2025,4,Goethals Bridge,Buses,9154.0
+2025,5,Goethals Bridge,Buses,9620.0
+2025,6,Goethals Bridge,Buses,9567.0
+2025,7,Goethals Bridge,Buses,9561.0
+2025,8,Goethals Bridge,Buses,9257.0
+2025,9,Goethals Bridge,Buses,7812.0
+2025,10,Goethals Bridge,Buses,9154.0
+2025,11,Goethals Bridge,Buses,8322.0
+2025,12,Goethals Bridge,Buses,9236.0
+2025,1,Goethals Bridge,Trucks,143404.0
+2025,2,Goethals Bridge,Trucks,126665.0
+2025,3,Goethals Bridge,Trucks,140975.0
+2025,4,Goethals Bridge,Trucks,141785.0
+2025,5,Goethals Bridge,Trucks,144926.0
+2025,6,Goethals Bridge,Trucks,141702.0
+2025,7,Goethals Bridge,Trucks,155499.0
+2025,8,Goethals Bridge,Trucks,150325.0
+2025,9,Goethals Bridge,Trucks,151219.0
+2025,10,Goethals Bridge,Trucks,153951.0
+2025,11,Goethals Bridge,Trucks,144051.0
+2025,12,Goethals Bridge,Trucks,158638.0
+2025,1,Goethals Bridge,Total Vehicles,1420759.0
+2025,2,Goethals Bridge,Total Vehicles,1298199.0
+2025,3,Goethals Bridge,Total Vehicles,1529787.0
+2025,4,Goethals Bridge,Total Vehicles,1519856.0
+2025,5,Goethals Bridge,Total Vehicles,1605542.0
+2025,6,Goethals Bridge,Total Vehicles,1580407.0
+2025,7,Goethals Bridge,Total Vehicles,1634242.0
+2025,8,Goethals Bridge,Total Vehicles,1667392.0
+2025,9,Goethals Bridge,Total Vehicles,1533462.0
+2025,10,Goethals Bridge,Total Vehicles,1591942.0
+2025,11,Goethals Bridge,Total Vehicles,1523008.0
+2025,12,Goethals Bridge,Total Vehicles,1558381.0
+2025,1,Outerbridge Crossing,Automobiles,1058262.0
+2025,2,Outerbridge Crossing,Automobiles,987989.0
+2025,3,Outerbridge Crossing,Automobiles,1176907.0
+2025,4,Outerbridge Crossing,Automobiles,1167177.0
+2025,5,Outerbridge Crossing,Automobiles,1250175.0
+2025,6,Outerbridge Crossing,Automobiles,1252485.0
+2025,7,Outerbridge Crossing,Automobiles,1286142.0
+2025,8,Outerbridge Crossing,Automobiles,1297737.0
+2025,9,Outerbridge Crossing,Automobiles,1199990.0
+2025,10,Outerbridge Crossing,Automobiles,1199855.0
+2025,11,Outerbridge Crossing,Automobiles,1159577.0
+2025,12,Outerbridge Crossing,Automobiles,1150886.0
+2025,1,Outerbridge Crossing,Buses,1337.0
+2025,2,Outerbridge Crossing,Buses,1372.0
+2025,3,Outerbridge Crossing,Buses,1477.0
+2025,4,Outerbridge Crossing,Buses,1443.0
+2025,5,Outerbridge Crossing,Buses,1653.0
+2025,6,Outerbridge Crossing,Buses,1706.0
+2025,7,Outerbridge Crossing,Buses,1769.0
+2025,8,Outerbridge Crossing,Buses,1712.0
+2025,9,Outerbridge Crossing,Buses,1387.0
+2025,10,Outerbridge Crossing,Buses,1596.0
+2025,11,Outerbridge Crossing,Buses,1830.0
+2025,12,Outerbridge Crossing,Buses,1644.0
+2025,1,Outerbridge Crossing,Trucks,53546.0
+2025,2,Outerbridge Crossing,Trucks,47498.0
+2025,3,Outerbridge Crossing,Trucks,56251.0
+2025,4,Outerbridge Crossing,Trucks,56825.0
+2025,5,Outerbridge Crossing,Trucks,56561.0
+2025,6,Outerbridge Crossing,Trucks,54551.0
+2025,7,Outerbridge Crossing,Trucks,59709.0
+2025,8,Outerbridge Crossing,Trucks,56492.0
+2025,9,Outerbridge Crossing,Trucks,57353.0
+2025,10,Outerbridge Crossing,Trucks,57775.0
+2025,11,Outerbridge Crossing,Trucks,53625.0
+2025,12,Outerbridge Crossing,Trucks,54949.0
+2025,1,Outerbridge Crossing,Total Vehicles,1113145.0
+2025,2,Outerbridge Crossing,Total Vehicles,1036859.0
+2025,3,Outerbridge Crossing,Total Vehicles,1234635.0
+2025,4,Outerbridge Crossing,Total Vehicles,1225445.0
+2025,5,Outerbridge Crossing,Total Vehicles,1308389.0
+2025,6,Outerbridge Crossing,Total Vehicles,1308742.0
+2025,7,Outerbridge Crossing,Total Vehicles,1347620.0
+2025,8,Outerbridge Crossing,Total Vehicles,1355941.0
+2025,9,Outerbridge Crossing,Total Vehicles,1258730.0
+2025,10,Outerbridge Crossing,Total Vehicles,1259226.0
+2025,11,Outerbridge Crossing,Total Vehicles,1215032.0
+2025,12,Outerbridge Crossing,Total Vehicles,1207479.0
+2025,1,Bayonne Bridge,Automobiles,2.0
+2025,2,Bayonne Bridge,Automobiles,78319.0
+2025,3,Bayonne Bridge,Automobiles,2.0
+2025,4,Bayonne Bridge,Automobiles,53395.0
+2025,5,Bayonne Bridge,Automobiles,2.0
+2025,6,Bayonne Bridge,Automobiles,95238.0
+2025,7,Bayonne Bridge,Automobiles,3.0
+2025,8,Bayonne Bridge,Automobiles,6132.0
+2025,9,Bayonne Bridge,Automobiles,3.0
+2025,10,Bayonne Bridge,Automobiles,49964.0
+2025,11,Bayonne Bridge,Automobiles,340324.0
+2025,12,Bayonne Bridge,Automobiles,3.0
+2025,1,Bayonne Bridge,Buses,1.0
+2025,2,Bayonne Bridge,Buses,723.0
+2025,3,Bayonne Bridge,Buses,1591.0
+2025,4,Bayonne Bridge,Buses,1.0
+2025,5,Bayonne Bridge,Buses,832.0
+2025,6,Bayonne Bridge,Buses,1.0
+2025,7,Bayonne Bridge,Buses,896.0
+2025,8,Bayonne Bridge,Buses,1.0
+2025,9,Bayonne Bridge,Buses,955.0
+2025,10,Bayonne Bridge,Buses,1.0
+2025,11,Bayonne Bridge,Buses,840.0
+2025,12,Bayonne Bridge,Buses,1.0
+2025,1,Bayonne Bridge,Trucks,18565.0
+2025,2,Bayonne Bridge,Trucks,1.0
+2025,3,Bayonne Bridge,Trucks,6697.0
+2025,4,Bayonne Bridge,Trucks,18157.0
+2025,5,Bayonne Bridge,Trucks,18868.0
+2025,6,Bayonne Bridge,Trucks,19221.0
+2025,7,Bayonne Bridge,Trucks,18614.0
+2025,8,Bayonne Bridge,Trucks,20413.0
+2025,9,Bayonne Bridge,Trucks,19590.0
+2025,10,Bayonne Bridge,Trucks,1.0
+2025,11,Bayonne Bridge,Trucks,9683.0
+2025,12,Bayonne Bridge,Trucks,19504.0
+2025,1,Bayonne Bridge,Total Vehicles,298607.0
+2025,2,Bayonne Bridge,Total Vehicles,271683.0
+2025,3,Bayonne Bridge,Total Vehicles,315227.0
+2025,4,Bayonne Bridge,Total Vehicles,326896.0
+2025,5,Bayonne Bridge,Total Vehicles,371140.0
+2025,6,Bayonne Bridge,Total Vehicles,360778.0
+2025,7,Bayonne Bridge,Total Vehicles,378729.0
+2025,8,Bayonne Bridge,Total Vehicles,379236.0
+2025,9,Bayonne Bridge,Total Vehicles,357522.0
+2025,10,Bayonne Bridge,Total Vehicles,358856.0
+2025,11,Bayonne Bridge,Total Vehicles,352102.0
+2025,12,Bayonne Bridge,Total Vehicles,342361.0
